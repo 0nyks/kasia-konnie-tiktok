@@ -1,0 +1,1251 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3d2817" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4ebd9" media="(prefers-color-scheme: light)">
+<title>Poradnik Konnej Twórczyni · dla Kasi</title>
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23a07852'/%3E%3Ctext y='52' x='6' font-size='52'%3E%F0%9F%90%8E%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%90%8E%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --cream:#f4ebd9;
+  --cream-2:#ede0c6;
+  --cream-3:#e3d2b0;
+  --paper:#fbf6ea;
+  --ink:#2a1d13;
+  --ink-soft:#5b4737;
+  --ink-mute:#806655;
+  --tan:#a07852;
+  --saddle:#7a4f2f;
+  --sage:#7d8c6f;
+  --sage-dark:#56664b;
+  --rust:#a8472c;
+  --gold:#c6993f;
+  --rose:#c08379;
+  --shadow:rgba(58,32,15,.12);
+  --serif:"Iowan Old Style","Big Caslon","Hoefler Text","Cormorant Garamond","Source Serif Pro",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+  --mono:"SF Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --cream:#1d150e;
+    --cream-2:#26190f;
+    --cream-3:#2f2014;
+    --paper:#2a1d13;
+    --ink:#f3e4ce;
+    --ink-soft:#d3b894;
+    --ink-mute:#a48a6e;
+    --tan:#c79468;
+    --saddle:#d39668;
+    --sage:#9bb087;
+    --sage-dark:#7a8c69;
+    --rust:#d96b48;
+    --gold:#dcae5a;
+    --rose:#d8a399;
+    --shadow:rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--serif);
+  font-size:18px;
+  line-height:1.7;
+  color:var(--ink);
+  background:var(--cream);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(160,120,82,.07) 0, transparent 40%),
+    radial-gradient(circle at 80% 60%, rgba(125,140,111,.06) 0, transparent 45%),
+    radial-gradient(circle at 50% 90%, rgba(192,131,121,.04) 0, transparent 40%);
+  padding-bottom:7rem;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ===== Cover ===== */
+.cover{
+  min-height:92vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:3.5rem 1.5rem 2.5rem;
+  position:relative;
+  border-bottom:1px solid var(--cream-2);
+  overflow:hidden;
+}
+.cover::before{
+  content:"";
+  position:absolute;
+  top:-10%;right:-15%;
+  width:60vw;height:60vw;max-width:480px;max-height:480px;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' opacity='.08'><path fill='%237a4f2f' d='M40 130c5-20 15-40 30-55 12-12 28-18 44-18 8 0 12 4 14 10s0 12-6 16c-10 6-22 8-30 16-10 10-14 26-10 38 2 8-2 14-10 14-18 0-28-8-32-21z'/></svg>") center/contain no-repeat;
+  pointer-events:none;
+}
+.cover::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, transparent 65%, var(--cream) 100%);
+  pointer-events:none;
+}
+.cover-content{position:relative;z-index:2}
+.eyebrow{
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1rem;
+  color:var(--saddle);
+  letter-spacing:.02em;
+  margin-bottom:1rem;
+}
+.cover h1{
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:clamp(2.2rem, 8vw, 3.4rem);
+  line-height:1.05;
+  margin:0 0 1.2rem;
+  letter-spacing:-.015em;
+}
+.cover h1 em{color:var(--rust);font-style:italic;font-weight:500}
+.cover .lede{
+  font-family:var(--serif);
+  font-size:1.15rem;
+  line-height:1.55;
+  color:var(--ink-soft);
+  max-width:34em;
+  margin:1rem 0 1.5rem;
+}
+.cover .signoff{
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1rem;
+  color:var(--saddle);
+  margin-top:1.5rem;
+  padding-top:1.5rem;
+  border-top:1px solid var(--cream-3);
+  max-width:32em;
+}
+.cover .signoff strong{font-style:normal;font-weight:500}
+
+/* ===== Progress bar ===== */
+.progress-wrap{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(244,235,217,.92);
+  border-bottom:1px solid var(--cream-2);
+  padding:.55rem 1rem .5rem;
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+@media (prefers-color-scheme: dark){
+  .progress-wrap{background:rgba(29,21,14,.92)}
+}
+.progress-bar{
+  height:5px;
+  background:var(--cream-2);
+  border-radius:3px;
+  overflow:hidden;
+}
+.progress-fill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose));
+  transition:width .4s ease;
+  border-radius:3px;
+}
+.progress-label{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:.78rem;
+  color:var(--ink-mute);
+  margin-top:.35rem;
+}
+.progress-label .pct{font-variant-numeric:tabular-nums;font-weight:700;color:var(--saddle);font-style:normal}
+.progress-label button{
+  background:none;border:none;color:var(--ink-mute);
+  font-family:var(--serif);font-style:italic;
+  font-size:.78rem;text-decoration:underline;cursor:pointer;padding:0;
+}
+
+/* ===== Sections ===== */
+main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
+
+.section{
+  background:var(--paper);
+  border:1px solid var(--cream-2);
+  border-radius:18px;
+  margin:1.1rem 0;
+  box-shadow:0 1px 4px var(--shadow);
+  overflow:hidden;
+  transition:box-shadow .25s ease, border-color .25s ease;
+}
+.section:focus-within{box-shadow:0 4px 18px var(--shadow)}
+.section[data-status="done"]{border-color:var(--sage)}
+.section[data-status="done"] .num{background:var(--sage-dark);color:var(--cream)}
+.section[data-status="done"] .num::after{content:"✓";position:absolute;top:-4px;right:-4px;background:var(--gold);color:var(--ink);width:1.2rem;height:1.2rem;border-radius:50%;font-size:.7rem;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:700;border:2px solid var(--paper)}
+
+.section-head{
+  display:flex;
+  align-items:flex-start;
+  gap:1rem;
+  padding:1.1rem 1.1rem;
+  cursor:pointer;
+  user-select:none;
+  -webkit-user-select:none;
+  position:relative;
+}
+.section-head:focus-visible{outline:2px solid var(--saddle);outline-offset:-2px}
+.num{
+  flex:0 0 auto;
+  width:2.4rem;height:2.4rem;
+  border-radius:50%;
+  background:var(--cream-3);
+  color:var(--saddle);
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:1.15rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .25s;
+  position:relative;
+  margin-top:.15rem;
+}
+.section-head h2{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:1.25rem;
+  line-height:1.3;
+  letter-spacing:-.005em;
+  flex:1;
+  color:var(--ink);
+}
+.section-head h2 em{font-style:italic;color:var(--saddle)}
+.section-head .caret{
+  flex:0 0 auto;
+  color:var(--tan);
+  transition:transform .3s ease;
+  font-size:1rem;
+  margin-top:.6rem;
+}
+.section[data-open="true"] .section-head .caret{transform:rotate(180deg)}
+
+.section-body{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .4s ease;
+}
+.section[data-open="true"] .section-body{max-height:10000px}
+.section-inner{padding:0 1.2rem 1.4rem}
+.section-inner > *:first-child{margin-top:.4rem}
+
+/* Typography inside sections */
+.section p{margin:.85rem 0;line-height:1.7}
+.section p:first-of-type::first-letter{
+  font-family:var(--serif);
+  font-size:2.6em;
+  float:left;
+  line-height:.9;
+  padding:.1em .15em 0 0;
+  color:var(--saddle);
+  font-weight:500;
+}
+.section h3{
+  font-family:var(--serif);
+  font-weight:500;
+  font-style:italic;
+  font-size:1.15rem;
+  margin:1.6rem 0 .6rem;
+  color:var(--saddle);
+}
+.section h3::before{content:"✦ ";color:var(--tan);font-style:normal}
+.section ul,.section ol{padding-left:1.3rem;margin:.7rem 0}
+.section li{margin:.5rem 0;line-height:1.6}
+.section strong{color:var(--ink);font-weight:600}
+.section em{color:var(--ink-soft)}
+
+/* Drop cap only on first paragraph of section-inner */
+.section-inner > p:not(:first-of-type)::first-letter{font-size:1em;float:none;padding:0;color:inherit}
+
+/* Pull quote */
+.quote{
+  background:linear-gradient(135deg, var(--cream-3) 0%, var(--cream-2) 100%);
+  border-left:4px solid var(--saddle);
+  padding:1rem 1.1rem .85rem;
+  margin:1.2rem 0;
+  border-radius:0 12px 12px 0;
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1.02rem;
+  line-height:1.55;
+  color:var(--ink);
+  position:relative;
+}
+.quote::before{
+  content:"„";
+  position:absolute;
+  top:-.6rem;left:.5rem;
+  font-size:3rem;
+  font-family:var(--serif);
+  color:var(--tan);
+  opacity:.5;
+  line-height:1;
+  font-style:normal;
+}
+.quote .attr{
+  display:block;
+  font-style:normal;
+  font-family:var(--sans);
+  font-size:.78rem;
+  color:var(--ink-mute);
+  margin-top:.6rem;
+  letter-spacing:.01em;
+}
+.quote .attr::before{content:"— "}
+
+/* Got-it checkpoint */
+.gotit{
+  display:flex;
+  align-items:center;
+  gap:.85rem;
+  background:linear-gradient(180deg,var(--cream-2),var(--paper));
+  border:1px dashed var(--tan);
+  border-radius:12px;
+  padding:.8rem 1rem;
+  margin:1.5rem 0 .3rem;
+  cursor:pointer;
+  user-select:none;
+  -webkit-user-select:none;
+  transition:all .25s ease;
+}
+.gotit:hover,.gotit:focus-within{border-color:var(--saddle);background:linear-gradient(180deg,var(--cream-3),var(--cream-2))}
+.gotit input{
+  appearance:none;-webkit-appearance:none;
+  width:1.7rem;height:1.7rem;
+  border:2px solid var(--tan);
+  border-radius:50%;
+  background:var(--paper);
+  cursor:pointer;
+  position:relative;
+  flex:0 0 auto;
+  transition:all .3s ease;
+}
+.gotit input:checked{
+  background:var(--sage-dark);
+  border-color:var(--sage-dark);
+  transform:scale(1.05);
+}
+.gotit input:checked::after{
+  content:"✓";
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-55%);
+  color:var(--cream);
+  font-weight:700;
+  font-size:1.05rem;
+}
+.gotit label{
+  flex:1;
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1rem;
+  color:var(--ink-soft);
+  cursor:pointer;
+  line-height:1.4;
+}
+.gotit input:checked ~ label{color:var(--sage-dark)}
+
+/* Task list */
+.task{
+  display:flex;
+  align-items:flex-start;
+  gap:.75rem;
+  padding:.65rem .3rem;
+  border-bottom:1px solid var(--cream-2);
+  cursor:pointer;
+  -webkit-user-select:none;user-select:none;
+}
+.task:last-child{border-bottom:none}
+.task input{
+  appearance:none;-webkit-appearance:none;
+  flex:0 0 auto;
+  width:1.35rem;height:1.35rem;
+  border:2px solid var(--tan);
+  border-radius:6px;
+  background:var(--paper);
+  margin-top:.18rem;
+  cursor:pointer;
+  position:relative;
+  transition:all .2s;
+}
+.task input:checked{background:var(--saddle);border-color:var(--saddle)}
+.task input:checked::after{
+  content:"✓";position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-55%);color:var(--cream);font-size:.9rem;font-weight:700;
+}
+.task label{flex:1;cursor:pointer;line-height:1.55;font-family:var(--serif);font-size:1rem}
+.task input:checked ~ label{color:var(--ink-mute);text-decoration:line-through;text-decoration-color:var(--tan)}
+
+/* Hook cards — kopiowalne */
+.hook-card{
+  background:var(--cream-2);
+  border-radius:12px;
+  padding:.85rem 1rem;
+  margin:.65rem 0;
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1.02rem;
+  position:relative;
+  cursor:pointer;
+  transition:all .2s;
+  border:1px solid transparent;
+}
+.hook-card:hover{background:var(--cream-3);border-color:var(--tan)}
+.hook-card::after{
+  content:"dotknij, by skopiować";
+  position:absolute;
+  top:.35rem;right:.7rem;
+  font-family:var(--sans);
+  font-style:normal;
+  font-size:.65rem;
+  color:var(--tan);
+  letter-spacing:.02em;
+  opacity:.65;
+}
+.hook-card.copied::after{content:"✓ skopiowane";color:var(--sage-dark);opacity:1}
+.hook-card .label{
+  display:block;
+  font-family:var(--sans);
+  font-style:normal;
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--saddle);
+  margin-bottom:.3rem;
+}
+
+/* Anti-pattern */
+.anti{
+  background:linear-gradient(135deg, rgba(168,71,44,.1), rgba(168,71,44,.04));
+  border-left:4px solid var(--rust);
+  padding:.85rem 1rem;
+  border-radius:0 12px 12px 0;
+  margin:.8rem 0;
+  font-size:1rem;
+  line-height:1.55;
+}
+.anti strong{color:var(--rust)}
+.anti::before{content:"⚠ ";color:var(--rust);font-weight:700}
+
+/* Creator card grid */
+.creator-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:.6rem;
+  margin:1rem 0;
+}
+@media (min-width:480px){.creator-grid{grid-template-columns:1fr 1fr}}
+.creator{
+  background:linear-gradient(135deg, var(--cream-2) 0%, var(--paper) 100%);
+  border:1px solid var(--cream-3);
+  border-radius:10px;
+  padding:.7rem .85rem;
+  font-size:.95rem;
+}
+.creator .h{font-family:var(--mono);font-weight:700;color:var(--saddle);display:block;font-size:.85rem;margin-bottom:.15rem}
+.creator .f{font-variant-numeric:tabular-nums;font-weight:700;color:var(--sage-dark);font-family:var(--sans);font-size:.85rem}
+.creator .n{display:block;font-family:var(--serif);font-style:italic;font-size:.92rem;color:var(--ink-soft);margin-top:.2rem;line-height:1.35}
+
+/* Small stat block */
+.stat-card{
+  background:var(--cream-2);
+  border-radius:12px;
+  padding:.9rem 1rem;
+  margin:.8rem 0;
+  text-align:center;
+}
+.stat-card .big{
+  font-family:var(--serif);
+  font-size:2.2rem;
+  font-weight:500;
+  color:var(--saddle);
+  display:block;
+  line-height:1;
+  margin-bottom:.3rem;
+}
+.stat-card .desc{
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:.92rem;
+  color:var(--ink-soft);
+}
+
+/* TOC FAB */
+.toc-fab{
+  position:fixed;
+  bottom:1.2rem;right:1.2rem;
+  z-index:60;
+  background:var(--saddle);
+  color:var(--cream);
+  border:none;
+  width:3.6rem;height:3.6rem;
+  border-radius:50%;
+  font-size:1.5rem;
+  box-shadow:0 4px 16px var(--shadow);
+  cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .2s;
+}
+.toc-fab:active{transform:scale(.92)}
+
+.toc-sheet{
+  position:fixed;
+  bottom:0;left:0;right:0;
+  background:var(--paper);
+  border-radius:20px 20px 0 0;
+  box-shadow:0 -8px 28px var(--shadow);
+  padding:1.3rem 1.1rem 2rem;
+  z-index:70;
+  transform:translateY(100%);
+  transition:transform .3s ease;
+  max-height:80vh;
+  overflow-y:auto;
+}
+.toc-sheet.open{transform:translateY(0)}
+.toc-sheet h3{
+  font-family:var(--serif);
+  font-style:italic;
+  font-weight:500;
+  font-size:1.2rem;
+  margin:0 0 1rem;
+  color:var(--saddle);
+  text-align:center;
+}
+.toc-sheet h3::before,.toc-sheet h3::after{content:" ❦ ";color:var(--tan);font-style:normal}
+.toc-sheet ol{
+  list-style:none;
+  padding:0;
+  margin:0;
+  counter-reset:toc;
+}
+.toc-sheet li{
+  counter-increment:toc;
+  padding:.6rem 0;
+  border-bottom:1px solid var(--cream-2);
+  display:flex;
+  align-items:center;
+  gap:.8rem;
+}
+.toc-sheet li:last-child{border-bottom:none}
+.toc-sheet li::before{
+  content:counter(toc);
+  flex:0 0 auto;
+  width:1.9rem;height:1.9rem;
+  border-radius:50%;
+  background:var(--cream-2);
+  color:var(--saddle);
+  font-family:var(--serif);
+  font-size:.9rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.toc-sheet li.done::before{background:var(--sage-dark);color:var(--cream);content:"✓"}
+.toc-sheet a{
+  color:var(--ink);
+  text-decoration:none;
+  flex:1;
+  font-family:var(--serif);
+  font-size:1rem;
+  line-height:1.35;
+}
+.toc-backdrop{
+  position:fixed;inset:0;background:rgba(42,29,19,.45);
+  z-index:65;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.toc-backdrop.open{opacity:1;pointer-events:auto}
+
+/* Footer */
+.footer{
+  text-align:center;
+  padding:3rem 1.5rem 2rem;
+  font-family:var(--serif);
+  font-style:italic;
+  color:var(--ink-soft);
+  font-size:.95rem;
+  line-height:1.6;
+}
+.footer .horseshoe{
+  font-size:1.5rem;
+  display:block;
+  margin-bottom:.8rem;
+  letter-spacing:.5em;
+  color:var(--tan);
+}
+.footer p{margin:.6rem auto;max-width:30em}
+.footer .sources{
+  font-family:var(--sans);
+  font-style:normal;
+  font-size:.7rem;
+  margin-top:1.5rem;
+  color:var(--ink-mute);
+  letter-spacing:.02em;
+  line-height:1.5;
+}
+
+/* Celebration */
+.celebrate{
+  position:fixed;
+  inset:0;
+  background:rgba(244,235,217,.97);
+  z-index:200;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:2rem;
+  animation:fadein .4s;
+}
+@media (prefers-color-scheme: dark){.celebrate{background:rgba(29,21,14,.97)}}
+.celebrate.show{display:flex}
+.celebrate-inner{max-width:24em}
+.celebrate h2{
+  font-family:var(--serif);
+  font-size:2.4rem;
+  font-weight:500;
+  font-style:italic;
+  margin:0 0 .8rem;
+  color:var(--saddle);
+}
+.celebrate p{font-family:var(--serif);font-size:1.1rem;color:var(--ink);line-height:1.55}
+.celebrate .emoji{font-size:4.5rem;margin-bottom:.7rem;animation:bounce 1.4s ease infinite}
+.celebrate button{
+  margin-top:1.6rem;
+  background:var(--saddle);color:var(--cream);
+  border:none;padding:.85rem 1.8rem;
+  border-radius:999px;
+  font-family:var(--serif);font-style:italic;
+  font-size:1rem;
+  cursor:pointer;
+}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+
+input,button,label{font-size:inherit}
+
+@media print{
+  .progress-wrap,.toc-fab,.toc-sheet,.toc-backdrop,.celebrate,.gotit{display:none!important}
+  .section{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
+  .section[data-open="false"] .section-body{max-height:none}
+  body{background:white;color:black;padding:0}
+}
+</style>
+</head>
+<body>
+
+<!-- =================== COVER =================== -->
+<header class="cover">
+  <div class="cover-content">
+    <div class="eyebrow">poradnik dla początkującej konnej twórczyni · maj 2026</div>
+    <h1>Konie, kadry,<br><em>i ludzie</em>, którzy je pokochają</h1>
+    <p class="lede">
+      Jeśli marzysz o tym, żeby dzielić swój świat z koniem i pokazać go ludziom, którzy go pokochają tak jak Ty — koniecznie poznaj kilka sekretów. Jak znaleźć swój własny klimat na TikToku? Dlaczego pierwsze trzy sekundy każdego filmu decydują o wszystkim? Co to takiego są live'y, które potrafią zmienić wszystko? Dlaczego jeden film dociera do tysięcy ludzi, a inny pozostaje niewidoczny? Odpowiedzi na te i wiele innych pytań znajdziesz w tym poradniku.
+    </p>
+    <div class="signoff">
+      <strong>Dla Ciebie, Kasiu.</strong><br>
+      Skompilowane z tego, co naprawdę mówią twórcy, którzy już przez to przeszli — żeby Twoja droga była trochę krótsza i pewniejsza.
+    </div>
+  </div>
+</header>
+
+<!-- =================== PROGRESS =================== -->
+<div class="progress-wrap">
+  <div class="progress-bar"><div class="progress-fill" id="pf"></div></div>
+  <div class="progress-label">
+    <span>Twoja podróż przez poradnik</span>
+    <span><span class="pct" id="pct">0%</span> · <button onclick="resetProgress()">zacznij od nowa</button></span>
+  </div>
+</div>
+
+<main>
+
+<!-- =================== SEKCJA 1 =================== -->
+<section class="section" data-open="true" id="s1">
+  <div class="section-head" onclick="toggle('s1')" role="button" tabindex="0">
+    <div class="num">1</div>
+    <h2>Po pierwsze — wybierz <em>jeden klimat</em></h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Świat o koniach jest ogromny — są w nim ludzie, którzy uwielbiają dressage i tacy, którzy oglądają codzienność w stajni jak najpiękniejszy serial. Są fani techniki, fani modowego stylu w siodle, fani powolnych poranków przy karmieniu i fani spektakularnych skoków. Twoim pierwszym i najważniejszym zadaniem jest wybrać <strong>jedną historię</strong>, którą będziesz opowiadać.</p>
+
+    <p>Dlaczego to takie ważne? Wyobraź sobie bibliotekarza, który próbuje ustawić Twoją książkę na odpowiedniej półce. Jeśli pierwszy Twój film jest o szczotkowaniu konia, drugi o modowym stylu jeździeckim, a trzeci o anatomii kopyt — bibliotekarz traci orientację. Nie wie, do którego działu Cię odłożyć. A jeśli on nie wie, to znaczy, że Twoich filmów nie obejrzą ludzie, którzy by je naprawdę pokochali. Algorytm TikToka działa dokładnie tak samo, jak ten bibliotekarz.</p>
+
+    <p>Czego można się trzymać? Spójrz na dziewczyny i chłopców, którzy już wybrali — każde z nich opowiada inną historię, ale za każdym razem <em>jedną</em>:</p>
+
+    <div class="creator-grid">
+      <div class="creator"><span class="h">@thee_chaotic_equestrian</span><span class="f">1,4 mln obserwujących</span><span class="n">Codzienne życie z koniem, takie jakie jest — z chaosem</span></div>
+      <div class="creator"><span class="h">@samdracott_farrier</span><span class="f">3,9 mln</span><span class="n">Tylko podkuwacz — jego pracownia, jego narzędzia, jego konie</span></div>
+      <div class="creator"><span class="h">@erinwilliams_1</span><span class="f">4,1 mln</span><span class="n">Życie wokół konia — moda, stajnia, podróże</span></div>
+      <div class="creator"><span class="h">@eirinnreid</span><span class="f">660 tys.</span><span class="n">Tylko źrebięta i hodowla — narodziny, pierwsze kroki</span></div>
+      <div class="creator"><span class="h">@malenajanee</span><span class="f">631 tys.</span><span class="n">Trening, sztuczki, praca z młodym koniem</span></div>
+      <div class="creator"><span class="h">@gioeleosssola</span><span class="f">1,7 mln</span><span class="n">Skoki przez przeszkody i artystyczna estetyka</span></div>
+    </div>
+
+    <p>Czy widzisz wzór? Każde z tych kont mogłoby rozdrabniać się na wszystkie kierunki naraz. Ale nie robi tego. Każde wybrało jeden punkt widzenia i konsekwentnie go pielęgnuje. To dlatego algorytm wie, komu je polecać — i dlatego rosną.</p>
+
+    <div class="quote">Nie chodzi o Ciebie. Widz musi zobaczyć siebie samego na Twojej stronie i w Twoich filmach. <span class="attr">Twórca, który prowadzi trzy zarabiające konta w trzech różnych klimatach</span></div>
+
+    <p>Twoim zadaniem na ten tydzień jest <strong>jedno pytanie</strong>: jeśli ktoś obejrzy pięć Twoich filmów po kolei, co powinien o Tobie zapamiętać? Jednym zdaniem. Tym jednym zdaniem zaczyna się wszystko.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="1"><label>Rozumiem — wybiorę jeden klimat i będę przy nim przez pierwsze trzy miesiące</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 2 =================== -->
+<section class="section" id="s2">
+  <div class="section-head" onclick="toggle('s2')" role="button" tabindex="0">
+    <div class="num">2</div>
+    <h2>Pierwsze <em>dwie sekundy</em> decydują o wszystkim</h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Wyobraź sobie, że ktoś przewija TikToka leżąc na kanapie. Jego kciuk porusza się prawie sam. Jeśli Twój film w pierwszych dwóch sekundach nie da mu powodu, żeby się zatrzymał — kciuk pójdzie dalej. A algorytm zapamięta: ten film nie zatrzymuje ludzi. I nie pokaże go już prawie nikomu.</p>
+
+    <p>To jest <em>jedyna</em> rzecz, co do której są zgodni wszyscy — od oficjalnych dokumentów TikToka, przez wielkie badania, aż po samych twórców, którzy o tym piszą na forach. Pierwsze dwie, najwyżej trzy sekundy. Tyle masz czasu, żeby kogoś zaciekawić.</p>
+
+    <h3>Trzy rodzaje początków, które działają</h3>
+
+    <p>Na początek warto przetestować trzy zupełnie różne sposoby otwierania filmu. Każdy z pierwszych pięciu filmów może być eksperymentem — sprawdź, który z tych trzech najlepiej zatrzymuje ludzi. Tak po prostu się dowiesz, który styl jest Twój.</p>
+
+    <p><strong>Sposób pierwszy:</strong> zaczynasz od konkretnej obietnicy. Mówisz wprost, co widz zobaczy, i czemu warto:</p>
+    <div class="hook-card" onclick="copyHook(this)">
+      <span class="label">obietnica</span>
+      Najprostszy sposób, żeby Twój koń przestał bać się plastikowej torby
+    </div>
+
+    <p><strong>Sposób drugi:</strong> otwierasz lukę w głowie widza. Mówisz coś, co rodzi pytanie, na które trzeba dostać odpowiedź:</p>
+    <div class="hook-card" onclick="copyHook(this)">
+      <span class="label">otwarte pytanie</span>
+      Przez trzydzieści dni nie używałam wodzy. Oto co się wydarzyło
+    </div>
+
+    <p><strong>Sposób trzeci:</strong> zaczynasz <em>w środku akcji</em>. Bez wstępu, bez wyjaśnienia. Najmocniejszy obraz pierwszy — kontekst dochodzi dopiero później:</p>
+    <div class="hook-card" onclick="copyHook(this)">
+      <span class="label">w środku akcji</span>
+      [klatka pierwsza: już galopujecie, kontekst dochodzi za chwilę]
+    </div>
+
+    <h3>Sekret, którego nikt nie pisze w poradnikach</h3>
+
+    <p>Jest jedna rzecz, którą piszą o niej tylko prawdziwi twórcy na forach, a nie wielkie blogi marketingowe. Brzmi to tak: jeśli Twoja nisza jest mała (a świat konny taki jest — nie ogląda Cię cały TikTok, tylko konkretne osoby), to <strong>algorytm potrzebuje pomocy</strong> w zrozumieniu, do kogo wysłać Twoje filmy.</p>
+
+    <p>Pomoc daje się przez <strong>napis na ekranie w pierwszej klatce</strong>. Nie chodzi o estetykę. Chodzi o sygnał — taki krótki, oczywisty komunikat, dzięki któremu algorytm wie: „A, ten film jest dla osób, które interesują się X". Bez tego — film zniknie. Z tym — trafi do właściwych ludzi.</p>
+
+    <p>Oto trzy gotowe przykłady, które możesz wykorzystać już w swoim pierwszym filmie. Po angielsku, bo angielszczyzna w napisach pomaga dotrzeć do większej publiczności (TikTok jest globalny, a społeczność konna szczególnie):</p>
+
+    <div class="hook-card" onclick="copyHook(this)">
+      <span class="label">napis w klatce pierwszej</span>
+      The 30 days that changed how my horse moves
+    </div>
+    <div class="hook-card" onclick="copyHook(this)">
+      <span class="label">napis w klatce pierwszej</span>
+      What gallop sounds like from the saddle
+    </div>
+    <div class="hook-card" onclick="copyHook(this)">
+      <span class="label">napis w klatce pierwszej</span>
+      POV: your green horse meets plastic bag
+    </div>
+
+    <p><em>POV</em> w ostatnim przykładzie to skrót z internetu — oznacza „perspektywa pierwszej osoby", czyli „popatrz na to moimi oczami". Bardzo popularny zwrot, którym widzowie się nawzajem zachęcają do oglądania.</p>
+
+    <h3>I jeszcze jedna nowość z 2026 roku</h3>
+
+    <p>TikTok coraz bardziej zachowuje się jak wyszukiwarka — taka jak Google, tylko z filmami. Ludzie wpisują tam pytania i czekają na odpowiedzi. To znaczy, że <strong>słowa</strong>, których używasz w napisach na ekranie i w opisie filmu, są tak samo ważne, jak treść samego filmu. Jeśli Twój film pokazuje, jak nauczyć źrebaka chodzić w kantarze — niech te słowa naprawdę pojawią się w tekście. Inaczej nikt go nie wyszuka.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="2"><label>Rozumiem — pierwsze pięć filmów to eksperyment z trzema typami początków, każdy z napisem w klatce pierwszej</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 3 =================== -->
+<section class="section" id="s3">
+  <div class="section-head" onclick="toggle('s3')" role="button" tabindex="0">
+    <div class="num">3</div>
+    <h2>Trzy filmy <em>tygodniowo</em> — nie trzy dziennie</h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Wszędzie w internecie krzyczą: „postuj codziennie!", „postuj trzy razy dziennie!", „bądź konsekwentny!". I jest w tym ziarno prawdy — konsekwencja jest naprawdę ważna. Ale jest też pułapka, którą wpadają prawie wszyscy początkujący twórcy: <strong>wypalenie</strong>.</p>
+
+    <p>Co mówią o tym dane, na które naprawdę można się powołać? Buffer — firma, która naprawdę analizuje miliony postów (nie wymyśla statystyk, tylko liczy) — sprawdziła, jaka zmiana częstotliwości najbardziej pomaga. Wynik jest taki, że ogromna różnica w jakości jest między <strong>jednym filmem tygodniowo a dwoma-pięcioma tygodniowo</strong>. Tam wzrost wyświetleń to siedemnaście procent na film. Natomiast skok z jednego dziennie do trzech dziennie — już prawie nic nie daje.</p>
+
+    <p>A sam TikTok w swoich oficjalnych dokumentach dla twórców pisze coś nieoczekiwanego: <em>„Wypalenie prowadzi do nieregularności, a nieregularność jest największym wrogiem wzrostu w algorytmie"</em>. Czyli sami właściciele platformy ostrzegają — nie wpadnij w to. Nie próbuj postować zbyt dużo, bo padniesz po dwóch tygodniach.</p>
+
+    <div class="quote">Czasem jesteś jeden film od miliona obserwujących, a czasem sto filmów od tego samego miliona. Chodzi o to, żeby trzymać się swojego rzemiosła i je doskonalić. <span class="attr">Twórca z siedmioletnim stażem na TikToku</span></div>
+
+    <h3>Co to oznacza w praktyce dla Ciebie</h3>
+
+    <p><strong>Trzy filmy tygodniowo. Te same dni, ta sama godzina.</strong> Na przykład: wtorek, czwartek, niedziela. Albo poniedziałek, środa, piątek. Wybierz dni, w których realnie będziesz mogła to zrobić — nie te idealne na papierze, tylko te prawdziwe.</p>
+
+    <p>Lepiej trzy mocne, dobrze przygotowane filmy, niż siedem nakręconych w pośpiechu o niczym. Konkretnie: <em>nie zwiększaj częstotliwości</em>, dopóki nie zobaczysz, że Twoje filmy zatrzymują ludzi (o tym, jak to sprawdzić, za chwilę). Wtedy — i tylko wtedy — możesz przyspieszać.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="3"><label>Rozumiem — trzy filmy tygodniowo, stałe dni, bez wyścigów</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 4 =================== -->
+<section class="section" id="s4">
+  <div class="section-head" onclick="toggle('s4')" role="button" tabindex="0">
+    <div class="num">4</div>
+    <h2>Małe konta <em>wygrywają zaangażowaniem</em></h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>To jest może najprzyjemniejsza wiadomość w całym tym poradniku. Pewna firma o nazwie Socialinsider zbadała dwa miliony filmów na TikToku — i wyszło im coś bardzo ciekawego.</p>
+
+    <p>Otóż konta, które mają od jednego do pięciu tysięcy obserwujących, czyli właśnie takie, którym Ty się staniesz całkiem niedługo, mają <strong>największe zaangażowanie ze wszystkich</strong>. Większe niż gwiazdy z milionami fanów. Co to znaczy? Że na każdy film procentowo więcej ludzi reaguje — komentuje, zapisuje, udostępnia — niż u dużych twórców.</p>
+
+    <div class="stat-card">
+      <span class="big">4,4%</span>
+      <span class="desc">tyle ludzi reaguje na każdy film u małych kont (1–5 tys. obserwujących).<br>To więcej niż u kont z milionem fanów.</span>
+    </div>
+
+    <p>Jest jednak druga strona tej samej monety. Bezwzględne liczby wyświetleń u małych kont w ostatnim roku <em>spadły o 59%</em>. To znaczy, że Twój film, który rok temu obejrzałoby 860 osób, dziś obejrzy 350. Świat TikToka staje się coraz bardziej skoncentrowany — większość uwagi idzie do dużych twórców.</p>
+
+    <p>Co z tego wynika dla Ciebie? Bardzo konkretna rzecz: <strong>Twoją prawdziwą miarą sukcesu nie są wyświetlenia, tylko zaangażowanie</strong>. Nie patrz, ile osób obejrzało Twój film — patrz, ile osób go zapisało, ile go udostępniło, ile zostawiło komentarz. To są prawdziwe sygnały, że Twój film coś znaczył.</p>
+
+    <p>I drugi wniosek: nie porównuj się z dużymi twórczyniami konnymi w zakresie liczby wyświetleń. Porównuj się z nimi w zakresie, jaki procent oglądających coś z Twoim filmem zrobił. Ta liczba — u Ciebie — może być wyższa niż u nich. A to oznacza, że jest jakaś prawdziwa siła w tym, co tworzysz.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="4"><label>Rozumiem — patrzę na zaangażowanie, nie na wyświetlenia</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 5 =================== -->
+<section class="section" id="s5">
+  <div class="section-head" onclick="toggle('s5')" role="button" tabindex="0">
+    <div class="num">5</div>
+    <h2>Filmy które <em>budzą reakcję</em> — nie te które ładnie wyglądają</h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Jest pewna historia, o której chcę Ci opowiedzieć. Jest to historia chłopaka, który prowadzi małe konto na TikToku o lotnictwie szybowcowym. Przez siedem miesięcy robił bardzo piękne filmy — kinowe ujęcia szybowca w chmurach, atmosferyczne nagrania, jak ze świata o pierwszym locie braci Wright. Spędzał nad każdym filmem godziny. Ludzie z jego klubu szybowcowego mówili mu, że są zachwyceni.</p>
+
+    <p>A po siedmiu miesiącach i trzydziestu ośmiu filmach miał dokładnie sto osiemdziesiąt jeden obserwujących. Bardzo zrozpaczony zapytał o radę na Reddicie.</p>
+
+    <p>Najlepszą odpowiedź, jaką dostał, brzmiała tak:</p>
+
+    <div class="quote">Twoje filmy są takie, że ludzie je oglądają i się nimi cieszą — ale <strong>nie reagują</strong>. To dlatego rośniesz wolno. Filmy, które naprawdę startują, są takie, że ludzie pod nimi piszą, oznaczają kogoś, udostępniają znajomemu. <span class="attr">Z Reddita, wątek z kwietnia 2026</span></div>
+
+    <p>I to jest moim zdaniem jedna z najważniejszych lekcji w tym całym poradniku. Bo bardzo łatwo wpaść w pułapkę robienia <em>pięknych</em> filmów, a piękne filmy często są takie, że ludzie je tylko oglądają. A potem przewijają dalej. Algorytm widzi: obejrzano, ale nikt nic nie zrobił. I wniosek — ten film nikogo nie obchodzi tak naprawdę.</p>
+
+    <h3>Co działa wolno (filmy „do oglądania")</h3>
+    <ul>
+      <li>Piękne, kinowe ujęcia galopu</li>
+      <li>Estetyczna codzienność w stajni z przyspieszonym czasem</li>
+      <li>Powolne, marzycielskie sceny dressage'u</li>
+    </ul>
+
+    <h3>Co działa szybko (filmy „do reakcji")</h3>
+    <ul>
+      <li>Pytanie do widza: „zgadnij, jaka rasa?" — ludzie odpowiadają w komentarzach</li>
+      <li>Coś kontrowersyjnego, o czym konny świat się spiera (np. tradycyjne vs łagodne metody treningu)</li>
+      <li>Sceny, w których widz mówi sobie „to ja!" — typowe momenty, które zna każda jeźdźczyni</li>
+      <li>Wstęp → niespodzianka → finał — ludzie oznaczają znajomych, żeby też zobaczyli</li>
+    </ul>
+
+    <p><strong>Praktyczna zasada:</strong> co piąty Twój film musi mieć w sobie coś, co prosi widza o reakcję. Pytanie, kontrowersję, moment do oznaczenia kogoś. Bez tego algorytm nie ma sygnału, że to się komuś podobało.</p>
+
+    <p>Pamiętaj jednak — nie wszystkie pięć filmów. To byłoby męczące i nienaturalne. <em>Co piąty.</em> Wystarczy.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="5"><label>Rozumiem — co piąty film budzi reakcję, nie tylko zachwyt</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 6 =================== -->
+<section class="section" id="s6">
+  <div class="section-head" onclick="toggle('s6')" role="button" tabindex="0">
+    <div class="num">6</div>
+    <h2>Sekret, o którym <em>nikt nie pisze</em> — transmisje na żywo</h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>To jest ta część poradnika, która może być Twoją prawdziwą supermocą. Marketingowe blogi piszą o niej rzadko, bo trudno na niej sprzedać jakiś kurs czy gotowy schemat. A jednak — twórcy, którzy naprawdę rosną, powtarzają tę samą rzecz na różnych forach:</p>
+
+    <div class="quote">Możesz robić transmisje na żywo? Mnie pozwolili to robić już przy stu obserwujących. <strong>Dziewięćdziesiąt dziewięć procent</strong> moich obserwujących pochodzi z transmisji na żywo. <span class="attr">Twórczyni, której konto z pasji wyrosło na duże</span></div>
+
+    <p>I nie jest to przypadek jednej osoby. W innym wątku ktoś dodaje:</p>
+
+    <div class="quote">Idź na żywo!! Większość moich obserwujących stamtąd. <span class="attr">Niezależne potwierdzenie tego samego</span></div>
+
+    <p>Dlaczego to działa tak dobrze? Bo bardzo mało osób na TikToku w ogóle robi transmisje na żywo. Większość tylko nagrywa filmy. To znaczy, że konkurencja w sekcji „na żywo" jest dziesięciokrotnie mniejsza niż w głównym feedzie. A TikTok bardzo chce, żeby ludzie zostawali w aplikacji jak najdłużej — dlatego boostuje transmisje na żywo i wpycha je do osób, które są w pobliżu.</p>
+
+    <h3>Jak to zacząć — bez stresu</h3>
+
+    <p>Najpierw — żebyś mogła w ogóle pójść na żywo, potrzebujesz stu obserwujących. To jest twój pierwszy mały cel po publikacji kilku filmów. Może być osiągnięty już w pierwszych dwóch tygodniach.</p>
+
+    <p>Potem — raz w tygodniu (na początku to wystarczy), wybierz spokojną porę. Na przykład <strong>niedzielne poranki</strong>, kiedy ludzie leżą jeszcze w łóżkach i przewijają telefon. To są pomysły na format, które sprawdzą się dla Ciebie:</p>
+
+    <ul>
+      <li><strong>Niedzielne porządki w stajni</strong> — szczotkowanie konia, zaplatanie grzywy, takie spokojne sceny rytmu</li>
+      <li><strong>Pytania i odpowiedzi</strong> — ludzie piszą pytania w komentarzach, Ty odpowiadasz na bieżąco</li>
+      <li><strong>Poranne karmienie i siodłanie</strong> — pokaż codzienność tak, jakby widz był obok Ciebie</li>
+      <li><strong>Trening z głośnym myśleniem</strong> — robisz coś z koniem i tłumaczysz, dlaczego robisz to właśnie tak</li>
+    </ul>
+
+    <p>Dwie zasady techniczne: transmisja musi trwać <strong>co najmniej trzydzieści minut</strong>, żeby algorytm miał czas zdecydować, czy ją pokazać szerzej. I drugą — <em>odpowiadaj na komentarze na żywo</em>. To zamknięte koło — im więcej rozmów, tym więcej algorytm dorzuca nowych widzów. Im więcej widzów, tym więcej rozmów. I tak rośniesz.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="6"><label>Rozumiem — transmisja na żywo to mój sekretny ruch po stu obserwujących</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 7 =================== -->
+<section class="section" id="s7">
+  <div class="section-head" onclick="toggle('s7')" role="button" tabindex="0">
+    <div class="num">7</div>
+    <h2>Trzydzieści minut dziennie <em>w cudzych komentarzach</em></h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Jest taka zasada na TikToku, której nikt nie tłumaczy nowym osobom. Brzmi tak: jeśli sama nie używasz aplikacji w aktywny sposób, to algorytm nie pokaże Twoich filmów innym. Brzmi dziwnie? Ale to ma sens, jeśli pomyślisz o tym z perspektywy TikToka — oni chcą promować osoby, które są częścią społeczności, a nie tylko wrzucają i czekają.</p>
+
+    <div class="quote">TikTok nie pchnie Cię w stronę innych, jeśli sama nie zaangażujesz się w innych. To znaczy: oglądaj ich filmy do końca, komentuj posty <strong>używając co najmniej pięciu prawdziwych słów</strong>, polubaj ich treść i udostępniaj. <span class="attr">Doświadczona twórczyni, której partner ma 2,3 mln obserwujących</span></div>
+
+    <h3>Twój codzienny rytuał</h3>
+
+    <p>Trzydzieści minut dziennie. Nie więcej, nie mniej. Tyle wystarczy, żeby algorytm zaczął traktować Cię jak część społeczności jeździeckiej, a nie kogoś, kto tylko wystawia filmy.</p>
+
+    <p>Krok po kroku, jak to ma wyglądać:</p>
+
+    <ol>
+      <li><strong>Wybierz dziesięć do piętnastu kont</strong> innych konnych twórców. Mieszanka — kilka małych jak Ty, kilka średnich, kilka dużych. Może być z Polski, może być z zagranicy.</li>
+      <li><strong>Obejrzyj ich filmy do końca.</strong> Nie połowicznie, nie z przewijaniem. Do samego końca. To jest pierwszy i najsilniejszy sygnał dla algorytmu, że dany temat Cię interesuje.</li>
+      <li><strong>Zostaw komentarz, który ma co najmniej pięć słów.</strong> Nie wystarczy „🔥🔥🔥". Nie wystarczy „super!". Napisz coś konkretnego — co Ci się spodobało, jakie pytanie Ci się nasunęło, co byś dodała.</li>
+      <li><strong>Polub film</strong>, jeśli naprawdę Ci się spodobał. I udostępnij komuś, jeśli sądzisz, że tę osobę by ucieszyło.</li>
+    </ol>
+
+    <p>Powtarzaj to codziennie. Nie raz w tygodniu po cztery godziny — to nie zadziała. Codziennie po trzydzieści minut. Konsekwencja jest tu kluczowa.</p>
+
+    <h3>Drugi rytuał — przy własnych filmach</h3>
+
+    <p>Po opublikowaniu każdego swojego filmu, w ciągu pierwszych <strong>sześciu godzin</strong>, odpowiadaj na <em>każdy</em> komentarz. Tak, każdy. Nawet jeśli to jest „🌸". Odpowiedz „dziękuję, że obejrzałaś! 🌸". Algorytm widzi, że pod Twoim filmem dzieje się rozmowa, i pcha go dalej.</p>
+
+    <p>To są dwa rytuały, które są zupełnie nieefektowne i nudne. Ale to są rytuały, które naprawdę robią różnicę. Ważniejsze niż dziesiąty film w tygodniu.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="7"><label>Rozumiem — komentowanie i odpowiadanie to mój codzienny zwyczaj</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 8 =================== -->
+<section class="section" id="s8">
+  <div class="section-head" onclick="toggle('s8')" role="button" tabindex="0">
+    <div class="num">8</div>
+    <h2>Pierwsze trzydzieści dni — <em>krok po kroku</em></h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Tutaj masz mały, konkretny plan na pierwsze cztery tygodnie. Każde zadanie możesz odhaczyć, kiedy je zrobisz — a postęp dodaje się do paska na samej górze tej strony.</p>
+
+    <h3>Tydzień pierwszy — Twoja decyzja</h3>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1a"><label>Mój opis profilu mówi w jednym zdaniu, kim jestem, i w drugim, co pokazuję</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1b"><label>Zdjęcie profilowe pokazuje mnie razem z koniem (nie tylko konia)</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1c"><label>Wybrałam jeden klimat z sekcji pierwszej i się go trzymam</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1d"><label>Spędziłam dwie-trzy godziny analizując trzy do pięciu kont konnych twórczyń, które robią to, co chcę robić ja</label></div>
+
+    <h3>Tydzień drugi — Twoje pierwsze trzy filmy</h3>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2a"><label>Film pierwszy (wtorek): początek typu „obietnica", długość 15–30 sekund</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2b"><label>Film drugi (czwartek): początek typu „otwarte pytanie", długość 15–30 sekund</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2c"><label>Film trzeci (niedziela): początek „w środku akcji", długość 15–30 sekund</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2d"><label>Każdy z tych filmów ma napis na ekranie w pierwszej klatce</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2e"><label>Zapisuję sobie, ile osób ogląda każdy z filmów do trzeciej sekundy</label></div>
+
+    <h3>Tydzień trzeci — pierwsza nauka</h3>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="3a"><label>Wiem, który typ początku zatrzymał najwięcej osób</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="3b"><label>Wiem, który temat zebrał najwięcej zapisów i udostępnień (nie polubień)</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="3c"><label>Robię kolejne trzy filmy w stylu zwycięzcy</label></div>
+
+    <h3>Tydzień czwarty — społeczność</h3>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4a"><label>Codziennie trzydzieści minut komentuję pod filmami innych konnych twórczyń (komentarze pięcio-słowne, nie emotki)</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4b"><label>Wykorzystałam jeden lub dwa aktualne trendy taneczne z koniem w kadrze</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4c"><label>Po stu obserwujących: pierwsza transmisja na żywo (niedziela rano, minimum trzydzieści minut)</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4d"><label>Pod każdym swoim filmem odpisuję na każdy komentarz w ciągu sześciu godzin</label></div>
+
+    <h3>Po trzydziestu dniach — chwila zatrzymania</h3>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5a"><label>Cel pierwszy osiągnięty: średnio ponad połowa oglądających zostaje do trzeciej sekundy</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5b"><label>Cel drugi osiągnięty: zaangażowanie powyżej pięciu procent</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5c"><label>Cel trzeci osiągnięty: wiem, w czym jestem dobra i ku czemu Twoja publiczność reaguje</label></div>
+
+    <p style="margin-top:1.4rem">
+      Pewnie zauważyłaś, że na liście celów <em>nie ma</em> słów „tysiąc obserwujących" ani „dziesięć tysięcy obserwujących". To celowo. Liczba obserwujących to wynik, nie cel. Wzrost przychodzi za jakością — a jakość to zatrzymywanie ludzi, reakcje i jasność klimatu.
+    </p>
+
+    <p>Pewna twórczyni weird-history (czyli dziwne historyczne fakty) napisała na forum: <em>„Trzy miesiące, trzysta obserwujących, ale jeden film złapał osiemdziesiąt tysięcy wyświetleń"</em>. To jest realistyczna ścieżka. Powoli, powoli, a potem jednego dnia — łup, i coś się stanie. Albo nie. Ale jakość, którą zbudujesz po drodze, zostanie z Tobą.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="8"><label>Rozumiem — moje cele to jakość, nie liczba obserwujących</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 9 =================== -->
+<section class="section" id="s9">
+  <div class="section-head" onclick="toggle('s9')" role="button" tabindex="0">
+    <div class="num">9</div>
+    <h2>Czego <em>nigdy</em> nie rób</h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Kiedy zaczynasz, świat marketingowych poradników będzie próbował Cię wciągnąć w różne pułapki. Tutaj jest sześć rzeczy, których nigdy nie rób. Każda z nich brzmi kusząco — i każda z nich szkodzi w długim biegu.</p>
+
+    <div class="anti">
+      <strong>Nigdy nie kupuj obserwujących, polubień ani wyświetleń.</strong> TikTok ich wykrywa szybciej, niż myślisz. A potem Twoje konto trafia do cichego cienia — film po filmie z mniejszym zasięgiem, aż w końcu w ogóle nie pokazują Cię ludziom. Buffer w swoim oficjalnym poradniku stawia tę zasadę jako numer czternaście z czternastu. Po prostu nie. Jeśli zobaczysz, że ktoś w komentarzach pisze „napisz do mnie, dam Ci szybki wzrost" — to są oszuści. Zawsze.
+    </div>
+
+    <div class="anti">
+      <strong>Nigdy nie mieszaj trzech albo więcej różnych klimatów.</strong> Konnym i fitness i moda i podróże — algorytm się gubi, nie wie, komu pokazywać Twoje filmy. Po trzech miesiącach trzymania się jednego klimatu możesz testować klimaty pokrewne. Ale nie wcześniej.
+    </div>
+
+    <div class="anti">
+      <strong>Nigdy nie postuj pięciu i więcej filmów dziennie na początku.</strong> To wygląda jak konsekwencja, ale prowadzi prosto do wypalenia. A wypalenie to przerwy, a przerwy to algorytm, który Cię zapomina. Sam TikTok o tym ostrzega.
+    </div>
+
+    <div class="anti">
+      <strong>Nigdy nie skupiaj się na liczbie obserwujących.</strong> To jest sygnał wynikowy. Liczba obserwujących wzrasta, gdy reszta jest na miejscu. Patrzenie na nią co godzinę nie pomoże — tylko Cię zniechęci. Patrz na zaangażowanie.
+    </div>
+
+    <div class="anti">
+      <strong>Nigdy nie rób spektakularnych ujęć kosztem dobra konia.</strong> Świat konny to mała branża. Każdy o tym dowie się szybciej, niż myślisz. Reputacja wraca. Twój koń jest ważniejszy od pięknej rolki.
+    </div>
+
+    <div class="anti">
+      <strong>Nigdy nie planuj „po X filmach będę miała Y obserwujących".</strong> To po prostu tak nie działa. Czasem jeden film przynosi milion ludzi. Czasem sto filmów nie przynosi nikogo. Ty kontrolujesz jakość, klimat, początek filmu, rytuał codzienny. Czasu nie kontrolujesz. Pogódź się z tym wcześnie.
+    </div>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="9"><label>Rozumiem — żadnego kupowania, żadnego rozdrabniania klimatu, żadnego wyścigu</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 10 =================== -->
+<section class="section" id="s10">
+  <div class="section-head" onclick="toggle('s10')" role="button" tabindex="0">
+    <div class="num">10</div>
+    <h2>Skąd to wszystko wiem — <em>otwarte karty</em></h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Bardzo chcę, żebyś wiedziała, że nic z tego, co przeczytałaś wyżej, nie pochodzi z marketingowej fantazji. Każde twierdzenie zostało sprawdzone w trzech krokach.</p>
+
+    <p><strong>Po pierwsze</strong> — każda statystyka pochodzi z prawdziwego źródła, które realnie zbiera dane. Najważniejsze trzy to:</p>
+
+    <ul>
+      <li><strong>Socialinsider</strong> — firma, która badała dwa miliony filmów na TikToku w latach 2024–2025. Nie zmyśla, tylko liczy. To stąd są liczby o zaangażowaniu małych kont i o spadku wyświetleń.</li>
+      <li><strong>Buffer</strong> — duża firma od narzędzi do social mediów, która zrobiła własną analizę jedenastu milionów postów. To stąd jest reguła „dwa do pięciu filmów tygodniowo daje siedemnaście procent więcej wyświetleń na film".</li>
+      <li><strong>Sam TikTok</strong> — ich oficjalne dokumenty dla twórców i komunikaty na ich blogu. To są zasady prosto od źródła.</li>
+    </ul>
+
+    <p><strong>Po drugie</strong> — wzbogaciłam to o prawdziwe głosy twórców, którzy są tam, gdzie Ty teraz. Czytałam ich wątki na forum Reddit, gdzie ludzie pytają o radę bez maskowania. Stamtąd pochodzą wszystkie cytaty w tym poradniku. To nie są specjaliści od sprzedawania kursów — to są ludzie, którzy próbują tego samego, co Ty.</p>
+
+    <p><strong>Po trzecie</strong> — wyrzuciłam wszystko, co wyglądało na czyste marketingowe oszustwo. Były strony, które wyglądały profesjonalnie, a w tle sprzedawały kupowanie obserwujących. Były strony, które cytowały „badanie z 2026 roku" bez podawania, kto to badanie zrobił. Były artykuły z czasopism, które wyglądały na poważne, a okazywały się reklamą serwisów do sztucznego nakręcania kont. Wszystko to poszło do kosza. Zostały tylko trzy najmocniejsze typy źródeł — i to one tworzą ten poradnik.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="10"><label>Rozumiem skąd biorą się fakty w tym poradniku</label></label>
+  </div></div>
+</section>
+
+<!-- =================== SEKCJA 11 =================== -->
+<section class="section" id="s11">
+  <div class="section-head" onclick="toggle('s11')" role="button" tabindex="0">
+    <div class="num">11</div>
+    <h2>Dwanaście zasad, do których <em>wracaj</em></h2>
+    <span class="caret">▾</span>
+  </div>
+  <div class="section-body"><div class="section-inner">
+
+    <p>Na koniec — dwanaście zasad, które są jak Twój wewnętrzny kompas. Kiedy się zgubisz, kiedy zawahasz się, kiedy zaczniesz wątpić — wróć tu i przeczytaj.</p>
+
+    <ol>
+      <li><strong>Cierpliwość wygrywa z częstotliwością.</strong> Trzy mocne filmy tygodniowo przez dziewięćdziesiąt dni są warte dużo więcej niż trzydzieści słabych w miesiącu.</li>
+      <li><strong>Zaangażowanie jest ważniejsze niż liczba obserwujących.</strong> Patrz, kto naprawdę reaguje na Twój film, nie ilu obserwujących masz.</li>
+      <li><strong>Najpierw klimat, dopiero potem wirality.</strong> Jeden film z innego klimatu, który nagle „strzeli", nie przyniesie Ci stałej publiczności.</li>
+      <li><strong>Nie kupuj niczego sztucznego.</strong> Obserwujących, polubień, wyświetleń, komentarzy. Nigdy.</li>
+      <li><strong>TikTok analytics mówi prawdę, Twoje przeczucia często kłamią.</strong> Codziennie sprawdzaj, co liczby Ci pokazują.</li>
+      <li><strong>Trzydzieści minut komentowania dziennie jest cenniejsze niż jeszcze jeden film.</strong> Komentarze pięcio-słowne, oglądanie do końca. Codziennie.</li>
+      <li><strong>Twoja widownia wyczuwa nadprodukcję.</strong> Konny świat szczególnie. Pokazuj prawdziwą codzienność, nie postać z reklamy.</li>
+      <li><strong>Reakcja bije zachwyt.</strong> Co piąty film ma być taki, że ktoś chce komentować, oznaczać, udostępniać.</li>
+      <li><strong>Napis w pierwszej klatce mówi algorytmowi, komu pokazać Twój film.</strong> Bez tego — nikt nie znajdzie Twoich filmów.</li>
+      <li><strong>Transmisje na żywo to ukryta supermoc.</strong> Od stu obserwujących. Nie czekaj zbyt długo.</li>
+      <li><strong>„Co widz zobaczy w tym filmie z siebie?"</strong> — to jest pytanie, które warto sobie zadawać przed każdym ujęciem.</li>
+      <li><strong>Czasu wzrostu nie kontrolujesz.</strong> Kontrolujesz jakość, klimat, początek filmu, codzienny rytuał. Reszta to los — i to jest w porządku.</li>
+    </ol>
+
+    <p>Skopiuj sobie te dwanaście zasad i powieś je obok lustra, albo nad biurkiem, albo w stajni — gdziekolwiek je zobaczysz, gdy Ci się zachce odpuścić. One są Twoim drogowskazem.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="11"><label>Te dwanaście zasad to mój kompas — wracam tu, gdy gubię drogę</label></label>
+  </div></div>
+</section>
+
+</main>
+
+<!-- =================== FOOTER =================== -->
+<footer class="footer">
+  <span class="horseshoe">𓃵 ❦ 𓃵 ❦ 𓃵</span>
+  <p>Cała ta praca została zrobiona z myślą o jednej osobie — o Tobie, Kasiu.</p>
+  <p>Algorytm Cię znajdzie, jeśli będziesz konsekwentna, cierpliwa i wierna swojemu klimatowi. To nie jest droga na skróty. To jest droga na poważnie.</p>
+  <p>Powodzenia.</p>
+  <div class="sources">
+    Źródła: Socialinsider 2026 (analiza 2 mln filmów) · Buffer (analiza 11 mln postów) · TikTok Creator Academy · Reddit r/socialmedia, r/TikTokMonetizing, r/Equestrian · Feedspot · Maj 2026
+  </div>
+</footer>
+
+<!-- =================== TOC =================== -->
+<button class="toc-fab" onclick="toggleTOC()" aria-label="Spis treści">☰</button>
+<div class="toc-backdrop" id="tocBack" onclick="toggleTOC()"></div>
+<div class="toc-sheet" id="tocSheet">
+  <h3>Twoja podróż</h3>
+  <ol>
+    <li><a href="#s1" onclick="closeAfter()">Wybór jednego klimatu</a></li>
+    <li><a href="#s2" onclick="closeAfter()">Pierwsze dwie sekundy</a></li>
+    <li><a href="#s3" onclick="closeAfter()">Trzy filmy tygodniowo</a></li>
+    <li><a href="#s4" onclick="closeAfter()">Małe konta wygrywają zaangażowaniem</a></li>
+    <li><a href="#s5" onclick="closeAfter()">Filmy które budzą reakcję</a></li>
+    <li><a href="#s6" onclick="closeAfter()">Transmisje na żywo</a></li>
+    <li><a href="#s7" onclick="closeAfter()">Trzydzieści minut w komentarzach</a></li>
+    <li><a href="#s8" onclick="closeAfter()">Pierwsze trzydzieści dni</a></li>
+    <li><a href="#s9" onclick="closeAfter()">Czego nigdy nie rób</a></li>
+    <li><a href="#s10" onclick="closeAfter()">Skąd to wiem</a></li>
+    <li><a href="#s11" onclick="closeAfter()">Dwanaście zasad</a></li>
+  </ol>
+</div>
+
+<!-- =================== CELEBRATION =================== -->
+<div class="celebrate" id="celebrate">
+  <div class="celebrate-inner">
+    <div class="emoji">🐎</div>
+    <h2>Cała droga przebyta!</h2>
+    <p>Przeszłaś przez wszystkie jedenaście sekcji. Wiesz już więcej, niż dziewięć na dziesięć osób zaczynających na TikToku. Teraz najważniejsze — zacznij. Wracaj tu, kiedy będziesz potrzebować przypomnienia.</p>
+    <button onclick="document.getElementById('celebrate').classList.remove('show')">Idę robić pierwszy film</button>
+  </div>
+</div>
+
+<script>
+const STORE_KEY="kasia_tiktok_playbook_v2";
+const state = JSON.parse(localStorage.getItem(STORE_KEY) || '{"checkpoints":{},"tasks":{},"openSections":{"s1":true}}');
+
+function save(){localStorage.setItem(STORE_KEY, JSON.stringify(state))}
+
+function toggle(id){
+  const s=document.getElementById(id);
+  const open=s.getAttribute("data-open")==="true";
+  s.setAttribute("data-open", open?"false":"true");
+  state.openSections[id]=!open;
+  save();
+}
+
+function copyHook(el){
+  const txt = el.childNodes[el.childNodes.length-1].textContent.trim();
+  if(navigator.clipboard){
+    navigator.clipboard.writeText(txt).then(()=>{
+      el.classList.add("copied");
+      setTimeout(()=>el.classList.remove("copied"), 1800);
+    }).catch(()=>{
+      el.classList.add("copied");
+      setTimeout(()=>el.classList.remove("copied"), 1800);
+    });
+  }
+}
+
+function taskToggle(el){
+  const cb = el.querySelector("input");
+  if(event.target.tagName !== "INPUT") cb.checked = !cb.checked;
+  state.tasks[cb.dataset.task] = cb.checked;
+  updateProgress();
+  save();
+}
+
+function updateProgress(){
+  const total = 11 + 16;
+  let done = 0;
+  document.querySelectorAll("[data-checkpoint]").forEach(cb=>{ if(cb.checked) done++; });
+  document.querySelectorAll("[data-task]").forEach(cb=>{ if(cb.checked) done++; });
+  const pct = Math.round(done/total*100);
+  document.getElementById("pf").style.width = pct+"%";
+  document.getElementById("pct").textContent = pct+"%";
+
+  document.querySelectorAll("[data-checkpoint]").forEach(cb=>{
+    const sec = cb.closest(".section");
+    if(cb.checked) sec.setAttribute("data-status","done");
+    else sec.removeAttribute("data-status");
+  });
+
+  document.querySelectorAll(".toc-sheet li").forEach((li,i)=>{
+    const id="s"+(i+1);
+    const cb = document.querySelector(`#${id} [data-checkpoint]`);
+    if(cb && cb.checked) li.classList.add("done");
+    else li.classList.remove("done");
+  });
+
+  if(pct >= 100 && !state.celebrated){
+    state.celebrated = true;
+    save();
+    setTimeout(()=>document.getElementById("celebrate").classList.add("show"), 500);
+  }
+}
+
+function resetProgress(){
+  if(!confirm("Na pewno chcesz zacząć od nowa?")) return;
+  localStorage.removeItem(STORE_KEY);
+  location.reload();
+}
+
+function toggleTOC(){
+  document.getElementById("tocSheet").classList.toggle("open");
+  document.getElementById("tocBack").classList.toggle("open");
+}
+function closeAfter(){setTimeout(toggleTOC, 100)}
+
+document.addEventListener("DOMContentLoaded",()=>{
+  document.querySelectorAll("[data-checkpoint]").forEach(cb=>{
+    if(state.checkpoints[cb.dataset.checkpoint]) cb.checked = true;
+    cb.addEventListener("change",()=>{
+      state.checkpoints[cb.dataset.checkpoint] = cb.checked;
+      updateProgress();
+      save();
+    });
+  });
+  document.querySelectorAll("[data-task]").forEach(cb=>{
+    if(state.tasks[cb.dataset.task]) cb.checked = true;
+    cb.addEventListener("change",()=>{
+      state.tasks[cb.dataset.task] = cb.checked;
+      updateProgress();
+      save();
+    });
+  });
+  Object.entries(state.openSections).forEach(([id,open])=>{
+    const s=document.getElementById(id);
+    if(s) s.setAttribute("data-open", open?"true":"false");
+  });
+  updateProgress();
+});
+
+document.querySelectorAll(".section-head").forEach(h=>{
+  h.addEventListener("keydown",e=>{
+    if(e.key==="Enter"||e.key===" "){
+      e.preventDefault();
+      h.click();
+    }
+  });
+});
+</script>
+
+</body>
+</html>
