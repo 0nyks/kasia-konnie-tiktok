@@ -3,49 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#3d2817" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4ebd9" media="(prefers-color-scheme: light)">
-<title>Poradnik Konnej Twórczyni · dla Kasi</title>
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23a07852'/%3E%3Ctext y='52' x='6' font-size='52'%3E%F0%9F%90%8E%3C/text%3E%3C/svg%3E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%90%8E%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#2a1d20" media="(prefers-color-scheme: dark)">
+<title>Bajka o Kasi-Kucu, która chciała pokazać światu swoją grzywę</title>
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23f4d0d0'/%3E%3Ctext y='52' x='6' font-size='52'%3E%F0%9F%A6%84%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%A6%84%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  --cream:#f4ebd9;
-  --cream-2:#ede0c6;
-  --cream-3:#e3d2b0;
-  --paper:#fbf6ea;
-  --ink:#2a1d13;
-  --ink-soft:#5b4737;
-  --ink-mute:#806655;
-  --tan:#a07852;
-  --saddle:#7a4f2f;
-  --sage:#7d8c6f;
-  --sage-dark:#56664b;
-  --rust:#a8472c;
-  --gold:#c6993f;
-  --rose:#c08379;
-  --shadow:rgba(58,32,15,.12);
-  --serif:"Iowan Old Style","Big Caslon","Hoefler Text","Cormorant Garamond","Source Serif Pro",Georgia,serif;
+  --cream:#fbf2e3;
+  --cream-2:#f4e6cf;
+  --cream-3:#ebd5b1;
+  --paper:#fff8eb;
+  --ink:#3d2818;
+  --ink-soft:#6b513e;
+  --ink-mute:#90765d;
+  --tan:#c79468;
+  --saddle:#8b5a3c;
+  --sage:#9bb087;
+  --sage-dark:#6b8059;
+  --rose:#e8a8a8;
+  --rose-deep:#c97e7e;
+  --pink-soft:#fadada;
+  --lavender:#d8c7e8;
+  --gold:#deb95f;
+  --sunset:#e89a6a;
+  --shadow:rgba(139,90,60,.15);
+  --shadow-pink:rgba(232,168,168,.25);
+  --serif:"Iowan Old Style","Hoefler Text","Cormorant Garamond","Big Caslon",Georgia,serif;
+  --display:"Snell Roundhand","Lucida Handwriting","Apple Chancery","Iowan Old Style",cursive;
   --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
-  --mono:"SF Mono",ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --cream:#1d150e;
-    --cream-2:#26190f;
-    --cream-3:#2f2014;
-    --paper:#2a1d13;
-    --ink:#f3e4ce;
-    --ink-soft:#d3b894;
-    --ink-mute:#a48a6e;
-    --tan:#c79468;
-    --saddle:#d39668;
-    --sage:#9bb087;
-    --sage-dark:#7a8c69;
-    --rust:#d96b48;
-    --gold:#dcae5a;
-    --rose:#d8a399;
-    --shadow:rgba(0,0,0,.4);
+    --cream:#1f1611;
+    --cream-2:#2a1d15;
+    --cream-3:#34251b;
+    --paper:#2f2018;
+    --ink:#f5e4cf;
+    --ink-soft:#d4b797;
+    --ink-mute:#a88c70;
+    --tan:#d4a378;
+    --saddle:#deaa7a;
+    --sage:#a8be94;
+    --sage-dark:#88a073;
+    --rose:#f2c0c0;
+    --rose-deep:#d8979a;
+    --pink-soft:#3d2628;
+    --lavender:#e6d3f5;
+    --gold:#e8c878;
+    --sunset:#f0b487;
+    --shadow:rgba(0,0,0,.45);
+    --shadow-pink:rgba(216,151,154,.2);
   }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -54,108 +62,168 @@ body{
   margin:0;
   font-family:var(--serif);
   font-size:18px;
-  line-height:1.7;
+  line-height:1.75;
   color:var(--ink);
   background:var(--cream);
   background-image:
-    radial-gradient(circle at 20% 10%, rgba(160,120,82,.07) 0, transparent 40%),
-    radial-gradient(circle at 80% 60%, rgba(125,140,111,.06) 0, transparent 45%),
-    radial-gradient(circle at 50% 90%, rgba(192,131,121,.04) 0, transparent 40%);
-  padding-bottom:7rem;
+    radial-gradient(circle at 20% 10%, rgba(232,168,168,.10) 0, transparent 40%),
+    radial-gradient(circle at 80% 60%, rgba(216,199,232,.08) 0, transparent 45%),
+    radial-gradient(circle at 50% 90%, rgba(155,176,135,.07) 0, transparent 40%),
+    radial-gradient(circle at 10% 80%, rgba(222,185,95,.06) 0, transparent 35%);
+  padding-bottom:8rem;
   -webkit-font-smoothing:antialiased;
+  position:relative;
+  overflow-x:hidden;
+}
+
+/* Floating petals decoration */
+.petal{
+  position:fixed;
+  pointer-events:none;
+  opacity:0;
+  animation:float 14s linear infinite;
+  z-index:1;
+  font-size:1.3rem;
+}
+@keyframes float{
+  0%{transform:translateY(-20vh) rotate(0);opacity:0}
+  10%{opacity:.55}
+  90%{opacity:.55}
+  100%{transform:translateY(110vh) rotate(360deg);opacity:0}
 }
 
 /* ===== Cover ===== */
 .cover{
-  min-height:92vh;
+  min-height:96vh;
   display:flex;
   flex-direction:column;
-  justify-content:flex-end;
+  justify-content:center;
   padding:3.5rem 1.5rem 2.5rem;
   position:relative;
-  border-bottom:1px solid var(--cream-2);
   overflow:hidden;
+  border-bottom:3px double var(--rose);
 }
 .cover::before{
   content:"";
   position:absolute;
-  top:-10%;right:-15%;
-  width:60vw;height:60vw;max-width:480px;max-height:480px;
-  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' opacity='.08'><path fill='%237a4f2f' d='M40 130c5-20 15-40 30-55 12-12 28-18 44-18 8 0 12 4 14 10s0 12-6 16c-10 6-22 8-30 16-10 10-14 26-10 38 2 8-2 14-10 14-18 0-28-8-32-21z'/></svg>") center/contain no-repeat;
+  inset:0;
+  background:
+    radial-gradient(ellipse at top right, rgba(232,168,168,.18) 0%, transparent 55%),
+    radial-gradient(ellipse at bottom left, rgba(155,176,135,.15) 0%, transparent 55%),
+    radial-gradient(ellipse at center, rgba(250,218,218,.12) 0%, transparent 70%);
   pointer-events:none;
 }
-.cover::after{
-  content:"";
+.cover-pony{
   position:absolute;
-  inset:0;
-  background:linear-gradient(180deg, transparent 65%, var(--cream) 100%);
+  top:8%;right:-8%;
+  width:55vw;max-width:380px;
+  opacity:.5;
   pointer-events:none;
+  animation:gentle-bob 6s ease-in-out infinite;
+}
+@keyframes gentle-bob{
+  0%,100%{transform:translateY(0) rotate(-3deg)}
+  50%{transform:translateY(-12px) rotate(-1deg)}
 }
 .cover-content{position:relative;z-index:2}
+
 .eyebrow{
   font-family:var(--serif);
   font-style:italic;
   font-size:1rem;
-  color:var(--saddle);
-  letter-spacing:.02em;
-  margin-bottom:1rem;
+  color:var(--rose-deep);
+  letter-spacing:.04em;
+  margin-bottom:.5rem;
+  display:flex;
+  align-items:center;
+  gap:.5rem;
 }
+.eyebrow::before,.eyebrow::after{content:"✿";color:var(--rose);font-style:normal}
+
 .cover h1{
   font-family:var(--serif);
   font-weight:500;
-  font-size:clamp(2.2rem, 8vw, 3.4rem);
-  line-height:1.05;
-  margin:0 0 1.2rem;
+  font-size:clamp(2rem, 7.5vw, 3.2rem);
+  line-height:1.1;
+  margin:.5rem 0 1.2rem;
   letter-spacing:-.015em;
 }
-.cover h1 em{color:var(--rust);font-style:italic;font-weight:500}
-.cover .lede{
+.cover h1 em{color:var(--rose-deep);font-style:italic;font-weight:500}
+.cover h1 .quill{display:block;font-family:var(--display);font-size:1.4em;line-height:1;color:var(--saddle);margin-bottom:.2em;letter-spacing:0;text-transform:none}
+
+.cover .opening{
   font-family:var(--serif);
-  font-size:1.15rem;
-  line-height:1.55;
-  color:var(--ink-soft);
+  font-size:1.1rem;
+  line-height:1.65;
+  color:var(--ink);
   max-width:34em;
-  margin:1rem 0 1.5rem;
+  margin:1rem 0 1.3rem;
+  font-style:italic;
 }
+.cover .opening::first-letter{
+  font-family:var(--display);
+  font-size:3.5em;
+  float:left;
+  line-height:.85;
+  padding:.05em .12em 0 0;
+  color:var(--rose-deep);
+  font-style:normal;
+}
+
 .cover .signoff{
   font-family:var(--serif);
   font-style:italic;
   font-size:1rem;
   color:var(--saddle);
   margin-top:1.5rem;
-  padding-top:1.5rem;
-  border-top:1px solid var(--cream-3);
+  padding:1rem 1.2rem;
+  border-radius:14px;
+  background:linear-gradient(135deg, rgba(250,218,218,.4), rgba(255,248,235,.6));
   max-width:32em;
+  border-left:3px solid var(--rose);
+  line-height:1.55;
 }
-.cover .signoff strong{font-style:normal;font-weight:500}
+.cover .signoff strong{font-style:normal;color:var(--rose-deep);font-weight:500}
 
 /* ===== Progress bar ===== */
 .progress-wrap{
   position:sticky;
   top:0;
   z-index:50;
-  background:rgba(244,235,217,.92);
-  border-bottom:1px solid var(--cream-2);
+  background:rgba(251,242,227,.94);
+  border-bottom:1px solid var(--cream-3);
   padding:.55rem 1rem .5rem;
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
 }
 @media (prefers-color-scheme: dark){
-  .progress-wrap{background:rgba(29,21,14,.92)}
+  .progress-wrap{background:rgba(31,22,17,.94)}
 }
 .progress-bar{
-  height:5px;
-  background:var(--cream-2);
+  height:6px;
+  background:var(--cream-3);
   border-radius:3px;
   overflow:hidden;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.04);
 }
 .progress-fill{
   height:100%;
   width:0%;
-  background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose));
-  transition:width .4s ease;
+  background:linear-gradient(90deg,var(--rose),var(--gold),var(--sage));
+  transition:width .5s cubic-bezier(.5,0,.2,1);
   border-radius:3px;
+  position:relative;
 }
+.progress-fill::after{
+  content:"✨";
+  position:absolute;
+  right:-.2rem;top:50%;
+  transform:translateY(-50%);
+  font-size:.85rem;
+  opacity:.9;
+  display:none;
+}
+.progress-fill.active::after{display:block}
 .progress-label{
   display:flex;
   justify-content:space-between;
@@ -166,7 +234,7 @@ body{
   color:var(--ink-mute);
   margin-top:.35rem;
 }
-.progress-label .pct{font-variant-numeric:tabular-nums;font-weight:700;color:var(--saddle);font-style:normal}
+.progress-label .pct{font-variant-numeric:tabular-nums;font-weight:700;color:var(--rose-deep);font-style:normal}
 .progress-label button{
   background:none;border:none;color:var(--ink-mute);
   font-family:var(--serif);font-style:italic;
@@ -174,46 +242,62 @@ body{
 }
 
 /* ===== Sections ===== */
-main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
+main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto;position:relative;z-index:2}
 
 .section{
   background:var(--paper);
-  border:1px solid var(--cream-2);
-  border-radius:18px;
-  margin:1.1rem 0;
-  box-shadow:0 1px 4px var(--shadow);
+  border:1px solid var(--cream-3);
+  border-radius:22px;
+  margin:1.4rem 0;
+  box-shadow:0 2px 8px var(--shadow-pink);
   overflow:hidden;
-  transition:box-shadow .25s ease, border-color .25s ease;
+  transition:box-shadow .3s ease, border-color .3s ease, transform .3s ease;
+  position:relative;
 }
-.section:focus-within{box-shadow:0 4px 18px var(--shadow)}
+.section::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:4px;
+  background:linear-gradient(90deg, var(--rose), var(--gold), var(--sage), var(--rose));
+  opacity:.6;
+}
+.section:focus-within{box-shadow:0 6px 22px var(--shadow-pink)}
 .section[data-status="done"]{border-color:var(--sage)}
-.section[data-status="done"] .num{background:var(--sage-dark);color:var(--cream)}
-.section[data-status="done"] .num::after{content:"✓";position:absolute;top:-4px;right:-4px;background:var(--gold);color:var(--ink);width:1.2rem;height:1.2rem;border-radius:50%;font-size:.7rem;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:700;border:2px solid var(--paper)}
+.section[data-status="done"] .num{background:var(--sage-dark);color:var(--paper)}
+.section[data-status="done"] .num::after{
+  content:"💖";
+  position:absolute;
+  top:-6px;right:-8px;
+  font-size:.95rem;
+  filter:drop-shadow(0 1px 1px rgba(0,0,0,.15));
+}
 
 .section-head{
   display:flex;
   align-items:flex-start;
   gap:1rem;
-  padding:1.1rem 1.1rem;
+  padding:1.2rem 1.1rem;
   cursor:pointer;
   user-select:none;
   -webkit-user-select:none;
   position:relative;
 }
-.section-head:focus-visible{outline:2px solid var(--saddle);outline-offset:-2px}
+.section-head:focus-visible{outline:2px solid var(--rose-deep);outline-offset:-2px}
 .num{
   flex:0 0 auto;
-  width:2.4rem;height:2.4rem;
+  width:2.6rem;height:2.6rem;
   border-radius:50%;
-  background:var(--cream-3);
-  color:var(--saddle);
+  background:linear-gradient(135deg, var(--cream-3), var(--cream-2));
+  color:var(--rose-deep);
   font-family:var(--serif);
   font-weight:500;
-  font-size:1.15rem;
+  font-size:1.2rem;
   display:flex;align-items:center;justify-content:center;
-  transition:all .25s;
+  transition:all .3s;
   position:relative;
-  margin-top:.15rem;
+  margin-top:.1rem;
+  box-shadow:0 1px 3px var(--shadow);
 }
 .section-head h2{
   margin:0;
@@ -225,75 +309,102 @@ main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
   flex:1;
   color:var(--ink);
 }
-.section-head h2 em{font-style:italic;color:var(--saddle)}
+.section-head h2 em{font-style:italic;color:var(--rose-deep)}
+.section-head h2 .small{
+  display:block;
+  font-family:var(--display);
+  font-size:.85rem;
+  color:var(--saddle);
+  font-style:normal;
+  font-weight:400;
+  letter-spacing:.02em;
+  margin-bottom:.15rem;
+  opacity:.85;
+}
 .section-head .caret{
   flex:0 0 auto;
-  color:var(--tan);
+  color:var(--rose);
   transition:transform .3s ease;
-  font-size:1rem;
-  margin-top:.6rem;
+  font-size:1.1rem;
+  margin-top:.7rem;
 }
 .section[data-open="true"] .section-head .caret{transform:rotate(180deg)}
 
 .section-body{
   max-height:0;
   overflow:hidden;
-  transition:max-height .4s ease;
+  transition:max-height .5s ease;
 }
-.section[data-open="true"] .section-body{max-height:10000px}
-.section-inner{padding:0 1.2rem 1.4rem}
+.section[data-open="true"] .section-body{max-height:12000px}
+.section-inner{padding:0 1.3rem 1.5rem}
 .section-inner > *:first-child{margin-top:.4rem}
 
-/* Typography inside sections */
-.section p{margin:.85rem 0;line-height:1.7}
+/* Decorative ornament before first paragraph */
+.section-inner::before{
+  content:"❀ ❤ ❀";
+  display:block;
+  text-align:center;
+  color:var(--rose);
+  font-size:.85rem;
+  letter-spacing:1em;
+  padding-left:1em;
+  margin-bottom:.8rem;
+  opacity:.7;
+}
+
+/* Typography */
+.section p{margin:.9rem 0;line-height:1.75}
 .section p:first-of-type::first-letter{
-  font-family:var(--serif);
-  font-size:2.6em;
+  font-family:var(--display);
+  font-size:3.4em;
   float:left;
-  line-height:.9;
-  padding:.1em .15em 0 0;
-  color:var(--saddle);
+  line-height:.85;
+  padding:.08em .15em 0 0;
+  color:var(--rose-deep);
   font-weight:500;
 }
+.section-inner > p:not(:first-of-type)::first-letter{font-size:1em;float:none;padding:0;color:inherit;font-family:inherit;font-weight:inherit}
+
 .section h3{
   font-family:var(--serif);
   font-weight:500;
   font-style:italic;
-  font-size:1.15rem;
-  margin:1.6rem 0 .6rem;
-  color:var(--saddle);
+  font-size:1.18rem;
+  margin:1.7rem 0 .7rem;
+  color:var(--rose-deep);
+  text-align:center;
 }
-.section h3::before{content:"✦ ";color:var(--tan);font-style:normal}
-.section ul,.section ol{padding-left:1.3rem;margin:.7rem 0}
-.section li{margin:.5rem 0;line-height:1.6}
+.section h3::before,.section h3::after{content:" ✿ ";color:var(--gold);font-style:normal}
+
+.section ul,.section ol{padding-left:1.4rem;margin:.8rem 0}
+.section li{margin:.55rem 0;line-height:1.65}
+.section ul li::marker{content:"🌸 "}
 .section strong{color:var(--ink);font-weight:600}
-.section em{color:var(--ink-soft)}
+.section em{color:var(--ink-soft);font-style:italic}
 
-/* Drop cap only on first paragraph of section-inner */
-.section-inner > p:not(:first-of-type)::first-letter{font-size:1em;float:none;padding:0;color:inherit}
-
-/* Pull quote */
+/* Story quote */
 .quote{
-  background:linear-gradient(135deg, var(--cream-3) 0%, var(--cream-2) 100%);
-  border-left:4px solid var(--saddle);
-  padding:1rem 1.1rem .85rem;
-  margin:1.2rem 0;
-  border-radius:0 12px 12px 0;
+  background:linear-gradient(135deg, var(--pink-soft) 0%, var(--cream-2) 100%);
+  border-left:4px solid var(--rose-deep);
+  padding:1.1rem 1.2rem .9rem;
+  margin:1.3rem 0;
+  border-radius:0 18px 18px 0;
   font-family:var(--serif);
   font-style:italic;
-  font-size:1.02rem;
-  line-height:1.55;
+  font-size:1.05rem;
+  line-height:1.6;
   color:var(--ink);
   position:relative;
+  box-shadow:0 2px 8px var(--shadow-pink);
 }
 .quote::before{
   content:"„";
   position:absolute;
-  top:-.6rem;left:.5rem;
-  font-size:3rem;
+  top:-.7rem;left:.5rem;
+  font-size:3.2rem;
   font-family:var(--serif);
-  color:var(--tan);
-  opacity:.5;
+  color:var(--rose);
+  opacity:.6;
   line-height:1;
   font-style:normal;
 }
@@ -303,7 +414,7 @@ main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
   font-family:var(--sans);
   font-size:.78rem;
   color:var(--ink-mute);
-  margin-top:.6rem;
+  margin-top:.7rem;
   letter-spacing:.01em;
 }
 .quote .attr::before{content:"— "}
@@ -312,61 +423,74 @@ main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
 .gotit{
   display:flex;
   align-items:center;
-  gap:.85rem;
-  background:linear-gradient(180deg,var(--cream-2),var(--paper));
-  border:1px dashed var(--tan);
-  border-radius:12px;
-  padding:.8rem 1rem;
-  margin:1.5rem 0 .3rem;
+  gap:.9rem;
+  background:linear-gradient(135deg, var(--pink-soft) 0%, var(--cream-2) 100%);
+  border:2px dashed var(--rose);
+  border-radius:16px;
+  padding:.95rem 1.1rem;
+  margin:1.7rem 0 .3rem;
   cursor:pointer;
   user-select:none;
   -webkit-user-select:none;
-  transition:all .25s ease;
+  transition:all .3s ease;
+  position:relative;
 }
-.gotit:hover,.gotit:focus-within{border-color:var(--saddle);background:linear-gradient(180deg,var(--cream-3),var(--cream-2))}
+.gotit::before{
+  content:"✨";
+  position:absolute;
+  top:-.6rem;left:1rem;
+  font-size:1.1rem;
+  filter:drop-shadow(0 1px 2px rgba(0,0,0,.1));
+}
+.gotit:hover,.gotit:focus-within{border-color:var(--rose-deep);transform:translateY(-1px);box-shadow:0 4px 12px var(--shadow-pink)}
 .gotit input{
   appearance:none;-webkit-appearance:none;
-  width:1.7rem;height:1.7rem;
-  border:2px solid var(--tan);
+  width:1.85rem;height:1.85rem;
+  border:2.5px solid var(--rose);
   border-radius:50%;
   background:var(--paper);
   cursor:pointer;
   position:relative;
   flex:0 0 auto;
-  transition:all .3s ease;
+  transition:all .35s ease;
 }
 .gotit input:checked{
-  background:var(--sage-dark);
-  border-color:var(--sage-dark);
-  transform:scale(1.05);
+  background:var(--rose-deep);
+  border-color:var(--rose-deep);
+  transform:scale(1.1);
 }
 .gotit input:checked::after{
-  content:"✓";
+  content:"💖";
   position:absolute;
   top:50%;left:50%;
   transform:translate(-50%,-55%);
-  color:var(--cream);
-  font-weight:700;
-  font-size:1.05rem;
+  font-size:1rem;
 }
 .gotit label{
   flex:1;
   font-family:var(--serif);
   font-style:italic;
-  font-size:1rem;
+  font-size:1.02rem;
   color:var(--ink-soft);
   cursor:pointer;
-  line-height:1.4;
+  line-height:1.45;
 }
-.gotit input:checked ~ label{color:var(--sage-dark)}
+.gotit input:checked ~ label{color:var(--rose-deep)}
 
 /* Task list */
+.task-group-title{
+  font-family:var(--display);
+  font-size:1.4rem;
+  text-align:center;
+  margin:1.5rem 0 .5rem;
+  color:var(--saddle);
+}
 .task{
   display:flex;
   align-items:flex-start;
-  gap:.75rem;
-  padding:.65rem .3rem;
-  border-bottom:1px solid var(--cream-2);
+  gap:.85rem;
+  padding:.75rem .35rem;
+  border-bottom:1px dashed var(--cream-3);
   cursor:pointer;
   -webkit-user-select:none;user-select:none;
 }
@@ -374,50 +498,51 @@ main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
 .task input{
   appearance:none;-webkit-appearance:none;
   flex:0 0 auto;
-  width:1.35rem;height:1.35rem;
-  border:2px solid var(--tan);
-  border-radius:6px;
+  width:1.45rem;height:1.45rem;
+  border:2px solid var(--rose);
+  border-radius:7px;
   background:var(--paper);
   margin-top:.18rem;
   cursor:pointer;
   position:relative;
-  transition:all .2s;
+  transition:all .25s;
 }
-.task input:checked{background:var(--saddle);border-color:var(--saddle)}
+.task input:checked{background:var(--rose-deep);border-color:var(--rose-deep)}
 .task input:checked::after{
   content:"✓";position:absolute;top:50%;left:50%;
-  transform:translate(-50%,-55%);color:var(--cream);font-size:.9rem;font-weight:700;
+  transform:translate(-50%,-55%);color:var(--paper);font-size:.95rem;font-weight:700;
 }
-.task label{flex:1;cursor:pointer;line-height:1.55;font-family:var(--serif);font-size:1rem}
-.task input:checked ~ label{color:var(--ink-mute);text-decoration:line-through;text-decoration-color:var(--tan)}
+.task label{flex:1;cursor:pointer;line-height:1.6;font-family:var(--serif);font-size:1.01rem}
+.task input:checked ~ label{color:var(--ink-mute);text-decoration:line-through;text-decoration-color:var(--rose)}
 
-/* Hook cards — kopiowalne */
+/* Hook cards */
 .hook-card{
-  background:var(--cream-2);
-  border-radius:12px;
-  padding:.85rem 1rem;
-  margin:.65rem 0;
+  background:linear-gradient(135deg, var(--cream-2) 0%, var(--pink-soft) 100%);
+  border-radius:14px;
+  padding:.95rem 1.1rem;
+  margin:.75rem 0;
   font-family:var(--serif);
   font-style:italic;
-  font-size:1.02rem;
+  font-size:1.04rem;
   position:relative;
   cursor:pointer;
-  transition:all .2s;
-  border:1px solid transparent;
+  transition:all .25s;
+  border:1.5px solid transparent;
+  box-shadow:0 1px 3px var(--shadow-pink);
 }
-.hook-card:hover{background:var(--cream-3);border-color:var(--tan)}
+.hook-card:hover{border-color:var(--rose);transform:translateY(-1px);box-shadow:0 3px 10px var(--shadow-pink)}
 .hook-card::after{
-  content:"dotknij, by skopiować";
+  content:"dotknij, by skopiować ✨";
   position:absolute;
-  top:.35rem;right:.7rem;
+  top:.4rem;right:.85rem;
   font-family:var(--sans);
   font-style:normal;
   font-size:.65rem;
-  color:var(--tan);
+  color:var(--rose-deep);
   letter-spacing:.02em;
-  opacity:.65;
+  opacity:.7;
 }
-.hook-card.copied::after{content:"✓ skopiowane";color:var(--sage-dark);opacity:1}
+.hook-card.copied::after{content:"✓ skopiowane 💖";color:var(--sage-dark);opacity:1}
 .hook-card .label{
   display:block;
   font-family:var(--sans);
@@ -426,118 +551,161 @@ main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
   font-weight:700;
   letter-spacing:.08em;
   text-transform:uppercase;
-  color:var(--saddle);
-  margin-bottom:.3rem;
+  color:var(--rose-deep);
+  margin-bottom:.35rem;
 }
 
 /* Anti-pattern */
 .anti{
-  background:linear-gradient(135deg, rgba(168,71,44,.1), rgba(168,71,44,.04));
-  border-left:4px solid var(--rust);
-  padding:.85rem 1rem;
-  border-radius:0 12px 12px 0;
-  margin:.8rem 0;
+  background:linear-gradient(135deg, rgba(201,126,126,.12), rgba(232,168,168,.06));
+  border-left:4px solid var(--rose-deep);
+  padding:.95rem 1.1rem;
+  border-radius:0 14px 14px 0;
+  margin:.85rem 0;
   font-size:1rem;
-  line-height:1.55;
+  line-height:1.6;
+  position:relative;
 }
-.anti strong{color:var(--rust)}
-.anti::before{content:"⚠ ";color:var(--rust);font-weight:700}
+.anti::before{content:"🚫 ";font-size:1.05rem}
+.anti strong{color:var(--rose-deep)}
 
 /* Creator card grid */
 .creator-grid{
   display:grid;
   grid-template-columns:1fr;
-  gap:.6rem;
-  margin:1rem 0;
+  gap:.7rem;
+  margin:1.1rem 0;
 }
 @media (min-width:480px){.creator-grid{grid-template-columns:1fr 1fr}}
 .creator{
   background:linear-gradient(135deg, var(--cream-2) 0%, var(--paper) 100%);
-  border:1px solid var(--cream-3);
-  border-radius:10px;
-  padding:.7rem .85rem;
-  font-size:.95rem;
+  border:1.5px solid var(--cream-3);
+  border-radius:14px;
+  padding:.85rem .95rem;
+  font-size:.96rem;
+  position:relative;
+  transition:transform .2s;
 }
-.creator .h{font-family:var(--mono);font-weight:700;color:var(--saddle);display:block;font-size:.85rem;margin-bottom:.15rem}
-.creator .f{font-variant-numeric:tabular-nums;font-weight:700;color:var(--sage-dark);font-family:var(--sans);font-size:.85rem}
-.creator .n{display:block;font-family:var(--serif);font-style:italic;font-size:.92rem;color:var(--ink-soft);margin-top:.2rem;line-height:1.35}
+.creator:hover{transform:translateY(-2px);border-color:var(--rose)}
+.creator::before{content:"🐎";position:absolute;top:.5rem;right:.7rem;font-size:1.05rem;opacity:.65}
+.creator .h{font-family:var(--sans);font-weight:700;color:var(--rose-deep);display:block;font-size:.86rem;margin-bottom:.2rem;font-variant:tabular-nums}
+.creator .f{font-variant-numeric:tabular-nums;font-weight:700;color:var(--sage-dark);font-family:var(--sans);font-size:.84rem}
+.creator .n{display:block;font-family:var(--serif);font-style:italic;font-size:.94rem;color:var(--ink-soft);margin-top:.25rem;line-height:1.4}
 
-/* Small stat block */
+/* Stat card */
 .stat-card{
-  background:var(--cream-2);
-  border-radius:12px;
-  padding:.9rem 1rem;
-  margin:.8rem 0;
+  background:linear-gradient(135deg, var(--pink-soft) 0%, var(--cream-2) 100%);
+  border-radius:18px;
+  padding:1.2rem 1.1rem;
+  margin:1.1rem 0;
   text-align:center;
+  border:1.5px solid var(--rose);
+  box-shadow:0 3px 10px var(--shadow-pink);
+  position:relative;
 }
+.stat-card::before{content:"✨";position:absolute;top:-.6rem;left:50%;transform:translateX(-50%);font-size:1.2rem;background:var(--paper);padding:0 .4rem;border-radius:50%}
 .stat-card .big{
-  font-family:var(--serif);
-  font-size:2.2rem;
+  font-family:var(--display);
+  font-size:3rem;
   font-weight:500;
-  color:var(--saddle);
+  color:var(--rose-deep);
   display:block;
   line-height:1;
-  margin-bottom:.3rem;
+  margin-bottom:.5rem;
 }
 .stat-card .desc{
   font-family:var(--serif);
   font-style:italic;
-  font-size:.92rem;
+  font-size:.96rem;
   color:var(--ink-soft);
+  line-height:1.5;
 }
 
-/* TOC FAB */
+/* Scene divider */
+.scene-divider{
+  text-align:center;
+  margin:2rem 0 1rem;
+  font-size:1.1rem;
+  color:var(--rose);
+  letter-spacing:.6em;
+  opacity:.7;
+}
+
+/* Postać box */
+.character-box{
+  background:linear-gradient(135deg, var(--lavender) 0%, var(--pink-soft) 100%);
+  border-radius:18px;
+  padding:1rem 1.1rem;
+  margin:1.1rem 0;
+  border:2px dotted var(--rose);
+  position:relative;
+}
+.character-box::before{
+  content:"";
+  position:absolute;
+  top:-12px;left:1.2rem;
+  background:var(--paper);
+  color:var(--rose-deep);
+  font-family:var(--sans);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  padding:.15rem .6rem;
+  border-radius:99px;
+  border:1.5px solid var(--rose);
+}
+.character-box[data-char]::before{content:attr(data-char)}
+.character-box p{margin:.45rem 0}
+.character-box p:first-of-type::first-letter{font-size:1em;float:none;padding:0;color:inherit;font-family:inherit;font-weight:inherit}
+
+/* TOC */
 .toc-fab{
   position:fixed;
-  bottom:1.2rem;right:1.2rem;
+  bottom:1.3rem;right:1.3rem;
   z-index:60;
-  background:var(--saddle);
-  color:var(--cream);
+  background:linear-gradient(135deg, var(--rose-deep), var(--saddle));
+  color:var(--paper);
   border:none;
-  width:3.6rem;height:3.6rem;
+  width:3.8rem;height:3.8rem;
   border-radius:50%;
   font-size:1.5rem;
-  box-shadow:0 4px 16px var(--shadow);
+  box-shadow:0 6px 18px var(--shadow);
   cursor:pointer;
   display:flex;align-items:center;justify-content:center;
-  transition:transform .2s;
+  transition:all .25s;
 }
 .toc-fab:active{transform:scale(.92)}
+.toc-fab:hover{transform:scale(1.05)}
 
 .toc-sheet{
   position:fixed;
   bottom:0;left:0;right:0;
   background:var(--paper);
-  border-radius:20px 20px 0 0;
-  box-shadow:0 -8px 28px var(--shadow);
-  padding:1.3rem 1.1rem 2rem;
+  border-radius:24px 24px 0 0;
+  box-shadow:0 -10px 32px var(--shadow);
+  padding:1.4rem 1.2rem 2.2rem;
   z-index:70;
   transform:translateY(100%);
-  transition:transform .3s ease;
-  max-height:80vh;
+  transition:transform .35s ease;
+  max-height:82vh;
   overflow-y:auto;
+  border-top:3px solid var(--rose);
 }
 .toc-sheet.open{transform:translateY(0)}
 .toc-sheet h3{
-  font-family:var(--serif);
-  font-style:italic;
+  font-family:var(--display);
   font-weight:500;
-  font-size:1.2rem;
+  font-size:1.5rem;
   margin:0 0 1rem;
-  color:var(--saddle);
+  color:var(--rose-deep);
   text-align:center;
 }
-.toc-sheet h3::before,.toc-sheet h3::after{content:" ❦ ";color:var(--tan);font-style:normal}
-.toc-sheet ol{
-  list-style:none;
-  padding:0;
-  margin:0;
-  counter-reset:toc;
-}
+.toc-sheet h3::before,.toc-sheet h3::after{content:" 💕 ";color:var(--rose);font-style:normal}
+.toc-sheet ol{list-style:none;padding:0;margin:0;counter-reset:toc}
 .toc-sheet li{
   counter-increment:toc;
-  padding:.6rem 0;
-  border-bottom:1px solid var(--cream-2);
+  padding:.65rem 0;
+  border-bottom:1px dashed var(--cream-3);
   display:flex;
   align-items:center;
   gap:.8rem;
@@ -546,99 +714,113 @@ main{padding:1.5rem 1.25rem 2rem;max-width:46rem;margin:0 auto}
 .toc-sheet li::before{
   content:counter(toc);
   flex:0 0 auto;
-  width:1.9rem;height:1.9rem;
+  width:2.1rem;height:2.1rem;
   border-radius:50%;
   background:var(--cream-2);
-  color:var(--saddle);
+  color:var(--rose-deep);
   font-family:var(--serif);
-  font-size:.9rem;
+  font-size:.95rem;
   display:flex;align-items:center;justify-content:center;
+  border:1.5px solid var(--cream-3);
 }
-.toc-sheet li.done::before{background:var(--sage-dark);color:var(--cream);content:"✓"}
+.toc-sheet li.done::before{background:var(--rose-deep);color:var(--paper);content:"💖";border-color:var(--rose-deep)}
 .toc-sheet a{
   color:var(--ink);
   text-decoration:none;
   flex:1;
   font-family:var(--serif);
-  font-size:1rem;
-  line-height:1.35;
+  font-size:1.02rem;
+  line-height:1.4;
 }
 .toc-backdrop{
-  position:fixed;inset:0;background:rgba(42,29,19,.45);
-  z-index:65;opacity:0;pointer-events:none;transition:opacity .25s;
+  position:fixed;inset:0;
+  background:rgba(61,40,24,.5);
+  z-index:65;opacity:0;pointer-events:none;
+  transition:opacity .3s;
+  backdrop-filter:blur(2px);
 }
 .toc-backdrop.open{opacity:1;pointer-events:auto}
 
 /* Footer */
 .footer{
   text-align:center;
-  padding:3rem 1.5rem 2rem;
+  padding:3.5rem 1.5rem 2rem;
   font-family:var(--serif);
   font-style:italic;
   color:var(--ink-soft);
-  font-size:.95rem;
-  line-height:1.6;
+  font-size:.98rem;
+  line-height:1.65;
+  position:relative;
+  z-index:2;
 }
 .footer .horseshoe{
-  font-size:1.5rem;
+  font-size:1.6rem;
   display:block;
-  margin-bottom:.8rem;
-  letter-spacing:.5em;
-  color:var(--tan);
+  margin-bottom:1rem;
+  letter-spacing:.6em;
 }
-.footer p{margin:.6rem auto;max-width:30em}
+.footer p{margin:.7rem auto;max-width:30em}
+.footer .kiss{
+  font-family:var(--display);
+  font-size:1.5rem;
+  color:var(--rose-deep);
+  display:block;
+  margin-top:1.2rem;
+}
 .footer .sources{
   font-family:var(--sans);
   font-style:normal;
   font-size:.7rem;
-  margin-top:1.5rem;
+  margin-top:2rem;
   color:var(--ink-mute);
   letter-spacing:.02em;
   line-height:1.5;
+  opacity:.7;
 }
 
 /* Celebration */
 .celebrate{
   position:fixed;
   inset:0;
-  background:rgba(244,235,217,.97);
+  background:rgba(251,242,227,.97);
   z-index:200;
   display:none;
   align-items:center;
   justify-content:center;
   text-align:center;
   padding:2rem;
-  animation:fadein .4s;
+  animation:fadein .5s;
 }
-@media (prefers-color-scheme: dark){.celebrate{background:rgba(29,21,14,.97)}}
+@media (prefers-color-scheme: dark){.celebrate{background:rgba(31,22,17,.97)}}
 .celebrate.show{display:flex}
-.celebrate-inner{max-width:24em}
+.celebrate-inner{max-width:25em}
 .celebrate h2{
-  font-family:var(--serif);
-  font-size:2.4rem;
+  font-family:var(--display);
+  font-size:2.8rem;
   font-weight:500;
-  font-style:italic;
-  margin:0 0 .8rem;
-  color:var(--saddle);
+  margin:0 0 1rem;
+  color:var(--rose-deep);
 }
-.celebrate p{font-family:var(--serif);font-size:1.1rem;color:var(--ink);line-height:1.55}
-.celebrate .emoji{font-size:4.5rem;margin-bottom:.7rem;animation:bounce 1.4s ease infinite}
+.celebrate p{font-family:var(--serif);font-size:1.1rem;color:var(--ink);line-height:1.6;font-style:italic}
+.celebrate .emoji{font-size:5rem;margin-bottom:.8rem;animation:bounce 1.4s ease infinite;display:inline-block}
 .celebrate button{
-  margin-top:1.6rem;
-  background:var(--saddle);color:var(--cream);
-  border:none;padding:.85rem 1.8rem;
+  margin-top:1.8rem;
+  background:linear-gradient(135deg, var(--rose-deep), var(--saddle));
+  color:var(--paper);
+  border:none;padding:.9rem 2rem;
   border-radius:999px;
   font-family:var(--serif);font-style:italic;
-  font-size:1rem;
+  font-size:1.05rem;
   cursor:pointer;
+  box-shadow:0 4px 14px var(--shadow);
 }
 @keyframes fadein{from{opacity:0}to{opacity:1}}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
 
 input,button,label{font-size:inherit}
 
 @media print{
-  .progress-wrap,.toc-fab,.toc-sheet,.toc-backdrop,.celebrate,.gotit{display:none!important}
+  .progress-wrap,.toc-fab,.toc-sheet,.toc-backdrop,.celebrate,.gotit,.petal{display:none!important}
   .section{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
   .section[data-open="false"] .section-body{max-height:none}
   body{background:white;color:black;padding:0}
@@ -647,17 +829,33 @@ input,button,label{font-size:inherit}
 </head>
 <body>
 
+<!-- Floating petals -->
+<span class="petal" style="left:10%;animation-delay:0s">🌸</span>
+<span class="petal" style="left:25%;animation-delay:3s">✿</span>
+<span class="petal" style="left:50%;animation-delay:6s">🌸</span>
+<span class="petal" style="left:75%;animation-delay:2s">❀</span>
+<span class="petal" style="left:90%;animation-delay:8s">✿</span>
+
 <!-- =================== COVER =================== -->
 <header class="cover">
+  <svg class="cover-pony" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M50 130 Q40 120 45 105 Q48 95 58 92 L70 88 Q72 75 80 70 Q88 65 95 68 L98 60 Q100 55 105 55 Q110 55 110 62 L112 70 Q120 72 125 80 Q130 90 130 105 L130 130 Q132 135 130 140 L122 142 L120 135 L108 135 L106 142 L98 142 L96 135 L82 135 L80 142 L70 142 L68 135 L58 135 L55 142 L48 140 Q46 135 50 130 Z" fill="#c97e7e" opacity=".75"/>
+    <circle cx="103" cy="68" r="2" fill="#fff"/>
+    <path d="M88 65 Q85 55 92 50" stroke="#c97e7e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </svg>
   <div class="cover-content">
-    <div class="eyebrow">poradnik dla początkującej konnej twórczyni · maj 2026</div>
-    <h1>Konie, kadry,<br><em>i ludzie</em>, którzy je pokochają</h1>
-    <p class="lede">
-      Jeśli marzysz o tym, żeby dzielić swój świat z koniem i pokazać go ludziom, którzy go pokochają tak jak Ty — koniecznie poznaj kilka sekretów. Jak znaleźć swój własny klimat na TikToku? Dlaczego pierwsze trzy sekundy każdego filmu decydują o wszystkim? Co to takiego są live'y, które potrafią zmienić wszystko? Dlaczego jeden film dociera do tysięcy ludzi, a inny pozostaje niewidoczny? Odpowiedzi na te i wiele innych pytań znajdziesz w tym poradniku.
+    <div class="eyebrow">bajka dla naszej kasi · maj 2026</div>
+    <h1>
+      <span class="quill">Bajka o</span>
+      Kasi-Kucu,<br>
+      która chciała pokazać <em>swoją grzywę</em> światu
+    </h1>
+    <p class="opening">
+      Dawno, dawno temu — choć nie aż tak dawno, bo dopiero wczoraj — w krainie ciepłych słonecznych łąk i miękkich wiosennych poranków, mieszkała mała kuc. Miała na imię Kasia. Jej grzywa była barwy zachodzącego słońca, oczy w kolorze miodu, a serce — pełne marzeń. Najbardziej na świecie pragnęła pokazać innym kucykom swoją codzienność: poranne karmienie marchewką, długie spacery z przyjaciółmi, śmieszne sytuacje, w które wpadała przez własną ciekawość. Słyszała, że istnieje takie magiczne miejsce zwane Wielkim Polem Filmów, gdzie kucyki z całego świata dzielą się swoimi opowieściami. Ale jak tam zacząć? Jak sprawić, żeby ktoś jej posłuchał? Wsiadaj wygodnie i ruszamy razem z Kasią przez jedenaście małych przygód. Może niektóre z nich pomogą i Tobie.
     </p>
     <div class="signoff">
-      <strong>Dla Ciebie, Kasiu.</strong><br>
-      Skompilowane z tego, co naprawdę mówią twórcy, którzy już przez to przeszli — żeby Twoja droga była trochę krótsza i pewniejsza.
+      <strong>Dla Ciebie, kochana Kasiu.</strong><br>
+      Ta bajka została spisana ze szczerego serca, z tysiąca rozmów innych kucyków, które już przeszły tę samą drogę. Żeby Twoja była trochę słodsza i pewniejsza. 🌸
     </div>
   </div>
 </header>
@@ -666,431 +864,488 @@ input,button,label{font-size:inherit}
 <div class="progress-wrap">
   <div class="progress-bar"><div class="progress-fill" id="pf"></div></div>
   <div class="progress-label">
-    <span>Twoja podróż przez poradnik</span>
+    <span>Twoja podróż przez bajkę</span>
     <span><span class="pct" id="pct">0%</span> · <button onclick="resetProgress()">zacznij od nowa</button></span>
   </div>
 </div>
 
 <main>
 
-<!-- =================== SEKCJA 1 =================== -->
+<!-- =================== ROZDZIAŁ 1 =================== -->
 <section class="section" data-open="true" id="s1">
   <div class="section-head" onclick="toggle('s1')" role="button" tabindex="0">
     <div class="num">1</div>
-    <h2>Po pierwsze — wybierz <em>jeden klimat</em></h2>
+    <h2>
+      <span class="small">rozdział pierwszy</span>
+      Jak Kasia spotkała <em>Sójkę Bibliotekarkę</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Świat o koniach jest ogromny — są w nim ludzie, którzy uwielbiają dressage i tacy, którzy oglądają codzienność w stajni jak najpiękniejszy serial. Są fani techniki, fani modowego stylu w siodle, fani powolnych poranków przy karmieniu i fani spektakularnych skoków. Twoim pierwszym i najważniejszym zadaniem jest wybrać <strong>jedną historię</strong>, którą będziesz opowiadać.</p>
+    <p>Pewnego rana, gdy słońce dopiero wschodziło nad łąką, Kasia podbiegła do starego dębu, na którym mieszkała Sójka Bibliotekarka. Sójka była najmądrzejszą ptaszyną w okolicy — to ona dbała o wielką, niewidzialną bibliotekę, w której każda opowieść każdego kucyka miała swoją półkę. „Sójko, kochana Sójko! Chcę żeby moje filmy zobaczyły inne kucyki. Co mam zrobić?" — zapytała Kasia, dyszącą po szybkim galopie.</p>
 
-    <p>Dlaczego to takie ważne? Wyobraź sobie bibliotekarza, który próbuje ustawić Twoją książkę na odpowiedniej półce. Jeśli pierwszy Twój film jest o szczotkowaniu konia, drugi o modowym stylu jeździeckim, a trzeci o anatomii kopyt — bibliotekarz traci orientację. Nie wie, do którego działu Cię odłożyć. A jeśli on nie wie, to znaczy, że Twoich filmów nie obejrzą ludzie, którzy by je naprawdę pokochali. Algorytm TikToka działa dokładnie tak samo, jak ten bibliotekarz.</p>
+    <p>Sójka spojrzała na Kasię swoimi mądrymi oczami i powiedziała: „Kasiu, mam dla Ciebie jedno bardzo ważne pytanie. Gdybyś dziś nagrała pięć filmów po kolei — i ktoś obejrzałby je wszystkie — co miałby o Tobie zapamiętać?" Kasia zamyśliła się. „No... że jestem... kucem? I że lubię łąkę. I że ładnie biegam. I że..." Sójka uśmiechnęła się delikatnie. „Widzisz, Kasiu — kiedy próbujesz powiedzieć wszystko naraz, ja, bibliotekarka, nie wiem, na której półce Cię położyć. A jeśli nie wiem ja, to znaczy, że ludzie, którzy szukają opowieści podobnych do Twojej, nigdy Cię nie znajdą."</p>
 
-    <p>Czego można się trzymać? Spójrz na dziewczyny i chłopców, którzy już wybrali — każde z nich opowiada inną historię, ale za każdym razem <em>jedną</em>:</p>
-
-    <div class="creator-grid">
-      <div class="creator"><span class="h">@thee_chaotic_equestrian</span><span class="f">1,4 mln obserwujących</span><span class="n">Codzienne życie z koniem, takie jakie jest — z chaosem</span></div>
-      <div class="creator"><span class="h">@samdracott_farrier</span><span class="f">3,9 mln</span><span class="n">Tylko podkuwacz — jego pracownia, jego narzędzia, jego konie</span></div>
-      <div class="creator"><span class="h">@erinwilliams_1</span><span class="f">4,1 mln</span><span class="n">Życie wokół konia — moda, stajnia, podróże</span></div>
-      <div class="creator"><span class="h">@eirinnreid</span><span class="f">660 tys.</span><span class="n">Tylko źrebięta i hodowla — narodziny, pierwsze kroki</span></div>
-      <div class="creator"><span class="h">@malenajanee</span><span class="f">631 tys.</span><span class="n">Trening, sztuczki, praca z młodym koniem</span></div>
-      <div class="creator"><span class="h">@gioeleosssola</span><span class="f">1,7 mln</span><span class="n">Skoki przez przeszkody i artystyczna estetyka</span></div>
+    <div class="character-box" data-char="🐦 Sójka Bibliotekarka">
+      <p><em>Wybierz jedną historię. Tę jedną będziesz opowiadać przez pierwsze trzy miesiące. Może to być Twoja codzienność w stajni. Może to, jak uczysz się nowych rzeczy. Może to, jak pielęgnujesz swoją grzywę. Może to, jak Twój dzień zaczyna się od marchewki, a kończy snem pod gwiazdami. Cokolwiek wybierzesz — niech to będzie jedno.</em></p>
     </div>
 
-    <p>Czy widzisz wzór? Każde z tych kont mogłoby rozdrabniać się na wszystkie kierunki naraz. Ale nie robi tego. Każde wybrało jeden punkt widzenia i konsekwentnie go pielęgnuje. To dlatego algorytm wie, komu je polecać — i dlatego rosną.</p>
+    <p>Kasia kiwnęła łebkiem. Potem Sójka zaprowadziła ją na mały pagórek, z którego widać było inne kucyki w Wielkim Polu Filmów. Każdy z nich miał swoje miejsce, swoją półkę, swoją historię:</p>
 
-    <div class="quote">Nie chodzi o Ciebie. Widz musi zobaczyć siebie samego na Twojej stronie i w Twoich filmach. <span class="attr">Twórca, który prowadzi trzy zarabiające konta w trzech różnych klimatach</span></div>
+    <div class="creator-grid">
+      <div class="creator"><span class="h">@thee_chaotic_equestrian</span><span class="f">1,4 mln serc</span><span class="n">Codzienność z koniem, taka jaka jest — z chaosem i śmiechem</span></div>
+      <div class="creator"><span class="h">@samdracott_farrier</span><span class="f">3,9 mln serc</span><span class="n">Tylko podkuwacz i jego konie. Nic więcej. I właśnie dlatego rośnie.</span></div>
+      <div class="creator"><span class="h">@erinwilliams_1</span><span class="f">4,1 mln serc</span><span class="n">Konny styl życia — moda, stajnia, długie podróże</span></div>
+      <div class="creator"><span class="h">@eirinnreid</span><span class="f">660 tys. serc</span><span class="n">Tylko źrebięta. Ich narodziny, ich pierwsze kroki.</span></div>
+      <div class="creator"><span class="h">@malenajanee</span><span class="f">631 tys. serc</span><span class="n">Trening, sztuczki, praca z młodym koniem</span></div>
+      <div class="creator"><span class="h">@gioeleosssola</span><span class="f">1,7 mln serc</span><span class="n">Skoki przez przeszkody — i sztuka. Razem.</span></div>
+    </div>
 
-    <p>Twoim zadaniem na ten tydzień jest <strong>jedno pytanie</strong>: jeśli ktoś obejrzy pięć Twoich filmów po kolei, co powinien o Tobie zapamiętać? Jednym zdaniem. Tym jednym zdaniem zaczyna się wszystko.</p>
+    <p>„Widzisz, Kasiu" — powiedziała Sójka — „każda z tych dusz mogłaby próbować opowiedzieć wszystko naraz. Ale żadna tego nie robi. Każda wybrała jedną nutę i pięknie ją gra." Kasia poczuła ciepło w piersi. Już wiedziała — wieczorem usiądzie pod dębem i wybierze swoją jedyną opowieść.</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="1"><label>Rozumiem — wybiorę jeden klimat i będę przy nim przez pierwsze trzy miesiące</label></label>
+    <div class="quote">Nie chodzi o Ciebie. Widz musi zobaczyć siebie samego w Twojej opowieści. <span class="attr">stary kuc, który już zbudował trzy konta</span></div>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="1"><label>Wybiorę jedną historię i będę przy niej przez pierwsze trzy miesiące 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 2 =================== -->
+<!-- =================== ROZDZIAŁ 2 =================== -->
 <section class="section" id="s2">
   <div class="section-head" onclick="toggle('s2')" role="button" tabindex="0">
     <div class="num">2</div>
-    <h2>Pierwsze <em>dwie sekundy</em> decydują o wszystkim</h2>
+    <h2>
+      <span class="small">rozdział drugi</span>
+      Mgnienie oka, w którym <em>wszystko się rozstrzyga</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Wyobraź sobie, że ktoś przewija TikToka leżąc na kanapie. Jego kciuk porusza się prawie sam. Jeśli Twój film w pierwszych dwóch sekundach nie da mu powodu, żeby się zatrzymał — kciuk pójdzie dalej. A algorytm zapamięta: ten film nie zatrzymuje ludzi. I nie pokaże go już prawie nikomu.</p>
+    <p>Następnego dnia Kasia wybrała się nad mały strumień. Tam, na liściu lilii wodnej, spotkała Motyla Pierwszego Mgnienia. Motyl miał skrzydła w kolorze wiosennego nieba i bardzo szybko trzepał skrzydłami, jakby zawsze miał gdzieś pilnie odlecieć.</p>
 
-    <p>To jest <em>jedyna</em> rzecz, co do której są zgodni wszyscy — od oficjalnych dokumentów TikToka, przez wielkie badania, aż po samych twórców, którzy o tym piszą na forach. Pierwsze dwie, najwyżej trzy sekundy. Tyle masz czasu, żeby kogoś zaciekawić.</p>
+    <p>„Kasiu" — powiedział Motyl — „w Wielkim Polu Filmów ludzie przewijają opowieści jednym ruchem kopyta. Tylko ci, którzy pokażą coś bardzo, bardzo szybko, mogą zatrzymać ich wzrok. Masz dokładnie <strong>dwie sekundy</strong>. Tyle. Jeśli w tym czasie nie dasz powodu, żeby się zatrzymać — odlecą jak ja, na inny liść."</p>
 
-    <h3>Trzy rodzaje początków, które działają</h3>
+    <p>Kasia zamyśliła się. Dwie sekundy? To bardzo mało. Motyl uśmiechnął się: „Nie martw się, kucyno. Pokażę Ci trzy sposoby, w jakie można otworzyć każdą opowieść. Każdy działa inaczej i pasuje do innych kucyków. Wybierz ten, który czujesz najbardziej swój."</p>
 
-    <p>Na początek warto przetestować trzy zupełnie różne sposoby otwierania filmu. Każdy z pierwszych pięciu filmów może być eksperymentem — sprawdź, który z tych trzech najlepiej zatrzymuje ludzi. Tak po prostu się dowiesz, który styl jest Twój.</p>
+    <h3>Trzy magiczne sposoby na początek</h3>
 
-    <p><strong>Sposób pierwszy:</strong> zaczynasz od konkretnej obietnicy. Mówisz wprost, co widz zobaczy, i czemu warto:</p>
+    <p><strong>Sposób pierwszy — Obietnica.</strong> Mówisz wprost, co widz zaraz zobaczy i dlaczego warto:</p>
     <div class="hook-card" onclick="copyHook(this)">
       <span class="label">obietnica</span>
       Najprostszy sposób, żeby Twój koń przestał bać się plastikowej torby
     </div>
 
-    <p><strong>Sposób drugi:</strong> otwierasz lukę w głowie widza. Mówisz coś, co rodzi pytanie, na które trzeba dostać odpowiedź:</p>
+    <p><strong>Sposób drugi — Tajemnica.</strong> Mówisz coś, co zostawia widza z pytaniem, na które musi dostać odpowiedź:</p>
     <div class="hook-card" onclick="copyHook(this)">
-      <span class="label">otwarte pytanie</span>
+      <span class="label">tajemnica</span>
       Przez trzydzieści dni nie używałam wodzy. Oto co się wydarzyło
     </div>
 
-    <p><strong>Sposób trzeci:</strong> zaczynasz <em>w środku akcji</em>. Bez wstępu, bez wyjaśnienia. Najmocniejszy obraz pierwszy — kontekst dochodzi dopiero później:</p>
+    <p><strong>Sposób trzeci — Wskoczenie w środek.</strong> Zaczynasz, jakbyś już była w akcji. Bez wstępu. Najmocniejszy obraz na samym początku:</p>
     <div class="hook-card" onclick="copyHook(this)">
-      <span class="label">w środku akcji</span>
-      [klatka pierwsza: już galopujecie, kontekst dochodzi za chwilę]
+      <span class="label">środek akcji</span>
+      [pierwsza klatka: już galopujesz, kontekst dochodzi za chwilę]
     </div>
 
-    <h3>Sekret, którego nikt nie pisze w poradnikach</h3>
+    <div class="scene-divider">✿ ❀ ✿</div>
 
-    <p>Jest jedna rzecz, którą piszą o niej tylko prawdziwi twórcy na forach, a nie wielkie blogi marketingowe. Brzmi to tak: jeśli Twoja nisza jest mała (a świat konny taki jest — nie ogląda Cię cały TikTok, tylko konkretne osoby), to <strong>algorytm potrzebuje pomocy</strong> w zrozumieniu, do kogo wysłać Twoje filmy.</p>
+    <h3>Sekret, którego nie znajdziesz w broszurach</h3>
 
-    <p>Pomoc daje się przez <strong>napis na ekranie w pierwszej klatce</strong>. Nie chodzi o estetykę. Chodzi o sygnał — taki krótki, oczywisty komunikat, dzięki któremu algorytm wie: „A, ten film jest dla osób, które interesują się X". Bez tego — film zniknie. Z tym — trafi do właściwych ludzi.</p>
+    <p>Motyl pochylił się bliżej, jakby chciał szepnąć tajemnicę. „Kasiu, jest jedna rzecz, której nie usłyszysz od żadnego mądrali. Wielkie Pole Filmów jest naprawdę ogromne, a Twoja społeczność konna jest mała. Jeśli chcesz, żeby algorytm — taki niewidzialny strażnik, który decyduje komu pokazać Twoje filmy — wiedział, kogo zaprosić do oglądania, musisz mu wprost <strong>napisać na ekranie</strong>, o czym jest film."</p>
 
-    <p>Oto trzy gotowe przykłady, które możesz wykorzystać już w swoim pierwszym filmie. Po angielsku, bo angielszczyzna w napisach pomaga dotrzeć do większej publiczności (TikTok jest globalny, a społeczność konna szczególnie):</p>
+    <p>„W pierwszej klatce", dodał. „Już w pierwszej. Nie estetycznie, nie ozdobnie. Po prostu napis. Kilka słów. Algorytm na to czeka."</p>
+
+    <p>Oto trzy gotowe napisy, które Kasia zapisała sobie na liściu paproci. Są po angielsku, bo Wielkie Pole Filmów rozumie ten język najlepiej:</p>
 
     <div class="hook-card" onclick="copyHook(this)">
-      <span class="label">napis w klatce pierwszej</span>
+      <span class="label">napis w pierwszej klatce</span>
       The 30 days that changed how my horse moves
     </div>
     <div class="hook-card" onclick="copyHook(this)">
-      <span class="label">napis w klatce pierwszej</span>
+      <span class="label">napis w pierwszej klatce</span>
       What gallop sounds like from the saddle
     </div>
     <div class="hook-card" onclick="copyHook(this)">
-      <span class="label">napis w klatce pierwszej</span>
+      <span class="label">napis w pierwszej klatce</span>
       POV: your green horse meets plastic bag
     </div>
 
-    <p><em>POV</em> w ostatnim przykładzie to skrót z internetu — oznacza „perspektywa pierwszej osoby", czyli „popatrz na to moimi oczami". Bardzo popularny zwrot, którym widzowie się nawzajem zachęcają do oglądania.</p>
+    <p><em>POV</em> — to skrót, który oznacza „popatrz na świat moimi oczami". Bardzo popularny w Wielkim Polu Filmów. Brzmi jak zaproszenie, na które trudno odmówić.</p>
 
-    <h3>I jeszcze jedna nowość z 2026 roku</h3>
+    <h3>Co jeszcze powiedział Motyl</h3>
 
-    <p>TikTok coraz bardziej zachowuje się jak wyszukiwarka — taka jak Google, tylko z filmami. Ludzie wpisują tam pytania i czekają na odpowiedzi. To znaczy, że <strong>słowa</strong>, których używasz w napisach na ekranie i w opisie filmu, są tak samo ważne, jak treść samego filmu. Jeśli Twój film pokazuje, jak nauczyć źrebaka chodzić w kantarze — niech te słowa naprawdę pojawią się w tekście. Inaczej nikt go nie wyszuka.</p>
+    <p>„Wielkie Pole Filmów zmienia się ostatnio — coraz bardziej działa jak wyszukiwarka. Ludzie wpisują pytania i czekają na odpowiedzi w filmach. To znaczy, że <strong>słowa</strong>, których używasz w napisie i w opisie filmu, są tak samo ważne jak sam obraz. Jeśli Twój film jest o tym, jak ząbkuje źrebak — niech te słowa naprawdę pojawią się w napisie. Inaczej nikt go nie wyszuka."</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="2"><label>Rozumiem — pierwsze pięć filmów to eksperyment z trzema typami początków, każdy z napisem w klatce pierwszej</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="2"><label>Pierwsze pięć filmów to mój eksperyment — każdy z innym początkiem i z napisem 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 3 =================== -->
+<!-- =================== ROZDZIAŁ 3 =================== -->
 <section class="section" id="s3">
   <div class="section-head" onclick="toggle('s3')" role="button" tabindex="0">
     <div class="num">3</div>
-    <h2>Trzy filmy <em>tygodniowo</em> — nie trzy dziennie</h2>
+    <h2>
+      <span class="small">rozdział trzeci</span>
+      Stary Galant i <em>pułapka pośpiechu</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Wszędzie w internecie krzyczą: „postuj codziennie!", „postuj trzy razy dziennie!", „bądź konsekwentny!". I jest w tym ziarno prawdy — konsekwencja jest naprawdę ważna. Ale jest też pułapka, którą wpadają prawie wszyscy początkujący twórcy: <strong>wypalenie</strong>.</p>
+    <p>Pewnego wieczoru, gdy księżyc był już wysoko, Kasia poszła pod stary kasztanowiec, gdzie mieszkał Galant — najstarszy koń w okolicy. Miał już siwą grzywę i dużo cierpliwych zmarszczek wokół oczu. „Galancie, czy mam postować dziesięć filmów dziennie, jak słyszałam od dzikiej kobyły z sąsiedniej łąki?"</p>
 
-    <p>Co mówią o tym dane, na które naprawdę można się powołać? Buffer — firma, która naprawdę analizuje miliony postów (nie wymyśla statystyk, tylko liczy) — sprawdziła, jaka zmiana częstotliwości najbardziej pomaga. Wynik jest taki, że ogromna różnica w jakości jest między <strong>jednym filmem tygodniowo a dwoma-pięcioma tygodniowo</strong>. Tam wzrost wyświetleń to siedemnaście procent na film. Natomiast skok z jednego dziennie do trzech dziennie — już prawie nic nie daje.</p>
+    <p>Galant zaśmiał się cicho i pokręcił głową. „Kasiu, ta dzika kobyła znika ze stada co miesiąc, bo się wypala. Pozwól, że opowiem Ci, jak to naprawdę działa."</p>
 
-    <p>A sam TikTok w swoich oficjalnych dokumentach dla twórców pisze coś nieoczekiwanego: <em>„Wypalenie prowadzi do nieregularności, a nieregularność jest największym wrogiem wzrostu w algorytmie"</em>. Czyli sami właściciele platformy ostrzegają — nie wpadnij w to. Nie próbuj postować zbyt dużo, bo padniesz po dwóch tygodniach.</p>
+    <div class="character-box" data-char="🐴 Galant, najstarszy koń łąki">
+      <p>„Mądrzy ludzie, którzy obejrzeli jedenaście milionów filmów, sprawdzili dokładnie — jaka zmiana częstotliwości naprawdę pomaga. I wiesz, co wyszło? Największa różnica jest między <strong>jednym filmem tygodniowo a dwoma-pięcioma tygodniowo</strong>. Tam wzrost wyświetleń to siedemnaście procent na każdy film. A skok z jednego dziennie do trzech dziennie? Daje już prawie nic. I co więcej — sam Wielki Strażnik Pola Filmów, w swoich oficjalnych słowach, ostrzega: <em>wypalenie prowadzi do nieregularności, a nieregularność jest największym wrogiem rośnięcia w algorytmie</em>."</p>
+    </div>
 
-    <div class="quote">Czasem jesteś jeden film od miliona obserwujących, a czasem sto filmów od tego samego miliona. Chodzi o to, żeby trzymać się swojego rzemiosła i je doskonalić. <span class="attr">Twórca z siedmioletnim stażem na TikToku</span></div>
+    <div class="quote">Czasem jesteś jeden film od miliona serc, a czasem sto filmów od tego samego miliona. Chodzi tylko o to, żeby trzymać się swojego rzemiosła i je doskonalić. <span class="attr">kuc z siedmioletnim stażem na Wielkim Polu</span></div>
 
-    <h3>Co to oznacza w praktyce dla Ciebie</h3>
+    <h3>Co to znaczy dla Ciebie, Kasiu</h3>
 
-    <p><strong>Trzy filmy tygodniowo. Te same dni, ta sama godzina.</strong> Na przykład: wtorek, czwartek, niedziela. Albo poniedziałek, środa, piątek. Wybierz dni, w których realnie będziesz mogła to zrobić — nie te idealne na papierze, tylko te prawdziwe.</p>
+    <p>Galant pochylił łeb i pokazał kopytem na liczbę trzy wydrapaną w piasku. „Trzy filmy tygodniowo. Te same dni. Ta sama godzina. Na przykład: wtorek, czwartek, niedziela. Wybierz dni, w których naprawdę będziesz mogła to zrobić — nie te z marzeń, tylko te z prawdziwego życia."</p>
 
-    <p>Lepiej trzy mocne, dobrze przygotowane filmy, niż siedem nakręconych w pośpiechu o niczym. Konkretnie: <em>nie zwiększaj częstotliwości</em>, dopóki nie zobaczysz, że Twoje filmy zatrzymują ludzi (o tym, jak to sprawdzić, za chwilę). Wtedy — i tylko wtedy — możesz przyspieszać.</p>
+    <p>„Lepiej trzy mocne filmy, niż siedem nakręconych w pośpiechu. I bardzo, bardzo Cię proszę — <em>nie zwiększaj częstotliwości</em>, dopóki nie zobaczysz, że Twoje filmy zatrzymują ludzi. O tym, jak to sprawdzić, opowie Ci ktoś inny już za chwilę. Wtedy — i dopiero wtedy — możesz przyspieszać."</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="3"><label>Rozumiem — trzy filmy tygodniowo, stałe dni, bez wyścigów</label></label>
+    <p>Kasia poczuła, jak spada z niej cały ciężar. Trzy filmy tygodniowo — to było wykonalne. Można to robić z miłością, bez paniki.</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="3"><label>Trzy filmy tygodniowo, stałe dni, bez wyścigów 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 4 =================== -->
+<!-- =================== ROZDZIAŁ 4 =================== -->
 <section class="section" id="s4">
   <div class="section-head" onclick="toggle('s4')" role="button" tabindex="0">
     <div class="num">4</div>
-    <h2>Małe konta <em>wygrywają zaangażowaniem</em></h2>
+    <h2>
+      <span class="small">rozdział czwarty</span>
+      Wróbel Skarbnik i sekret <em>małego serca</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>To jest może najprzyjemniejsza wiadomość w całym tym poradniku. Pewna firma o nazwie Socialinsider zbadała dwa miliony filmów na TikToku — i wyszło im coś bardzo ciekawego.</p>
+    <p>Na strychu starej stodoły mieszkał Wróbel Skarbnik. Jego specjalnością było liczenie. Liczył wszystko — ziarna, listki, krople rosy. I właśnie do niego zaprowadził Kasię Motyl, gdy ta zaczęła martwić się, że jest tylko małym kucem na ogromnej łące.</p>
 
-    <p>Otóż konta, które mają od jednego do pięciu tysięcy obserwujących, czyli właśnie takie, którym Ty się staniesz całkiem niedługo, mają <strong>największe zaangażowanie ze wszystkich</strong>. Większe niż gwiazdy z milionami fanów. Co to znaczy? Że na każdy film procentowo więcej ludzi reaguje — komentuje, zapisuje, udostępnia — niż u dużych twórców.</p>
+    <p>„Wróblu" — zapytała — „czy małe kucyki w ogóle mają szansę? Wszyscy mówią, że trzeba mieć miliony obserwujących, żeby cokolwiek znaczyć."</p>
+
+    <p>Wróbel zaśmiał się, aż mu pióra zafalowały. „Kasiu, posłuchaj — sprawdziłem dwa miliony filmów na Wielkim Polu, opublikowanych przez dwieście czternaście tysięcy różnych kont. I wiesz, co odkryłem?"</p>
 
     <div class="stat-card">
       <span class="big">4,4%</span>
-      <span class="desc">tyle ludzi reaguje na każdy film u małych kont (1–5 tys. obserwujących).<br>To więcej niż u kont z milionem fanów.</span>
+      <span class="desc">Tyle serc bije w odpowiedzi na każdy film u małych kont (od jednego do pięciu tysięcy obserwujących).<br>To <strong>więcej</strong> niż u kont z milionem fanów.</span>
     </div>
 
-    <p>Jest jednak druga strona tej samej monety. Bezwzględne liczby wyświetleń u małych kont w ostatnim roku <em>spadły o 59%</em>. To znaczy, że Twój film, który rok temu obejrzałoby 860 osób, dziś obejrzy 350. Świat TikToka staje się coraz bardziej skoncentrowany — większość uwagi idzie do dużych twórców.</p>
+    <p>Kasia szeroko otworzyła oczy. „To znaczy, że mam większą szansę niż wielkie gwiazdy?" Wróbel kiwnął łebkiem. „Tak, ale jest jeszcze druga strona tej samej monety, którą chcę Ci pokazać szczerze."</p>
 
-    <p>Co z tego wynika dla Ciebie? Bardzo konkretna rzecz: <strong>Twoją prawdziwą miarą sukcesu nie są wyświetlenia, tylko zaangażowanie</strong>. Nie patrz, ile osób obejrzało Twój film — patrz, ile osób go zapisało, ile go udostępniło, ile zostawiło komentarz. To są prawdziwe sygnały, że Twój film coś znaczył.</p>
+    <p>„Bezwzględne wyświetlenia u małych kont w ostatnim roku spadły o <strong>pięćdziesiąt dziewięć procent</strong>. To znaczy, że Twój film, który rok temu obejrzałoby osiemset sześćdziesiąt kucyków, dziś obejrzą trzysta pięćdziesiąt. Świat Wielkiego Pola staje się coraz bardziej zatłoczony. Większe konta dostają coraz więcej, mniejsze coraz mniej."</p>
 
-    <p>I drugi wniosek: nie porównuj się z dużymi twórczyniami konnymi w zakresie liczby wyświetleń. Porównuj się z nimi w zakresie, jaki procent oglądających coś z Twoim filmem zrobił. Ta liczba — u Ciebie — może być wyższa niż u nich. A to oznacza, że jest jakaś prawdziwa siła w tym, co tworzysz.</p>
+    <h3>Co z tego, kochana Kasiu</h3>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="4"><label>Rozumiem — patrzę na zaangażowanie, nie na wyświetlenia</label></label>
+    <p>Wróbel pochylił łebek i powiedział poważnie: „Twoja prawdziwa miara sukcesu to <strong>nie wyświetlenia</strong>. To nie liczba osób, które obejrzały Twój film. To liczba osób, które zrobiły coś po obejrzeniu — zapisały, udostępniły, napisały komentarz. To są prawdziwe sygnały, że Twój film coś znaczył."</p>
+
+    <p>„I nie porównuj się z dużymi gwiazdami w zakresie wyświetleń. Porównuj się z nimi tylko w jednym: jaki procent oglądających coś z Twoim filmem zrobił. Ta liczba — u Ciebie, małej kuc Kasi — może być wyższa niż u nich. A to znaczy, że jest prawdziwa siła w tym, co tworzysz."</p>
+
+    <label class="gotit"><input type="checkbox" data-checkpoint="4"><label>Patrzę na bicie serc, nie na wyświetlenia 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 5 =================== -->
+<!-- =================== ROZDZIAŁ 5 =================== -->
 <section class="section" id="s5">
   <div class="section-head" onclick="toggle('s5')" role="button" tabindex="0">
     <div class="num">5</div>
-    <h2>Filmy które <em>budzą reakcję</em> — nie te które ładnie wyglądają</h2>
+    <h2>
+      <span class="small">rozdział piąty</span>
+      Smutna historia o pięknym <em>szybowcu</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Jest pewna historia, o której chcę Ci opowiedzieć. Jest to historia chłopaka, który prowadzi małe konto na TikToku o lotnictwie szybowcowym. Przez siedem miesięcy robił bardzo piękne filmy — kinowe ujęcia szybowca w chmurach, atmosferyczne nagrania, jak ze świata o pierwszym locie braci Wright. Spędzał nad każdym filmem godziny. Ludzie z jego klubu szybowcowego mówili mu, że są zachwyceni.</p>
+    <p>Kasia miała w sąsiedniej krainie znajomego — był to chłopiec, który pilotował szybowiec wśród chmur. Nazywał się tak, że nikt nie umiał wymówić, ale Kasia mówiła na niego po prostu Chmurnik. Przez siedem długich miesięcy Chmurnik robił najpiękniejsze filmy, jakie kucyk mogła sobie wyobrazić: szybowiec wśród różowych obłoków, słońce odbite od skrzydła, długie ciche loty nad lasem. Spędzał nad każdym filmem długie godziny.</p>
 
-    <p>A po siedmiu miesiącach i trzydziestu ośmiu filmach miał dokładnie sto osiemdziesiąt jeden obserwujących. Bardzo zrozpaczony zapytał o radę na Reddicie.</p>
+    <p>A po siedmiu miesiącach miał dokładnie <em>sto osiemdziesiąt jeden</em> obserwujących. Bardzo smutny, zapytał o radę starsze kucyki.</p>
 
-    <p>Najlepszą odpowiedź, jaką dostał, brzmiała tak:</p>
+    <p>I dostał odpowiedź, która zmieniła wszystko. Przeczytaj uważnie, kochana Kasiu — bo to chyba najważniejsza rzecz w całej tej bajce:</p>
 
-    <div class="quote">Twoje filmy są takie, że ludzie je oglądają i się nimi cieszą — ale <strong>nie reagują</strong>. To dlatego rośniesz wolno. Filmy, które naprawdę startują, są takie, że ludzie pod nimi piszą, oznaczają kogoś, udostępniają znajomemu. <span class="attr">Z Reddita, wątek z kwietnia 2026</span></div>
+    <div class="quote">Twoje filmy są takie, że ludzie je oglądają i się nimi cieszą — ale <strong>nic z nimi nie robią</strong>. To dlatego rośniesz wolno. Filmy, które naprawdę startują, są takie, że ludzie pod nimi piszą, oznaczają znajomych, dzielą się z koleżankami. <span class="attr">stary mądry kuc, ze swojego balkonu</span></div>
 
-    <p>I to jest moim zdaniem jedna z najważniejszych lekcji w tym całym poradniku. Bo bardzo łatwo wpaść w pułapkę robienia <em>pięknych</em> filmów, a piękne filmy często są takie, że ludzie je tylko oglądają. A potem przewijają dalej. Algorytm widzi: obejrzano, ale nikt nic nie zrobił. I wniosek — ten film nikogo nie obchodzi tak naprawdę.</p>
+    <p>Kasia przeczytała to dwa razy. I jeszcze raz. Zrozumiała, że bardzo, bardzo łatwo wpaść w pułapkę robienia <em>pięknych</em> filmów. A piękne filmy często są takie, że widz tylko je ogląda — a potem przewija dalej. I algorytm widzi: obejrzano, ale nikt nic nie zrobił. I myśli: ten film nikogo nie obchodzi tak naprawdę.</p>
 
-    <h3>Co działa wolno (filmy „do oglądania")</h3>
+    <h3>Co rośnie wolno — filmy „do oglądania"</h3>
     <ul>
       <li>Piękne, kinowe ujęcia galopu</li>
       <li>Estetyczna codzienność w stajni z przyspieszonym czasem</li>
-      <li>Powolne, marzycielskie sceny dressage'u</li>
+      <li>Powolne, marzycielskie sceny ujeżdżania</li>
     </ul>
 
-    <h3>Co działa szybko (filmy „do reakcji")</h3>
+    <h3>Co rośnie szybko — filmy „do reakcji"</h3>
     <ul>
       <li>Pytanie do widza: „zgadnij, jaka rasa?" — ludzie odpowiadają w komentarzach</li>
-      <li>Coś kontrowersyjnego, o czym konny świat się spiera (np. tradycyjne vs łagodne metody treningu)</li>
-      <li>Sceny, w których widz mówi sobie „to ja!" — typowe momenty, które zna każda jeźdźczyni</li>
+      <li>Coś, o czym konny świat się spiera (np. tradycyjne kontra łagodne metody)</li>
+      <li>Sceny, w których widz mówi sobie „to ja!" — typowe momenty każdej jeźdźczyni</li>
       <li>Wstęp → niespodzianka → finał — ludzie oznaczają znajomych, żeby też zobaczyli</li>
     </ul>
 
-    <p><strong>Praktyczna zasada:</strong> co piąty Twój film musi mieć w sobie coś, co prosi widza o reakcję. Pytanie, kontrowersję, moment do oznaczenia kogoś. Bez tego algorytm nie ma sygnału, że to się komuś podobało.</p>
+    <p><strong>Mała Kasiowa zasada:</strong> co piąty Twój film musi mieć w sobie coś, co prosi widza o reakcję. Pytanie, kontrowersję, moment do oznaczenia kogoś. Bez tego algorytm nie ma sygnału, że to się komuś podobało.</p>
 
-    <p>Pamiętaj jednak — nie wszystkie pięć filmów. To byłoby męczące i nienaturalne. <em>Co piąty.</em> Wystarczy.</p>
+    <p>Ale nie wszystkie pięć filmów. To byłoby męczące i nienaturalne. <em>Co piąty.</em> Wystarczy.</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="5"><label>Rozumiem — co piąty film budzi reakcję, nie tylko zachwyt</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="5"><label>Co piąty mój film budzi reakcję, nie tylko zachwyt 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 6 =================== -->
+<!-- =================== ROZDZIAŁ 6 =================== -->
 <section class="section" id="s6">
   <div class="section-head" onclick="toggle('s6')" role="button" tabindex="0">
     <div class="num">6</div>
-    <h2>Sekret, o którym <em>nikt nie pisze</em> — transmisje na żywo</h2>
+    <h2>
+      <span class="small">rozdział szósty</span>
+      Tajemnica <em>świetlikowych wieczorów</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>To jest ta część poradnika, która może być Twoją prawdziwą supermocą. Marketingowe blogi piszą o niej rzadko, bo trudno na niej sprzedać jakiś kurs czy gotowy schemat. A jednak — twórcy, którzy naprawdę rosną, powtarzają tę samą rzecz na różnych forach:</p>
+    <p>Pewnego wieczoru, gdy słońce zaszło i niebo zrobiło się pomarańczowo-różowe, na łące zjawiły się świetliki. Najmądrzejszy z nich, Bratek, zaprosił Kasię do siebie. „Mam dla Ciebie sekret, kucyno. Sekret, którego nie usłyszysz od mądrali, bo trudno na nim zarobić."</p>
 
-    <div class="quote">Możesz robić transmisje na żywo? Mnie pozwolili to robić już przy stu obserwujących. <strong>Dziewięćdziesiąt dziewięć procent</strong> moich obserwujących pochodzi z transmisji na żywo. <span class="attr">Twórczyni, której konto z pasji wyrosło na duże</span></div>
+    <p>Kasia pochyliła łeb i Bratek powiedział cicho: „Czy wiesz, że gdy idziesz na żywo — czyli pokazujesz świat w czasie rzeczywistym, bez nagrywania — to jest jak nasze świecenie wieczorem? Mało kto to robi. Większość kucyków tylko nagrywa filmy. A Wielkie Pole Filmów bardzo chce, żeby kucyki zostawały dłużej u siebie. Dlatego, gdy idziesz na żywo, algorytm zaprasza do Twojego okna kucyki, które są w pobliżu."</p>
 
-    <p>I nie jest to przypadek jednej osoby. W innym wątku ktoś dodaje:</p>
+    <div class="quote">Czy umiesz iść na żywo? Mnie pozwolili to robić już przy stu obserwujących. <strong>Dziewięćdziesiąt dziewięć procent</strong> moich obserwujących pochodzi z transmisji na żywo. <span class="attr">młoda klacz z północy</span></div>
 
-    <div class="quote">Idź na żywo!! Większość moich obserwujących stamtąd. <span class="attr">Niezależne potwierdzenie tego samego</span></div>
+    <div class="quote">Idź na żywo!! Większość moich kucyków stamtąd. <span class="attr">drugi kuc, niezależnie</span></div>
 
-    <p>Dlaczego to działa tak dobrze? Bo bardzo mało osób na TikToku w ogóle robi transmisje na żywo. Większość tylko nagrywa filmy. To znaczy, że konkurencja w sekcji „na żywo" jest dziesięciokrotnie mniejsza niż w głównym feedzie. A TikTok bardzo chce, żeby ludzie zostawali w aplikacji jak najdłużej — dlatego boostuje transmisje na żywo i wpycha je do osób, które są w pobliżu.</p>
+    <p>Kasia zapamiętała: stu obserwujących. To był jej pierwszy mały cel. A potem — transmisja na żywo, raz w tygodniu.</p>
 
-    <h3>Jak to zacząć — bez stresu</h3>
+    <h3>Bratkowe pomysły na świetlikowe wieczory</h3>
 
-    <p>Najpierw — żebyś mogła w ogóle pójść na żywo, potrzebujesz stu obserwujących. To jest twój pierwszy mały cel po publikacji kilku filmów. Może być osiągnięty już w pierwszych dwóch tygodniach.</p>
-
-    <p>Potem — raz w tygodniu (na początku to wystarczy), wybierz spokojną porę. Na przykład <strong>niedzielne poranki</strong>, kiedy ludzie leżą jeszcze w łóżkach i przewijają telefon. To są pomysły na format, które sprawdzą się dla Ciebie:</p>
+    <p>„Wybierz porę, kiedy kucyki są w domu i przewijają telefon" — mówił Bratek. „Najlepiej <strong>niedzielne poranki</strong>. To są pomysły na to, co możesz wtedy pokazać:"</p>
 
     <ul>
       <li><strong>Niedzielne porządki w stajni</strong> — szczotkowanie konia, zaplatanie grzywy, takie spokojne sceny rytmu</li>
-      <li><strong>Pytania i odpowiedzi</strong> — ludzie piszą pytania w komentarzach, Ty odpowiadasz na bieżąco</li>
+      <li><strong>Pytania i odpowiedzi</strong> — ludzie piszą w komentarzach, Ty odpowiadasz na żywo</li>
       <li><strong>Poranne karmienie i siodłanie</strong> — pokaż codzienność tak, jakby widz był obok Ciebie</li>
       <li><strong>Trening z głośnym myśleniem</strong> — robisz coś z koniem i tłumaczysz, dlaczego robisz to właśnie tak</li>
     </ul>
 
-    <p>Dwie zasady techniczne: transmisja musi trwać <strong>co najmniej trzydzieści minut</strong>, żeby algorytm miał czas zdecydować, czy ją pokazać szerzej. I drugą — <em>odpowiadaj na komentarze na żywo</em>. To zamknięte koło — im więcej rozmów, tym więcej algorytm dorzuca nowych widzów. Im więcej widzów, tym więcej rozmów. I tak rośniesz.</p>
+    <p>Bratek dodał na koniec: „Dwie zasady techniczne, kochana. Transmisja musi trwać <strong>co najmniej trzydzieści minut</strong>, żeby algorytm miał czas zdecydować, czy ją pokazać szerzej. I drugą — <em>odpowiadaj na komentarze na żywo</em>. To zamknięte koło — im więcej rozmów, tym więcej algorytm dorzuca nowych widzów. Im więcej widzów, tym więcej rozmów. I tak rośniesz, niczym my, świetliki, gdy się zbiera nas coraz więcej i razem świecimy mocniej."</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="6"><label>Rozumiem — transmisja na żywo to mój sekretny ruch po stu obserwujących</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="6"><label>Świetlikowe wieczory to mój sekret po stu obserwujących 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 7 =================== -->
+<!-- =================== ROZDZIAŁ 7 =================== -->
 <section class="section" id="s7">
   <div class="section-head" onclick="toggle('s7')" role="button" tabindex="0">
     <div class="num">7</div>
-    <h2>Trzydzieści minut dziennie <em>w cudzych komentarzach</em></h2>
+    <h2>
+      <span class="small">rozdział siódmy</span>
+      Codzienny rytuał <em>Liska Rudosza</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Jest taka zasada na TikToku, której nikt nie tłumaczy nowym osobom. Brzmi tak: jeśli sama nie używasz aplikacji w aktywny sposób, to algorytm nie pokaże Twoich filmów innym. Brzmi dziwnie? Ale to ma sens, jeśli pomyślisz o tym z perspektywy TikToka — oni chcą promować osoby, które są częścią społeczności, a nie tylko wrzucają i czekają.</p>
+    <p>W lesie obok łąki mieszkał Lisek Rudosz. Był sąsiadem-mądralem, który codziennie chodził na poranny spacer po całym lesie, zaglądał do każdej norki, każdego gniazdka, każdej grzędy. Wszyscy go znali, wszyscy lubili. „Kasiu" — powiedział mu pewnego razu — „Chcesz wiedzieć, co zmieniło moje życie? Trzydzieści minut dziennie."</p>
 
-    <div class="quote">TikTok nie pchnie Cię w stronę innych, jeśli sama nie zaangażujesz się w innych. To znaczy: oglądaj ich filmy do końca, komentuj posty <strong>używając co najmniej pięciu prawdziwych słów</strong>, polubaj ich treść i udostępniaj. <span class="attr">Doświadczona twórczyni, której partner ma 2,3 mln obserwujących</span></div>
+    <p>Kasia uniosła brwi. „Trzydzieści minut na co?"</p>
 
-    <h3>Twój codzienny rytuał</h3>
+    <p>„Na bycie u innych. Wiesz, Wielkie Pole Filmów ma taką zasadę, której nikt nowym kucykom nie tłumaczy. Brzmi tak: jeśli sama nie używasz pola w aktywny sposób, to nie pokażą Twoich filmów innym. Brzmi dziwnie? A ma sens. Pole promuje tych, którzy są częścią stada, a nie tych, którzy tylko wrzucają i czekają."</p>
 
-    <p>Trzydzieści minut dziennie. Nie więcej, nie mniej. Tyle wystarczy, żeby algorytm zaczął traktować Cię jak część społeczności jeździeckiej, a nie kogoś, kto tylko wystawia filmy.</p>
+    <div class="quote">Wielkie Pole nie pchnie Cię w stronę innych, jeśli sama nie zaangażujesz się w innych. To znaczy: oglądaj ich filmy do końca, komentuj posty <strong>używając co najmniej pięciu prawdziwych słów</strong>, polub treść i udostępniaj. <span class="attr">stara klacz, której partner ma 2,3 mln obserwujących</span></div>
 
-    <p>Krok po kroku, jak to ma wyglądać:</p>
+    <h3>Twój codzienny rytuał, jak u Liska</h3>
+
+    <p>„Trzydzieści minut dziennie. Nie więcej, nie mniej. Tyle wystarczy, żeby algorytm zaczął traktować Cię jak część stada, a nie kucyka, który tylko wystawia filmy."</p>
+
+    <p>Lisek pokazał Kasi kopytkiem swój dziennik. Były tam cztery proste kroki:</p>
 
     <ol>
-      <li><strong>Wybierz dziesięć do piętnastu kont</strong> innych konnych twórców. Mieszanka — kilka małych jak Ty, kilka średnich, kilka dużych. Może być z Polski, może być z zagranicy.</li>
+      <li><strong>Wybierz dziesięć do piętnastu kucyków-twórców</strong>. Mieszanka — kilka małych jak Ty, kilka średnich, kilka dużych. Mogą być z Polski, mogą być z dalekich krain.</li>
       <li><strong>Obejrzyj ich filmy do końca.</strong> Nie połowicznie, nie z przewijaniem. Do samego końca. To jest pierwszy i najsilniejszy sygnał dla algorytmu, że dany temat Cię interesuje.</li>
-      <li><strong>Zostaw komentarz, który ma co najmniej pięć słów.</strong> Nie wystarczy „🔥🔥🔥". Nie wystarczy „super!". Napisz coś konkretnego — co Ci się spodobało, jakie pytanie Ci się nasunęło, co byś dodała.</li>
+      <li><strong>Zostaw komentarz, który ma co najmniej pięć słów.</strong> Nie wystarczy „🔥🔥🔥". Nie wystarczy „super!". Napisz coś konkretnego — co Ci się spodobało, jakie pytanie się nasunęło, co byś dodała.</li>
       <li><strong>Polub film</strong>, jeśli naprawdę Ci się spodobał. I udostępnij komuś, jeśli sądzisz, że tę osobę by ucieszyło.</li>
     </ol>
 
-    <p>Powtarzaj to codziennie. Nie raz w tygodniu po cztery godziny — to nie zadziała. Codziennie po trzydzieści minut. Konsekwencja jest tu kluczowa.</p>
+    <p>„Powtarzaj to codziennie" — dodał Lisek. „Nie raz w tygodniu po cztery godziny — to nie zadziała. Codziennie po trzydzieści minut. Konsekwencja jest tu kluczowa."</p>
 
-    <h3>Drugi rytuał — przy własnych filmach</h3>
+    <h3>Drugi rytuał — pod własnymi filmami</h3>
 
-    <p>Po opublikowaniu każdego swojego filmu, w ciągu pierwszych <strong>sześciu godzin</strong>, odpowiadaj na <em>każdy</em> komentarz. Tak, każdy. Nawet jeśli to jest „🌸". Odpowiedz „dziękuję, że obejrzałaś! 🌸". Algorytm widzi, że pod Twoim filmem dzieje się rozmowa, i pcha go dalej.</p>
+    <p>„Po opublikowaniu każdego swojego filmu, w ciągu pierwszych <strong>sześciu godzin</strong>, odpowiadaj na <em>każdy</em> komentarz. Tak, każdy. Nawet jeśli to jest tylko »🌸«. Odpowiedz »dziękuję, że obejrzałaś! 🌸«. Algorytm widzi, że pod Twoim filmem dzieje się rozmowa, i pcha go dalej."</p>
 
-    <p>To są dwa rytuały, które są zupełnie nieefektowne i nudne. Ale to są rytuały, które naprawdę robią różnicę. Ważniejsze niż dziesiąty film w tygodniu.</p>
+    <p>Kasia uściskała Liska. Te dwa rytuały były takie zwyczajne i takie ważne. Ważniejsze niż dziesiąty film w tygodniu.</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="7"><label>Rozumiem — komentowanie i odpowiadanie to mój codzienny zwyczaj</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="7"><label>Codzienne komentowanie i odpowiadanie to mój zwyczaj 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 8 =================== -->
+<!-- =================== ROZDZIAŁ 8 =================== -->
 <section class="section" id="s8">
   <div class="section-head" onclick="toggle('s8')" role="button" tabindex="0">
     <div class="num">8</div>
-    <h2>Pierwsze trzydzieści dni — <em>krok po kroku</em></h2>
+    <h2>
+      <span class="small">rozdział ósmy</span>
+      Mapa <em>pierwszych trzydziestu dni</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Tutaj masz mały, konkretny plan na pierwsze cztery tygodnie. Każde zadanie możesz odhaczyć, kiedy je zrobisz — a postęp dodaje się do paska na samej górze tej strony.</p>
+    <p>Wszystkie zwierzęta na łące zebrały się razem i wręczyły Kasi małą mapę. Była narysowana na liściu klonu i pachniała jesienią. Powiedziały: „Kasiu, masz wszystko, co potrzebne. Teraz tylko krok po kroku. Każde zadanie odhaczaj, gdy je zrobisz — a postęp wpłynie do paska na samej górze tej bajki, jak strumień do morza."</p>
 
-    <h3>Tydzień pierwszy — Twoja decyzja</h3>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1a"><label>Mój opis profilu mówi w jednym zdaniu, kim jestem, i w drugim, co pokazuję</label></div>
+    <h3 class="task-group-title">~ Tydzień pierwszy ~</h3>
+    <p style="text-align:center;font-style:italic;color:var(--ink-soft);margin:-.3rem 0 1rem">Twoja decyzja</p>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1a"><label>Mój opis profilu mówi w jednym zdaniu, kim jestem, a w drugim, co pokazuję</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1b"><label>Zdjęcie profilowe pokazuje mnie razem z koniem (nie tylko konia)</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1c"><label>Wybrałam jeden klimat z sekcji pierwszej i się go trzymam</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1d"><label>Spędziłam dwie-trzy godziny analizując trzy do pięciu kont konnych twórczyń, które robią to, co chcę robić ja</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1c"><label>Wybrałam jedną historię z rozdziału pierwszego i się jej trzymam</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1d"><label>Spędziłam dwie-trzy godziny przyglądając się trzem-pięciu konnym kucykom, które robią to, co chcę robić ja</label></div>
 
-    <h3>Tydzień drugi — Twoje pierwsze trzy filmy</h3>
+    <h3 class="task-group-title">~ Tydzień drugi ~</h3>
+    <p style="text-align:center;font-style:italic;color:var(--ink-soft);margin:-.3rem 0 1rem">Pierwsze trzy filmy</p>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2a"><label>Film pierwszy (wtorek): początek typu „obietnica", długość 15–30 sekund</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2b"><label>Film drugi (czwartek): początek typu „otwarte pytanie", długość 15–30 sekund</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2b"><label>Film drugi (czwartek): początek typu „tajemnica", długość 15–30 sekund</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2c"><label>Film trzeci (niedziela): początek „w środku akcji", długość 15–30 sekund</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2d"><label>Każdy z tych filmów ma napis na ekranie w pierwszej klatce</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2e"><label>Zapisuję sobie, ile osób ogląda każdy z filmów do trzeciej sekundy</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="2e"><label>Zapisuję sobie w zeszycie, ile osób ogląda każdy film do trzeciej sekundy</label></div>
 
-    <h3>Tydzień trzeci — pierwsza nauka</h3>
+    <h3 class="task-group-title">~ Tydzień trzeci ~</h3>
+    <p style="text-align:center;font-style:italic;color:var(--ink-soft);margin:-.3rem 0 1rem">Pierwsza mądrość</p>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="3a"><label>Wiem, który typ początku zatrzymał najwięcej osób</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="3b"><label>Wiem, który temat zebrał najwięcej zapisów i udostępnień (nie polubień)</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="3c"><label>Robię kolejne trzy filmy w stylu zwycięzcy</label></div>
 
-    <h3>Tydzień czwarty — społeczność</h3>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4a"><label>Codziennie trzydzieści minut komentuję pod filmami innych konnych twórczyń (komentarze pięcio-słowne, nie emotki)</label></div>
+    <h3 class="task-group-title">~ Tydzień czwarty ~</h3>
+    <p style="text-align:center;font-style:italic;color:var(--ink-soft);margin:-.3rem 0 1rem">Stado i świetliki</p>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4a"><label>Codziennie trzydzieści minut komentuję pod filmami innych konnych kucyków (komentarze pięcio-słowne, nie emotki)</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4b"><label>Wykorzystałam jeden lub dwa aktualne trendy taneczne z koniem w kadrze</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4c"><label>Po stu obserwujących: pierwsza transmisja na żywo (niedziela rano, minimum trzydzieści minut)</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="4d"><label>Pod każdym swoim filmem odpisuję na każdy komentarz w ciągu sześciu godzin</label></div>
 
-    <h3>Po trzydziestu dniach — chwila zatrzymania</h3>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5a"><label>Cel pierwszy osiągnięty: średnio ponad połowa oglądających zostaje do trzeciej sekundy</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5b"><label>Cel drugi osiągnięty: zaangażowanie powyżej pięciu procent</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5c"><label>Cel trzeci osiągnięty: wiem, w czym jestem dobra i ku czemu Twoja publiczność reaguje</label></div>
+    <h3 class="task-group-title">~ Po trzydziestu dniach ~</h3>
+    <p style="text-align:center;font-style:italic;color:var(--ink-soft);margin:-.3rem 0 1rem">Chwila zatrzymania</p>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5a"><label>Cel pierwszy: średnio ponad połowa oglądających zostaje do trzeciej sekundy</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5b"><label>Cel drugi: zaangażowanie powyżej pięciu procent</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="5c"><label>Cel trzeci: wiem, w czym jestem dobra i do czego widz reaguje</label></div>
 
-    <p style="margin-top:1.4rem">
-      Pewnie zauważyłaś, że na liście celów <em>nie ma</em> słów „tysiąc obserwujących" ani „dziesięć tysięcy obserwujących". To celowo. Liczba obserwujących to wynik, nie cel. Wzrost przychodzi za jakością — a jakość to zatrzymywanie ludzi, reakcje i jasność klimatu.
+    <p style="margin-top:1.8rem">
+      Pewnie zauważyłaś, że na liście celów <em>nie ma</em> słów „tysiąc obserwujących". To celowo, kochana Kasiu. Liczba obserwujących to wynik, nie cel. Wzrost przychodzi za jakością — a jakość to zatrzymywanie ludzi, reakcje i jasność opowieści.
     </p>
 
-    <p>Pewna twórczyni weird-history (czyli dziwne historyczne fakty) napisała na forum: <em>„Trzy miesiące, trzysta obserwujących, ale jeden film złapał osiemdziesiąt tysięcy wyświetleń"</em>. To jest realistyczna ścieżka. Powoli, powoli, a potem jednego dnia — łup, i coś się stanie. Albo nie. Ale jakość, którą zbudujesz po drodze, zostanie z Tobą.</p>
+    <p>Pewna kuc pisała kiedyś na forum: <em>„Trzy miesiące, trzysta obserwujących — ale jeden film złapał osiemdziesiąt tysięcy wyświetleń"</em>. To jest realistyczna ścieżka. Powoli, powoli, a potem jednego dnia — łup, i coś się stanie. Albo nie. Ale jakość, którą zbudujesz po drodze, zostanie z Tobą.</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="8"><label>Rozumiem — moje cele to jakość, nie liczba obserwujących</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="8"><label>Moje cele to jakość, nie liczba obserwujących 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 9 =================== -->
+<!-- =================== ROZDZIAŁ 9 =================== -->
 <section class="section" id="s9">
   <div class="section-head" onclick="toggle('s9')" role="button" tabindex="0">
     <div class="num">9</div>
-    <h2>Czego <em>nigdy</em> nie rób</h2>
+    <h2>
+      <span class="small">rozdział dziewiąty</span>
+      Sześć ostrzeżeń <em>Starego Kruka</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Kiedy zaczynasz, świat marketingowych poradników będzie próbował Cię wciągnąć w różne pułapki. Tutaj jest sześć rzeczy, których nigdy nie rób. Każda z nich brzmi kusząco — i każda z nich szkodzi w długim biegu.</p>
+    <p>Na najwyższym drzewie łąki siedział Stary Kruk Mądrości. Mało mówił, ale gdy się odzywał — warto było słuchać. Zawołał Kasię do siebie i powiedział: „Kasiu, przygotowałem dla Ciebie sześć ostrzeżeń. Każde z nich brzmi kusząco — i każde z nich szkodzi. Zapamiętaj je dobrze."</p>
 
     <div class="anti">
-      <strong>Nigdy nie kupuj obserwujących, polubień ani wyświetleń.</strong> TikTok ich wykrywa szybciej, niż myślisz. A potem Twoje konto trafia do cichego cienia — film po filmie z mniejszym zasięgiem, aż w końcu w ogóle nie pokazują Cię ludziom. Buffer w swoim oficjalnym poradniku stawia tę zasadę jako numer czternaście z czternastu. Po prostu nie. Jeśli zobaczysz, że ktoś w komentarzach pisze „napisz do mnie, dam Ci szybki wzrost" — to są oszuści. Zawsze.
+      <strong>Nigdy nie kupuj obserwujących, polubień ani wyświetleń.</strong> Wielkie Pole wykrywa to szybciej, niż myślisz. A potem Twoje konto trafia do cichego cienia — film po filmie z mniejszym zasięgiem, aż w końcu w ogóle nie pokazują Cię nikomu. Mądre kucyki, które badały to przez lata, stawiają tę zasadę jako numer czternaście z czternastu. Po prostu — nie. Jeśli zobaczysz, że pod komentarzami pisze ktoś „napisz do mnie, dam Ci szybki wzrost" — to oszuści. Zawsze.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie mieszaj trzech albo więcej różnych klimatów.</strong> Konnym i fitness i moda i podróże — algorytm się gubi, nie wie, komu pokazywać Twoje filmy. Po trzech miesiącach trzymania się jednego klimatu możesz testować klimaty pokrewne. Ale nie wcześniej.
+      <strong>Nigdy nie mieszaj trzech albo więcej różnych historii.</strong> Konny i fitness i moda i podróże — algorytm się gubi, nie wie, komu pokazywać Twoje filmy. Po trzech miesiącach trzymania się jednej historii możesz testować historie pokrewne. Ale nie wcześniej.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie postuj pięciu i więcej filmów dziennie na początku.</strong> To wygląda jak konsekwencja, ale prowadzi prosto do wypalenia. A wypalenie to przerwy, a przerwy to algorytm, który Cię zapomina. Sam TikTok o tym ostrzega.
+      <strong>Nigdy nie postuj pięciu i więcej filmów dziennie na początku.</strong> To wygląda jak konsekwencja, ale prowadzi prosto do wypalenia. A wypalenie to przerwy, a przerwy to algorytm, który Cię zapomina. Sam Wielki Strażnik o tym ostrzega.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie skupiaj się na liczbie obserwujących.</strong> To jest sygnał wynikowy. Liczba obserwujących wzrasta, gdy reszta jest na miejscu. Patrzenie na nią co godzinę nie pomoże — tylko Cię zniechęci. Patrz na zaangażowanie.
+      <strong>Nigdy nie skupiaj się na liczbie obserwujących.</strong> To jest sygnał wynikowy. Liczba obserwujących wzrasta, gdy reszta jest na miejscu. Patrzenie na nią co godzinę nie pomoże — tylko Cię zniechęci. Patrz na bicie serc.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie rób spektakularnych ujęć kosztem dobra konia.</strong> Świat konny to mała branża. Każdy o tym dowie się szybciej, niż myślisz. Reputacja wraca. Twój koń jest ważniejszy od pięknej rolki.
+      <strong>Nigdy nie rób spektakularnych ujęć kosztem dobra swojego konia.</strong> Świat konny to mała wioska. Każdy o tym dowie się szybciej, niż myślisz. Reputacja wraca. Twój koń jest ważniejszy od najpiękniejszej rolki.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie planuj „po X filmach będę miała Y obserwujących".</strong> To po prostu tak nie działa. Czasem jeden film przynosi milion ludzi. Czasem sto filmów nie przynosi nikogo. Ty kontrolujesz jakość, klimat, początek filmu, rytuał codzienny. Czasu nie kontrolujesz. Pogódź się z tym wcześnie.
+      <strong>Nigdy nie planuj „po X filmach będę miała Y obserwujących".</strong> To po prostu tak nie działa. Czasem jeden film przynosi milion serc. Czasem sto filmów nie przynosi żadnego. Ty kontrolujesz jakość, historię, początek filmu, codzienny rytuał. Czasu nie kontrolujesz. Pogódź się z tym wcześnie.
     </div>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="9"><label>Rozumiem — żadnego kupowania, żadnego rozdrabniania klimatu, żadnego wyścigu</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="9"><label>Żadnego kupowania, żadnego rozdrabniania historii, żadnego wyścigu 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 10 =================== -->
+<!-- =================== ROZDZIAŁ 10 =================== -->
 <section class="section" id="s10">
   <div class="section-head" onclick="toggle('s10')" role="button" tabindex="0">
     <div class="num">10</div>
-    <h2>Skąd to wszystko wiem — <em>otwarte karty</em></h2>
+    <h2>
+      <span class="small">rozdział dziesiąty</span>
+      Mądra Książka pokazuje <em>swoje karty</em>
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Bardzo chcę, żebyś wiedziała, że nic z tego, co przeczytałaś wyżej, nie pochodzi z marketingowej fantazji. Każde twierdzenie zostało sprawdzone w trzech krokach.</p>
+    <p>Wieczorem przed ostatnim rozdziałem, Kasia weszła do małego, ukrytego pomiędzy drzewami pokoiku Mądrej Książki. Pokoik pachniał suszonymi liśćmi mięty. Kasia zapytała szeptem: „Mądra Książko, skąd wiemy, że wszystko, czego się dziś nauczyłam, jest prawdą?"</p>
 
-    <p><strong>Po pierwsze</strong> — każda statystyka pochodzi z prawdziwego źródła, które realnie zbiera dane. Najważniejsze trzy to:</p>
+    <p>Mądra Książka otworzyła się sama i pokazała Kasi swoje karty. Bo bajka, kochana Kasiu, jest najpiękniejsza, gdy wszystko jest jasne i bez tajemnic — oprócz tych, które same w sobie są przygodą.</p>
 
+    <h3>Po pierwsze — prawdziwi liczyciele</h3>
     <ul>
-      <li><strong>Socialinsider</strong> — firma, która badała dwa miliony filmów na TikToku w latach 2024–2025. Nie zmyśla, tylko liczy. To stąd są liczby o zaangażowaniu małych kont i o spadku wyświetleń.</li>
-      <li><strong>Buffer</strong> — duża firma od narzędzi do social mediów, która zrobiła własną analizę jedenastu milionów postów. To stąd jest reguła „dwa do pięciu filmów tygodniowo daje siedemnaście procent więcej wyświetleń na film".</li>
-      <li><strong>Sam TikTok</strong> — ich oficjalne dokumenty dla twórców i komunikaty na ich blogu. To są zasady prosto od źródła.</li>
+      <li><strong>Socialinsider</strong> — firma, która naprawdę badała dwa miliony filmów w latach 2024-2025. Nie zmyśla — liczy. To stąd statystyki o biciu serc małych kont i o spadku wyświetleń.</li>
+      <li><strong>Buffer</strong> — duża, poważna firma, która zrobiła własną analizę jedenastu milionów postów. To stąd reguła o dwóch-pięciu filmach tygodniowo.</li>
+      <li><strong>Sam Wielki Strażnik Pola Filmów</strong> — oficjalne dokumenty od samej platformy. To zasady prosto od źródła.</li>
     </ul>
 
-    <p><strong>Po drugie</strong> — wzbogaciłam to o prawdziwe głosy twórców, którzy są tam, gdzie Ty teraz. Czytałam ich wątki na forum Reddit, gdzie ludzie pytają o radę bez maskowania. Stamtąd pochodzą wszystkie cytaty w tym poradniku. To nie są specjaliści od sprzedawania kursów — to są ludzie, którzy próbują tego samego, co Ty.</p>
+    <h3>Po drugie — głosy prawdziwych kucyków</h3>
+    <p>Mądra Książka pokazała Kasi wątki na forum Reddit, gdzie kucyki pytają o radę bez maskowania. To z tych wątków pochodzą wszystkie cytaty w naszej bajce. To nie są mądrale od sprzedawania kursów — to są zwierzęta, które próbują tego samego, co Ty.</p>
 
-    <p><strong>Po trzecie</strong> — wyrzuciłam wszystko, co wyglądało na czyste marketingowe oszustwo. Były strony, które wyglądały profesjonalnie, a w tle sprzedawały kupowanie obserwujących. Były strony, które cytowały „badanie z 2026 roku" bez podawania, kto to badanie zrobił. Były artykuły z czasopism, które wyglądały na poważne, a okazywały się reklamą serwisów do sztucznego nakręcania kont. Wszystko to poszło do kosza. Zostały tylko trzy najmocniejsze typy źródeł — i to one tworzą ten poradnik.</p>
+    <h3>Po trzecie — wyrzucone oszustwa</h3>
+    <p>Mądra Książka wyrzuciła z bajki wszystko, co wyglądało na marketingowe oszustwo. Były strony, które wyglądały profesjonalnie, a w tle sprzedawały kupowanie obserwujących. Były strony, które cytowały „badanie z 2026 roku" bez podawania, kto to badanie zrobił. Były nawet czasopisma o koniach, które wyglądały poważnie, a okazywały się reklamą sztucznego nakręcania kont. Wszystko to poszło do kosza. Zostały tylko trzy najmocniejsze typy źródeł — i to one tworzą tę bajkę.</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="10"><label>Rozumiem skąd biorą się fakty w tym poradniku</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="10"><label>Wiem skąd biorą się fakty w tej bajce 🌸</label></label>
   </div></div>
 </section>
 
-<!-- =================== SEKCJA 11 =================== -->
+<!-- =================== ROZDZIAŁ 11 =================== -->
 <section class="section" id="s11">
   <div class="section-head" onclick="toggle('s11')" role="button" tabindex="0">
     <div class="num">11</div>
-    <h2>Dwanaście zasad, do których <em>wracaj</em></h2>
+    <h2>
+      <span class="small">rozdział ostatni</span>
+      Dwanaście <em>konnych gwiazd</em> na niebie
+    </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Na koniec — dwanaście zasad, które są jak Twój wewnętrzny kompas. Kiedy się zgubisz, kiedy zawahasz się, kiedy zaczniesz wątpić — wróć tu i przeczytaj.</p>
+    <p>Ostatniego wieczoru zwierzęta zaprosiły Kasię na łąkę pod gołe niebo. „Spójrz w górę, kochana" — powiedziały. „Widzisz tych dwanaście jasnych gwiazd? To są Twoje zasady. Kiedy się zgubisz — spójrz w górę, a one Cię odprowadzą z powrotem na ścieżkę."</p>
 
     <ol>
       <li><strong>Cierpliwość wygrywa z częstotliwością.</strong> Trzy mocne filmy tygodniowo przez dziewięćdziesiąt dni są warte dużo więcej niż trzydzieści słabych w miesiącu.</li>
-      <li><strong>Zaangażowanie jest ważniejsze niż liczba obserwujących.</strong> Patrz, kto naprawdę reaguje na Twój film, nie ilu obserwujących masz.</li>
-      <li><strong>Najpierw klimat, dopiero potem wirality.</strong> Jeden film z innego klimatu, który nagle „strzeli", nie przyniesie Ci stałej publiczności.</li>
+      <li><strong>Bicie serc jest ważniejsze niż liczba obserwujących.</strong> Patrz, kto naprawdę reaguje, nie ilu ich masz.</li>
+      <li><strong>Najpierw historia, dopiero potem wirality.</strong> Jeden film z innej historii, który nagle „strzeli", nie przyniesie Ci stałych przyjaciół.</li>
       <li><strong>Nie kupuj niczego sztucznego.</strong> Obserwujących, polubień, wyświetleń, komentarzy. Nigdy.</li>
-      <li><strong>TikTok analytics mówi prawdę, Twoje przeczucia często kłamią.</strong> Codziennie sprawdzaj, co liczby Ci pokazują.</li>
+      <li><strong>Liczby mówią prawdę, przeczucia często kłamią.</strong> Codziennie sprawdzaj, co liczby Ci pokazują.</li>
       <li><strong>Trzydzieści minut komentowania dziennie jest cenniejsze niż jeszcze jeden film.</strong> Komentarze pięcio-słowne, oglądanie do końca. Codziennie.</li>
       <li><strong>Twoja widownia wyczuwa nadprodukcję.</strong> Konny świat szczególnie. Pokazuj prawdziwą codzienność, nie postać z reklamy.</li>
       <li><strong>Reakcja bije zachwyt.</strong> Co piąty film ma być taki, że ktoś chce komentować, oznaczać, udostępniać.</li>
       <li><strong>Napis w pierwszej klatce mówi algorytmowi, komu pokazać Twój film.</strong> Bez tego — nikt nie znajdzie Twoich filmów.</li>
-      <li><strong>Transmisje na żywo to ukryta supermoc.</strong> Od stu obserwujących. Nie czekaj zbyt długo.</li>
+      <li><strong>Świetlikowe wieczory to ukryta supermoc.</strong> Od stu obserwujących. Nie czekaj zbyt długo.</li>
       <li><strong>„Co widz zobaczy w tym filmie z siebie?"</strong> — to jest pytanie, które warto sobie zadawać przed każdym ujęciem.</li>
-      <li><strong>Czasu wzrostu nie kontrolujesz.</strong> Kontrolujesz jakość, klimat, początek filmu, codzienny rytuał. Reszta to los — i to jest w porządku.</li>
+      <li><strong>Czasu wzrostu nie kontrolujesz.</strong> Kontrolujesz jakość, historię, początek filmu, codzienny rytuał. Reszta to los — i to jest w porządku.</li>
     </ol>
 
-    <p>Skopiuj sobie te dwanaście zasad i powieś je obok lustra, albo nad biurkiem, albo w stajni — gdziekolwiek je zobaczysz, gdy Ci się zachce odpuścić. One są Twoim drogowskazem.</p>
+    <p>Skopiuj sobie te dwanaście gwiazd, kochana Kasiu, i powieś je gdzieś, gdzie zobaczysz codziennie. Obok lustra, nad biurkiem, w stajni — gdzie chcesz. One są Twoim niebem, gdy noc jest ciemna.</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="11"><label>Te dwanaście zasad to mój kompas — wracam tu, gdy gubię drogę</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="11"><label>Dwanaście gwiazd to mój kompas — wracam tu, gdy gubię drogę 🌸</label></label>
   </div></div>
 </section>
 
@@ -1098,12 +1353,13 @@ input,button,label{font-size:inherit}
 
 <!-- =================== FOOTER =================== -->
 <footer class="footer">
-  <span class="horseshoe">𓃵 ❦ 𓃵 ❦ 𓃵</span>
-  <p>Cała ta praca została zrobiona z myślą o jednej osobie — o Tobie, Kasiu.</p>
-  <p>Algorytm Cię znajdzie, jeśli będziesz konsekwentna, cierpliwa i wierna swojemu klimatowi. To nie jest droga na skróty. To jest droga na poważnie.</p>
-  <p>Powodzenia.</p>
+  <span class="horseshoe">🌸 ✿ 🦄 ✿ 🌸</span>
+  <p>Cała ta bajka została spisana z myślą o jednej osobie — o Tobie, kochana Kasiu.</p>
+  <p>Algorytm Cię znajdzie, jeśli będziesz konsekwentna, cierpliwa i wierna swojej historii. To nie jest droga na skróty. To jest droga na poważnie — z miłością do każdej krainy łąki.</p>
+  <p>Powodzenia, mała Kucyno.</p>
+  <span class="kiss">Buziaki i ściskam mocno 💕</span>
   <div class="sources">
-    Źródła: Socialinsider 2026 (analiza 2 mln filmów) · Buffer (analiza 11 mln postów) · TikTok Creator Academy · Reddit r/socialmedia, r/TikTokMonetizing, r/Equestrian · Feedspot · Maj 2026
+    Źródła: Socialinsider 2026 (analiza 2 mln filmów) · Buffer (analiza 11 mln postów) · TikTok Creator Academy · Reddit r/socialmedia, r/TikTokMonetizing, r/Equestrian · Feedspot
   </div>
 </footer>
 
@@ -1113,32 +1369,32 @@ input,button,label{font-size:inherit}
 <div class="toc-sheet" id="tocSheet">
   <h3>Twoja podróż</h3>
   <ol>
-    <li><a href="#s1" onclick="closeAfter()">Wybór jednego klimatu</a></li>
-    <li><a href="#s2" onclick="closeAfter()">Pierwsze dwie sekundy</a></li>
-    <li><a href="#s3" onclick="closeAfter()">Trzy filmy tygodniowo</a></li>
-    <li><a href="#s4" onclick="closeAfter()">Małe konta wygrywają zaangażowaniem</a></li>
-    <li><a href="#s5" onclick="closeAfter()">Filmy które budzą reakcję</a></li>
-    <li><a href="#s6" onclick="closeAfter()">Transmisje na żywo</a></li>
-    <li><a href="#s7" onclick="closeAfter()">Trzydzieści minut w komentarzach</a></li>
-    <li><a href="#s8" onclick="closeAfter()">Pierwsze trzydzieści dni</a></li>
-    <li><a href="#s9" onclick="closeAfter()">Czego nigdy nie rób</a></li>
-    <li><a href="#s10" onclick="closeAfter()">Skąd to wiem</a></li>
-    <li><a href="#s11" onclick="closeAfter()">Dwanaście zasad</a></li>
+    <li><a href="#s1" onclick="closeAfter()">Sójka Bibliotekarka</a></li>
+    <li><a href="#s2" onclick="closeAfter()">Motyl Pierwszego Mgnienia</a></li>
+    <li><a href="#s3" onclick="closeAfter()">Stary Galant i pułapka pośpiechu</a></li>
+    <li><a href="#s4" onclick="closeAfter()">Wróbel Skarbnik i sekret małego serca</a></li>
+    <li><a href="#s5" onclick="closeAfter()">Smutna historia o szybowcu</a></li>
+    <li><a href="#s6" onclick="closeAfter()">Tajemnica świetlikowych wieczorów</a></li>
+    <li><a href="#s7" onclick="closeAfter()">Codzienny rytuał Liska Rudosza</a></li>
+    <li><a href="#s8" onclick="closeAfter()">Mapa pierwszych trzydziestu dni</a></li>
+    <li><a href="#s9" onclick="closeAfter()">Sześć ostrzeżeń Starego Kruka</a></li>
+    <li><a href="#s10" onclick="closeAfter()">Mądra Książka pokazuje karty</a></li>
+    <li><a href="#s11" onclick="closeAfter()">Dwanaście konnych gwiazd</a></li>
   </ol>
 </div>
 
 <!-- =================== CELEBRATION =================== -->
 <div class="celebrate" id="celebrate">
   <div class="celebrate-inner">
-    <div class="emoji">🐎</div>
-    <h2>Cała droga przebyta!</h2>
-    <p>Przeszłaś przez wszystkie jedenaście sekcji. Wiesz już więcej, niż dziewięć na dziesięć osób zaczynających na TikToku. Teraz najważniejsze — zacznij. Wracaj tu, kiedy będziesz potrzebować przypomnienia.</p>
-    <button onclick="document.getElementById('celebrate').classList.remove('show')">Idę robić pierwszy film</button>
+    <div class="emoji">🦄💕</div>
+    <h2>Cała bajka przeczytana!</h2>
+    <p>Przeszłaś przez wszystkie jedenaście rozdziałów, kochana Kasiu. Wiesz już więcej, niż dziewięć na dziesięć kucyków zaczynających na Wielkim Polu. Teraz najważniejsze — zacznij. Wracaj tutaj, kiedy będziesz potrzebować przypomnienia. Łąka czeka.</p>
+    <button onclick="document.getElementById('celebrate').classList.remove('show')">Idę robić pierwszy film 🌸</button>
   </div>
 </div>
 
 <script>
-const STORE_KEY="kasia_tiktok_playbook_v2";
+const STORE_KEY="kasia_tiktok_playbook_v3";
 const state = JSON.parse(localStorage.getItem(STORE_KEY) || '{"checkpoints":{},"tasks":{},"openSections":{"s1":true}}');
 
 function save(){localStorage.setItem(STORE_KEY, JSON.stringify(state))}
@@ -1156,10 +1412,10 @@ function copyHook(el){
   if(navigator.clipboard){
     navigator.clipboard.writeText(txt).then(()=>{
       el.classList.add("copied");
-      setTimeout(()=>el.classList.remove("copied"), 1800);
+      setTimeout(()=>el.classList.remove("copied"), 2000);
     }).catch(()=>{
       el.classList.add("copied");
-      setTimeout(()=>el.classList.remove("copied"), 1800);
+      setTimeout(()=>el.classList.remove("copied"), 2000);
     });
   }
 }
@@ -1178,7 +1434,9 @@ function updateProgress(){
   document.querySelectorAll("[data-checkpoint]").forEach(cb=>{ if(cb.checked) done++; });
   document.querySelectorAll("[data-task]").forEach(cb=>{ if(cb.checked) done++; });
   const pct = Math.round(done/total*100);
-  document.getElementById("pf").style.width = pct+"%";
+  const pf = document.getElementById("pf");
+  pf.style.width = pct+"%";
+  pf.classList.toggle("active", pct>0 && pct<100);
   document.getElementById("pct").textContent = pct+"%";
 
   document.querySelectorAll("[data-checkpoint]").forEach(cb=>{
@@ -1197,12 +1455,12 @@ function updateProgress(){
   if(pct >= 100 && !state.celebrated){
     state.celebrated = true;
     save();
-    setTimeout(()=>document.getElementById("celebrate").classList.add("show"), 500);
+    setTimeout(()=>document.getElementById("celebrate").classList.add("show"), 600);
   }
 }
 
 function resetProgress(){
-  if(!confirm("Na pewno chcesz zacząć od nowa?")) return;
+  if(!confirm("Na pewno chcesz zacząć bajkę od nowa?")) return;
   localStorage.removeItem(STORE_KEY);
   location.reload();
 }
