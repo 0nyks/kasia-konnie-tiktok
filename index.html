@@ -838,10 +838,69 @@ input,button,label{font-size:inherit}
 
 <!-- =================== COVER =================== -->
 <header class="cover">
-  <svg class="cover-pony" viewBox="0 0 200 200" aria-hidden="true">
-    <path d="M50 130 Q40 120 45 105 Q48 95 58 92 L70 88 Q72 75 80 70 Q88 65 95 68 L98 60 Q100 55 105 55 Q110 55 110 62 L112 70 Q120 72 125 80 Q130 90 130 105 L130 130 Q132 135 130 140 L122 142 L120 135 L108 135 L106 142 L98 142 L96 135 L82 135 L80 142 L70 142 L68 135 L58 135 L55 142 L48 140 Q46 135 50 130 Z" fill="#c97e7e" opacity=".75"/>
-    <circle cx="103" cy="68" r="2" fill="#fff"/>
-    <path d="M88 65 Q85 55 92 50" stroke="#c97e7e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <svg class="cover-pony" viewBox="0 0 240 240" aria-hidden="true">
+    <!-- Tail (flowy) -->
+    <path d="M50 145 Q30 130 32 110 Q34 95 48 100 Q52 115 55 130 Q62 150 50 160 Q40 165 50 145 Z" fill="#e89a6a" opacity=".85"/>
+    <path d="M44 130 Q28 120 30 100 Q34 88 46 96" stroke="#deb95f" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+    <!-- Body (rounded chubby) -->
+    <ellipse cx="115" cy="145" rx="55" ry="32" fill="#f4d0d0"/>
+    <!-- Belly highlight -->
+    <ellipse cx="115" cy="158" rx="42" ry="18" fill="#fadada" opacity=".6"/>
+    <!-- Legs (4, stubby, MLP style) -->
+    <rect x="78" y="165" width="14" height="28" rx="6" fill="#f4d0d0"/>
+    <rect x="100" y="170" width="14" height="25" rx="6" fill="#ecb8b8"/>
+    <rect x="125" y="170" width="14" height="25" rx="6" fill="#ecb8b8"/>
+    <rect x="148" y="165" width="14" height="28" rx="6" fill="#f4d0d0"/>
+    <!-- Hooves -->
+    <ellipse cx="85" cy="193" rx="8" ry="3" fill="#8b5a3c"/>
+    <ellipse cx="107" cy="195" rx="8" ry="3" fill="#8b5a3c"/>
+    <ellipse cx="132" cy="195" rx="8" ry="3" fill="#8b5a3c"/>
+    <ellipse cx="155" cy="193" rx="8" ry="3" fill="#8b5a3c"/>
+    <!-- Cutie mark on flank: little flower -->
+    <g transform="translate(95 145)" opacity=".75">
+      <circle cx="0" cy="-4" r="3" fill="#c97e7e"/>
+      <circle cx="-4" cy="2" r="3" fill="#c97e7e"/>
+      <circle cx="4" cy="2" r="3" fill="#c97e7e"/>
+      <circle cx="0" cy="0" r="2" fill="#deb95f"/>
+    </g>
+    <!-- Head (large, MLP style: rounded with snout) -->
+    <ellipse cx="170" cy="105" rx="32" ry="38" fill="#f4d0d0"/>
+    <!-- Snout / muzzle -->
+    <ellipse cx="188" cy="118" rx="14" ry="11" fill="#fadada"/>
+    <!-- Nostril -->
+    <ellipse cx="192" cy="116" rx="1.5" ry="2.5" fill="#c97e7e"/>
+    <!-- Eye (big sparkly) -->
+    <ellipse cx="178" cy="98" rx="6" ry="8" fill="#fff"/>
+    <ellipse cx="178" cy="100" rx="4.5" ry="6.5" fill="#5b3826"/>
+    <ellipse cx="178" cy="100" rx="3" ry="4.5" fill="#8b5a3c"/>
+    <circle cx="180" cy="97" r="1.8" fill="#fff"/>
+    <circle cx="176" cy="102" r=".8" fill="#fff" opacity=".7"/>
+    <!-- Eyelashes -->
+    <path d="M172 92 L170 88 M175 90 L174 85 M178 89 L178 84" stroke="#3d2818" stroke-width="1.3" stroke-linecap="round"/>
+    <!-- Smile -->
+    <path d="M183 122 Q187 125 191 122" stroke="#8b5a3c" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <!-- Cheek blush -->
+    <ellipse cx="184" cy="112" rx="5" ry="3" fill="#e89a6a" opacity=".45"/>
+    <!-- Inner ear -->
+    <path d="M152 76 Q150 65 156 62 Q160 65 158 78 Z" fill="#ecb8b8"/>
+    <path d="M155 73 Q154 68 158 67" fill="#fadada"/>
+    <!-- Outer ear -->
+    <path d="M174 70 Q174 58 182 60 Q186 65 180 78 Z" fill="#f4d0d0"/>
+    <path d="M178 70 Q178 64 182 65" fill="#fadada"/>
+    <!-- Forelock (bangs) -->
+    <path d="M155 78 Q150 65 165 60 Q170 58 175 65 Q178 72 172 80 Q165 85 160 82 Z" fill="#e89a6a"/>
+    <path d="M165 78 Q160 70 170 65" stroke="#deb95f" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".85"/>
+    <!-- Flowing mane down the neck -->
+    <path d="M140 90 Q120 95 110 110 Q105 125 115 135 Q125 130 130 115 Q140 105 145 95 Z" fill="#e89a6a"/>
+    <path d="M138 98 Q125 105 118 120" stroke="#deb95f" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".85"/>
+    <path d="M132 110 Q122 118 120 128" stroke="#c97e7e" stroke-width="2" fill="none" stroke-linecap="round" opacity=".75"/>
+    <!-- Mane top tuft -->
+    <path d="M148 80 Q140 70 150 65 Q156 68 154 82" fill="#deb95f"/>
+    <!-- Tiny sparkles around -->
+    <text x="50" y="85" font-size="14" fill="#deb95f" opacity=".7">✦</text>
+    <text x="205" y="55" font-size="12" fill="#c97e7e" opacity=".7">✦</text>
+    <text x="200" y="180" font-size="10" fill="#e89a6a" opacity=".6">✦</text>
+    <text x="35" y="180" font-size="10" fill="#c97e7e" opacity=".6">✦</text>
   </svg>
   <div class="cover-content">
     <div class="eyebrow">bajka dla naszej kasi · maj 2026</div>
@@ -851,10 +910,10 @@ input,button,label{font-size:inherit}
       która chciała pokazać <em>swoją grzywę</em> światu
     </h1>
     <p class="opening">
-      Dawno, dawno temu — choć nie aż tak dawno, bo dopiero wczoraj — w krainie ciepłych słonecznych łąk i miękkich wiosennych poranków, mieszkała mała kuc. Miała na imię Kasia. Jej grzywa była barwy zachodzącego słońca, oczy w kolorze miodu, a serce — pełne marzeń. Najbardziej na świecie pragnęła pokazać innym kucykom swoją codzienność: poranne karmienie marchewką, długie spacery z przyjaciółmi, śmieszne sytuacje, w które wpadała przez własną ciekawość. Słyszała, że istnieje takie magiczne miejsce zwane Wielkim Polem Filmów, gdzie kucyki z całego świata dzielą się swoimi opowieściami. Ale jak tam zacząć? Jak sprawić, żeby ktoś jej posłuchał? Wsiadaj wygodnie i ruszamy razem z Kasią przez jedenaście małych przygód. Może niektóre z nich pomogą i Tobie.
+      Dawno, dawno temu — a może wcale nie tak dawno — w krainie ciepłych, słonecznych łąk i miękkich wiosennych poranków mieszkała sobie Kasia. Była małym kucem o grzywie w barwie zachodzącego słońca, oczach koloru miodu i sercu pełnym marzeń. Najbardziej na świecie pragnęła pokazać innym kucykom swoją codzienność: poranne karmienie marchewką, długie spacery z przyjaciółmi, te wszystkie zabawne sytuacje, w które wpadała przez własną ciekawość. Słyszała, że istnieje takie magiczne miejsce zwane Wielkim Polem Filmów, gdzie kucyki z całego świata dzielą się swoimi opowieściami. Tylko jak tam zacząć? Jak sprawić, żeby ktoś jej posłuchał? Usiądź wygodnie i ruszajmy razem z Kasią przez jedenaście małych przygód. Może niektóre z nich pomogą również i Tobie.
     </p>
     <div class="signoff">
-      <strong>Dla Ciebie, kochana Kasiu.</strong><br>
+      <strong>Dla Ciebie, kochane Kasisko.</strong><br>
       Ta bajka została spisana ze szczerego serca, z tysiąca rozmów innych kucyków, które już przeszły tę samą drogę. Żeby Twoja była trochę słodsza i pewniejsza. 🌸
     </div>
   </div>
@@ -883,15 +942,15 @@ input,button,label{font-size:inherit}
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Pewnego rana, gdy słońce dopiero wschodziło nad łąką, Kasia podbiegła do starego dębu, na którym mieszkała Sójka Bibliotekarka. Sójka była najmądrzejszą ptaszyną w okolicy — to ona dbała o wielką, niewidzialną bibliotekę, w której każda opowieść każdego kucyka miała swoją półkę. „Sójko, kochana Sójko! Chcę żeby moje filmy zobaczyły inne kucyki. Co mam zrobić?" — zapytała Kasia, dyszącą po szybkim galopie.</p>
+    <p>Pewnego ranka, gdy słońce dopiero wschodziło nad łąką, Kasia podbiegła do starego dębu, na którym mieszkała Sójka Bibliotekarka. Sójka była najmądrzejszą ptaszyną w okolicy — to ona dbała o wielką, niewidzialną bibliotekę, w której każda opowieść każdego kucyka miała swoją półkę. „Sójko, kochana Sójko! Chcę, żeby moje filmy zobaczyły inne kucyki. Co mam zrobić?" — zapytała Kasia, dysząc po szybkim galopie.</p>
 
-    <p>Sójka spojrzała na Kasię swoimi mądrymi oczami i powiedziała: „Kasiu, mam dla Ciebie jedno bardzo ważne pytanie. Gdybyś dziś nagrała pięć filmów po kolei — i ktoś obejrzałby je wszystkie — co miałby o Tobie zapamiętać?" Kasia zamyśliła się. „No... że jestem... kucem? I że lubię łąkę. I że ładnie biegam. I że..." Sójka uśmiechnęła się delikatnie. „Widzisz, Kasiu — kiedy próbujesz powiedzieć wszystko naraz, ja, bibliotekarka, nie wiem, na której półce Cię położyć. A jeśli nie wiem ja, to znaczy, że ludzie, którzy szukają opowieści podobnych do Twojej, nigdy Cię nie znajdą."</p>
+    <p>Sójka spojrzała na Kasię swoimi mądrymi oczami i powiedziała: „Kasiu, mam dla Ciebie jedno bardzo ważne pytanie. Gdybyś dziś nagrała pięć filmów po kolei — i ktoś obejrzałby je wszystkie — co miałby o Tobie zapamiętać?" Kasia zamyśliła się. „No... że jestem kucem? I że lubię łąkę. I że ładnie biegam. I że..." Sójka uśmiechnęła się delikatnie. „Widzisz, Kasiu — kiedy próbujesz powiedzieć wszystko naraz, ja, bibliotekarka, nie wiem, na której półce Cię ustawić. A jeśli ja nie wiem, to znaczy, że ci, którzy szukają opowieści podobnych do Twojej, nigdy Cię nie znajdą."</p>
 
     <div class="character-box" data-char="🐦 Sójka Bibliotekarka">
-      <p><em>Wybierz jedną historię. Tę jedną będziesz opowiadać przez pierwsze trzy miesiące. Może to być Twoja codzienność w stajni. Może to, jak uczysz się nowych rzeczy. Może to, jak pielęgnujesz swoją grzywę. Może to, jak Twój dzień zaczyna się od marchewki, a kończy snem pod gwiazdami. Cokolwiek wybierzesz — niech to będzie jedno.</em></p>
+      <p><em>Wybierz jedną historię. Tę jedną będziesz opowiadać przez pierwsze trzy miesiące. Może to być Twoja codzienność w stajni. Może to, jak uczysz się nowych rzeczy. Może to, jak pielęgnujesz swoją grzywę. A może to, jak Twój dzień zaczyna się od marchewki, a kończy snem pod gwiazdami. Cokolwiek wybierzesz — niech to będzie ta jedna, jedyna.</em></p>
     </div>
 
-    <p>Kasia kiwnęła łebkiem. Potem Sójka zaprowadziła ją na mały pagórek, z którego widać było inne kucyki w Wielkim Polu Filmów. Każdy z nich miał swoje miejsce, swoją półkę, swoją historię:</p>
+    <p>Kasia kiwnęła łebkiem. Potem Sójka zaprowadziła ją na mały pagórek, z którego widać było inne kucyki na Wielkim Polu Filmów. Każdy z nich miał swoje miejsce, swoją półkę, swoją historię:</p>
 
     <div class="creator-grid">
       <div class="creator"><span class="h">@thee_chaotic_equestrian</span><span class="f">1,4 mln serc</span><span class="n">Codzienność z koniem, taka jaka jest — z chaosem i śmiechem</span></div>
@@ -902,11 +961,11 @@ input,button,label{font-size:inherit}
       <div class="creator"><span class="h">@gioeleosssola</span><span class="f">1,7 mln serc</span><span class="n">Skoki przez przeszkody — i sztuka. Razem.</span></div>
     </div>
 
-    <p>„Widzisz, Kasiu" — powiedziała Sójka — „każda z tych dusz mogłaby próbować opowiedzieć wszystko naraz. Ale żadna tego nie robi. Każda wybrała jedną nutę i pięknie ją gra." Kasia poczuła ciepło w piersi. Już wiedziała — wieczorem usiądzie pod dębem i wybierze swoją jedyną opowieść.</p>
+    <p>„Widzisz, Kasiu" — powiedziała Sójka — „każda z tych dusz mogłaby próbować opowiedzieć wszystko naraz. Ale żadna tego nie robi. Każda wybrała jedną nutę i pięknie ją gra." Kasia poczuła ciepło w piersi. Już wiedziała — wieczorem usiądzie pod dębem i wybierze tę swoją jedyną opowieść.</p>
 
-    <div class="quote">Nie chodzi o Ciebie. Widz musi zobaczyć siebie samego w Twojej opowieści. <span class="attr">stary kuc, który już zbudował trzy konta</span></div>
+    <div class="quote">Tak naprawdę nie chodzi o Ciebie. Widz musi zobaczyć siebie samego w Twojej opowieści. <span class="attr">stary kucyk, który zbudował już trzy konta</span></div>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="1"><label>Wybiorę jedną historię i będę przy niej przez pierwsze trzy miesiące 🌸</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="1"><label>Wybiorę jedną historię i pozostanę przy niej przez pierwsze trzy miesiące 🌸</label></label>
   </div></div>
 </section>
 
@@ -922,11 +981,11 @@ input,button,label{font-size:inherit}
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Następnego dnia Kasia wybrała się nad mały strumień. Tam, na liściu lilii wodnej, spotkała Motyla Pierwszego Mgnienia. Motyl miał skrzydła w kolorze wiosennego nieba i bardzo szybko trzepał skrzydłami, jakby zawsze miał gdzieś pilnie odlecieć.</p>
+    <p>Następnego dnia Kasia wybrała się nad mały strumień. Tam, na liściu lilii wodnej, spotkała Motyla Pierwszego Mgnienia. Motyl miał skrzydła w kolorze wiosennego nieba i trzepotał nimi bardzo szybko, jakby zawsze miał gdzieś pilnie odlecieć.</p>
 
-    <p>„Kasiu" — powiedział Motyl — „w Wielkim Polu Filmów ludzie przewijają opowieści jednym ruchem kopyta. Tylko ci, którzy pokażą coś bardzo, bardzo szybko, mogą zatrzymać ich wzrok. Masz dokładnie <strong>dwie sekundy</strong>. Tyle. Jeśli w tym czasie nie dasz powodu, żeby się zatrzymać — odlecą jak ja, na inny liść."</p>
+    <p>„Kasiu" — powiedział Motyl — „na Wielkim Polu Filmów widzowie przewijają opowieści jednym ruchem kopyta. Tylko ci, którzy pokażą coś bardzo, bardzo szybko, są w stanie zatrzymać ich wzrok. Masz dokładnie <strong>dwie sekundy</strong>. Tyle. Jeśli w tym czasie nie dasz powodu, żeby się zatrzymać — odlecą tak jak ja, na inny liść."</p>
 
-    <p>Kasia zamyśliła się. Dwie sekundy? To bardzo mało. Motyl uśmiechnął się: „Nie martw się, kucyno. Pokażę Ci trzy sposoby, w jakie można otworzyć każdą opowieść. Każdy działa inaczej i pasuje do innych kucyków. Wybierz ten, który czujesz najbardziej swój."</p>
+    <p>Kasia zamyśliła się. Dwie sekundy? To bardzo mało. Motyl uśmiechnął się: „Nie martw się, kochana. Pokażę Ci trzy sposoby, na jakie można otworzyć każdą opowieść. Każdy działa inaczej i pasuje do innych kucyków. Wybierz ten, który poczujesz najbardziej swój."</p>
 
     <h3>Trzy magiczne sposoby na początek</h3>
 
@@ -952,9 +1011,9 @@ input,button,label{font-size:inherit}
 
     <h3>Sekret, którego nie znajdziesz w broszurach</h3>
 
-    <p>Motyl pochylił się bliżej, jakby chciał szepnąć tajemnicę. „Kasiu, jest jedna rzecz, której nie usłyszysz od żadnego mądrali. Wielkie Pole Filmów jest naprawdę ogromne, a Twoja społeczność konna jest mała. Jeśli chcesz, żeby algorytm — taki niewidzialny strażnik, który decyduje komu pokazać Twoje filmy — wiedział, kogo zaprosić do oglądania, musisz mu wprost <strong>napisać na ekranie</strong>, o czym jest film."</p>
+    <p>Motyl pochylił się bliżej, jakby chciał szepnąć tajemnicę. „Kasiu, jest jedna rzecz, której nie usłyszysz od żadnego mądrali. Wielkie Pole Filmów jest naprawdę ogromne, a Twoja konna społeczność jest mała. Jeśli chcesz, żeby algorytm — ten niewidzialny strażnik, który decyduje, komu pokazać Twoje filmy — wiedział, kogo zaprosić do oglądania, musisz mu wprost <strong>napisać na ekranie</strong>, o czym jest film."</p>
 
-    <p>„W pierwszej klatce", dodał. „Już w pierwszej. Nie estetycznie, nie ozdobnie. Po prostu napis. Kilka słów. Algorytm na to czeka."</p>
+    <p>„W pierwszej klatce" — dodał. „Już w pierwszej. Nie ozdobnie, nie estetycznie. Po prostu napis. Kilka słów. Algorytm tylko na to czeka."</p>
 
     <p>Oto trzy gotowe napisy, które Kasia zapisała sobie na liściu paproci. Są po angielsku, bo Wielkie Pole Filmów rozumie ten język najlepiej:</p>
 
@@ -971,13 +1030,13 @@ input,button,label{font-size:inherit}
       POV: your green horse meets plastic bag
     </div>
 
-    <p><em>POV</em> — to skrót, który oznacza „popatrz na świat moimi oczami". Bardzo popularny w Wielkim Polu Filmów. Brzmi jak zaproszenie, na które trudno odmówić.</p>
+    <p><em>POV</em> to skrót, który znaczy „popatrz na świat moimi oczami". Bardzo popularny na Wielkim Polu Filmów. Brzmi jak zaproszenie, któremu trudno odmówić.</p>
 
     <h3>Co jeszcze powiedział Motyl</h3>
 
-    <p>„Wielkie Pole Filmów zmienia się ostatnio — coraz bardziej działa jak wyszukiwarka. Ludzie wpisują pytania i czekają na odpowiedzi w filmach. To znaczy, że <strong>słowa</strong>, których używasz w napisie i w opisie filmu, są tak samo ważne jak sam obraz. Jeśli Twój film jest o tym, jak ząbkuje źrebak — niech te słowa naprawdę pojawią się w napisie. Inaczej nikt go nie wyszuka."</p>
+    <p>„Wielkie Pole Filmów zmienia się ostatnio — coraz bardziej działa jak wyszukiwarka. Widzowie wpisują pytania i czekają na odpowiedzi w filmach. To znaczy, że <strong>słowa</strong>, których używasz w napisie i w opisie filmu, są tak samo ważne jak sam obraz. Jeśli Twój film jest o tym, jak źrebak uczy się chodzić w kantarze — niech te słowa naprawdę pojawią się w napisie. Inaczej nikt go nie wyszuka."</p>
 
-    <label class="gotit"><input type="checkbox" data-checkpoint="2"><label>Pierwsze pięć filmów to mój eksperyment — każdy z innym początkiem i z napisem 🌸</label></label>
+    <label class="gotit"><input type="checkbox" data-checkpoint="2"><label>Pierwsze pięć filmów to mój mały eksperyment — każdy z innym początkiem i z napisem 🌸</label></label>
   </div></div>
 </section>
 
@@ -993,23 +1052,23 @@ input,button,label{font-size:inherit}
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Pewnego wieczoru, gdy księżyc był już wysoko, Kasia poszła pod stary kasztanowiec, gdzie mieszkał Galant — najstarszy koń w okolicy. Miał już siwą grzywę i dużo cierpliwych zmarszczek wokół oczu. „Galancie, czy mam postować dziesięć filmów dziennie, jak słyszałam od dzikiej kobyły z sąsiedniej łąki?"</p>
+    <p>Pewnego wieczoru, gdy księżyc był już wysoko, Kasia poszła pod stary kasztanowiec, pod którym mieszkał Galant — najstarszy koń w okolicy. Miał siwą już grzywę i dużo cierpliwych zmarszczek wokół oczu. „Galancie, czy powinnam wrzucać dziesięć filmów dziennie, tak jak słyszałam od dzikiej kobyły z sąsiedniej łąki?" — zapytała Kasia.</p>
 
-    <p>Galant zaśmiał się cicho i pokręcił głową. „Kasiu, ta dzika kobyła znika ze stada co miesiąc, bo się wypala. Pozwól, że opowiem Ci, jak to naprawdę działa."</p>
+    <p>Galant zaśmiał się cicho i pokręcił łbem. „Kasiu, ta dzika kobyła znika ze stada co miesiąc, bo się wypala. Pozwól, że opowiem Ci, jak to naprawdę działa."</p>
 
     <div class="character-box" data-char="🐴 Galant, najstarszy koń łąki">
-      <p>„Mądrzy ludzie, którzy obejrzeli jedenaście milionów filmów, sprawdzili dokładnie — jaka zmiana częstotliwości naprawdę pomaga. I wiesz, co wyszło? Największa różnica jest między <strong>jednym filmem tygodniowo a dwoma-pięcioma tygodniowo</strong>. Tam wzrost wyświetleń to siedemnaście procent na każdy film. A skok z jednego dziennie do trzech dziennie? Daje już prawie nic. I co więcej — sam Wielki Strażnik Pola Filmów, w swoich oficjalnych słowach, ostrzega: <em>wypalenie prowadzi do nieregularności, a nieregularność jest największym wrogiem rośnięcia w algorytmie</em>."</p>
+      <p>„Mądrzy ludzie, którzy zbadali jedenaście milionów filmów, sprawdzili dokładnie, jaka zmiana częstotliwości naprawdę pomaga. I wiesz, co im wyszło? Największa różnica jest między <strong>jednym filmem tygodniowo a dwoma do pięciu tygodniowo</strong>. Tam wzrost wyświetleń sięga siedemnastu procent na każdy film. A skok z jednego dziennie do trzech dziennie? Daje już prawie nic. I co więcej — sam Wielki Strażnik Pola Filmów, w swoich oficjalnych słowach, ostrzega: <em>wypalenie prowadzi do nieregularności, a nieregularność jest największym wrogiem wzrostu w algorytmie</em>."</p>
     </div>
 
-    <div class="quote">Czasem jesteś jeden film od miliona serc, a czasem sto filmów od tego samego miliona. Chodzi tylko o to, żeby trzymać się swojego rzemiosła i je doskonalić. <span class="attr">kuc z siedmioletnim stażem na Wielkim Polu</span></div>
+    <div class="quote">Czasem jesteś jeden film od miliona serc, a czasem sto filmów od tego samego miliona. Chodzi tylko o to, żeby trzymać się swojego rzemiosła i je doskonalić. <span class="attr">kucyk z siedmioletnim stażem na Wielkim Polu</span></div>
 
     <h3>Co to znaczy dla Ciebie, Kasiu</h3>
 
-    <p>Galant pochylił łeb i pokazał kopytem na liczbę trzy wydrapaną w piasku. „Trzy filmy tygodniowo. Te same dni. Ta sama godzina. Na przykład: wtorek, czwartek, niedziela. Wybierz dni, w których naprawdę będziesz mogła to zrobić — nie te z marzeń, tylko te z prawdziwego życia."</p>
+    <p>Galant pochylił łeb i kopytem wskazał liczbę trzy wydrapaną w piasku. „Trzy filmy tygodniowo. Te same dni, ta sama godzina. Na przykład: wtorek, czwartek, niedziela. Wybierz takie dni, w które naprawdę będziesz mogła to zrobić — nie te z marzeń, tylko te z prawdziwego życia."</p>
 
-    <p>„Lepiej trzy mocne filmy, niż siedem nakręconych w pośpiechu. I bardzo, bardzo Cię proszę — <em>nie zwiększaj częstotliwości</em>, dopóki nie zobaczysz, że Twoje filmy zatrzymują ludzi. O tym, jak to sprawdzić, opowie Ci ktoś inny już za chwilę. Wtedy — i dopiero wtedy — możesz przyspieszać."</p>
+    <p>„Lepiej trzy mocne filmy niż siedem nakręconych w pośpiechu. I bardzo, bardzo Cię proszę — <em>nie zwiększaj częstotliwości</em>, dopóki nie zobaczysz, że Twoje filmy zatrzymują widzów. O tym, jak to sprawdzić, opowie Ci ktoś inny już za chwilę. Wtedy — i dopiero wtedy — możesz przyspieszać."</p>
 
-    <p>Kasia poczuła, jak spada z niej cały ciężar. Trzy filmy tygodniowo — to było wykonalne. Można to robić z miłością, bez paniki.</p>
+    <p>Kasia poczuła, jak spada z niej cały ciężar. Trzy filmy tygodniowo — to było wykonalne. Można to było robić z miłością, bez paniki.</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="3"><label>Trzy filmy tygodniowo, stałe dni, bez wyścigów 🌸</label></label>
   </div></div>
@@ -1046,7 +1105,7 @@ input,button,label{font-size:inherit}
 
     <p>Wróbel pochylił łebek i powiedział poważnie: „Twoja prawdziwa miara sukcesu to <strong>nie wyświetlenia</strong>. To nie liczba osób, które obejrzały Twój film. To liczba osób, które zrobiły coś po obejrzeniu — zapisały, udostępniły, napisały komentarz. To są prawdziwe sygnały, że Twój film coś znaczył."</p>
 
-    <p>„I nie porównuj się z dużymi gwiazdami w zakresie wyświetleń. Porównuj się z nimi tylko w jednym: jaki procent oglądających coś z Twoim filmem zrobił. Ta liczba — u Ciebie, małej kuc Kasi — może być wyższa niż u nich. A to znaczy, że jest prawdziwa siła w tym, co tworzysz."</p>
+    <p>„I nie porównuj się z dużymi gwiazdami pod względem wyświetleń. Porównuj się z nimi tylko w jednym: jaki procent oglądających coś z Twoim filmem zrobił. Ta liczba — u Ciebie, kochane Kasisko — może być wyższa niż u nich. A to znaczy, że jest prawdziwa siła w tym, co tworzysz."</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="4"><label>Patrzę na bicie serc, nie na wyświetlenia 🌸</label></label>
   </div></div>
@@ -1064,13 +1123,13 @@ input,button,label{font-size:inherit}
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Kasia miała w sąsiedniej krainie znajomego — był to chłopiec, który pilotował szybowiec wśród chmur. Nazywał się tak, że nikt nie umiał wymówić, ale Kasia mówiła na niego po prostu Chmurnik. Przez siedem długich miesięcy Chmurnik robił najpiękniejsze filmy, jakie kucyk mogła sobie wyobrazić: szybowiec wśród różowych obłoków, słońce odbite od skrzydła, długie ciche loty nad lasem. Spędzał nad każdym filmem długie godziny.</p>
+    <p>Kasia miała w sąsiedniej krainie znajomego — był to chłopiec, który pilotował szybowiec wśród chmur. Nazywał się tak, że nikt nie umiał wymówić, więc Kasia mówiła na niego po prostu Chmurnik. Przez siedem długich miesięcy Chmurnik robił najpiękniejsze filmy, jakie tylko można sobie wyobrazić: szybowiec wśród różowych obłoków, słońce odbite od skrzydła, długie ciche loty nad lasem. Spędzał nad każdym filmem długie godziny.</p>
 
-    <p>A po siedmiu miesiącach miał dokładnie <em>sto osiemdziesiąt jeden</em> obserwujących. Bardzo smutny, zapytał o radę starsze kucyki.</p>
+    <p>A po siedmiu miesiącach miał dokładnie <em>sto osiemdziesiąt jeden</em> obserwujących. Bardzo smutny, poprosił o radę starsze kucyki.</p>
 
     <p>I dostał odpowiedź, która zmieniła wszystko. Przeczytaj uważnie, kochana Kasiu — bo to chyba najważniejsza rzecz w całej tej bajce:</p>
 
-    <div class="quote">Twoje filmy są takie, że ludzie je oglądają i się nimi cieszą — ale <strong>nic z nimi nie robią</strong>. To dlatego rośniesz wolno. Filmy, które naprawdę startują, są takie, że ludzie pod nimi piszą, oznaczają znajomych, dzielą się z koleżankami. <span class="attr">stary mądry kuc, ze swojego balkonu</span></div>
+    <div class="quote">Twoje filmy są takie, że widzowie je oglądają i się nimi cieszą — ale <strong>nic z nimi nie robią</strong>. Właśnie dlatego rośniesz wolno. Filmy, które naprawdę startują, są takie, że ludzie pod nimi piszą, oznaczają znajomych, dzielą się nimi z koleżankami. <span class="attr">stary mądry kucyk z drugiej łąki</span></div>
 
     <p>Kasia przeczytała to dwa razy. I jeszcze raz. Zrozumiała, że bardzo, bardzo łatwo wpaść w pułapkę robienia <em>pięknych</em> filmów. A piękne filmy często są takie, że widz tylko je ogląda — a potem przewija dalej. I algorytm widzi: obejrzano, ale nikt nic nie zrobił. I myśli: ten film nikogo nie obchodzi tak naprawdę.</p>
 
@@ -1109,19 +1168,19 @@ input,button,label{font-size:inherit}
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Pewnego wieczoru, gdy słońce zaszło i niebo zrobiło się pomarańczowo-różowe, na łące zjawiły się świetliki. Najmądrzejszy z nich, Bratek, zaprosił Kasię do siebie. „Mam dla Ciebie sekret, kucyno. Sekret, którego nie usłyszysz od mądrali, bo trudno na nim zarobić."</p>
+    <p>Pewnego wieczoru, gdy słońce zaszło i niebo zrobiło się pomarańczowo-różowe, na łące zjawiły się świetliki. Najmądrzejszy z nich, świetlik o imieniu Bratek, zaprosił Kasię do siebie. „Mam dla Ciebie sekret, kasisko kochane. Sekret, którego nie usłyszysz od mądrali, bo trudno na nim zarobić."</p>
 
-    <p>Kasia pochyliła łeb i Bratek powiedział cicho: „Czy wiesz, że gdy idziesz na żywo — czyli pokazujesz świat w czasie rzeczywistym, bez nagrywania — to jest jak nasze świecenie wieczorem? Mało kto to robi. Większość kucyków tylko nagrywa filmy. A Wielkie Pole Filmów bardzo chce, żeby kucyki zostawały dłużej u siebie. Dlatego, gdy idziesz na żywo, algorytm zaprasza do Twojego okna kucyki, które są w pobliżu."</p>
+    <p>Kasia pochyliła łeb, a Bratek powiedział cicho: „Czy wiesz, że gdy idziesz na żywo — to znaczy pokazujesz świat w czasie rzeczywistym, bez nagrywania — to jest jak nasze świecenie wieczorem? Mało kto się tego podejmuje. Większość kucyków tylko nagrywa filmy. A Wielkie Pole Filmów bardzo chce, żeby kucyki zostawały u siebie dłużej. Dlatego, gdy idziesz na żywo, algorytm zaprasza do Twojego okna kucyki, które są w pobliżu."</p>
 
-    <div class="quote">Czy umiesz iść na żywo? Mnie pozwolili to robić już przy stu obserwujących. <strong>Dziewięćdziesiąt dziewięć procent</strong> moich obserwujących pochodzi z transmisji na żywo. <span class="attr">młoda klacz z północy</span></div>
+    <div class="quote">Czy próbowałaś już transmisji na żywo? Mnie pozwolili przy stu obserwujących. <strong>Dziewięćdziesiąt dziewięć procent</strong> moich obserwujących przyszło właśnie z transmisji. <span class="attr">młoda klacz z północy</span></div>
 
-    <div class="quote">Idź na żywo!! Większość moich kucyków stamtąd. <span class="attr">drugi kuc, niezależnie</span></div>
+    <div class="quote">Idź na żywo!! Większość moich obserwujących stamtąd. <span class="attr">inny kucyk, niezależnie</span></div>
 
     <p>Kasia zapamiętała: stu obserwujących. To był jej pierwszy mały cel. A potem — transmisja na żywo, raz w tygodniu.</p>
 
-    <h3>Bratkowe pomysły na świetlikowe wieczory</h3>
+    <h3>Pomysły Bratka na świetlikowe wieczory</h3>
 
-    <p>„Wybierz porę, kiedy kucyki są w domu i przewijają telefon" — mówił Bratek. „Najlepiej <strong>niedzielne poranki</strong>. To są pomysły na to, co możesz wtedy pokazać:"</p>
+    <p>„Wybierz porę, kiedy kucyki są w domu i przewijają telefon" — mówił Bratek. „Najlepiej <strong>w niedzielne poranki</strong>. Oto kilka pomysłów na to, co możesz wtedy pokazać:"</p>
 
     <ul>
       <li><strong>Niedzielne porządki w stajni</strong> — szczotkowanie konia, zaplatanie grzywy, takie spokojne sceny rytmu</li>
@@ -1130,7 +1189,7 @@ input,button,label{font-size:inherit}
       <li><strong>Trening z głośnym myśleniem</strong> — robisz coś z koniem i tłumaczysz, dlaczego robisz to właśnie tak</li>
     </ul>
 
-    <p>Bratek dodał na koniec: „Dwie zasady techniczne, kochana. Transmisja musi trwać <strong>co najmniej trzydzieści minut</strong>, żeby algorytm miał czas zdecydować, czy ją pokazać szerzej. I drugą — <em>odpowiadaj na komentarze na żywo</em>. To zamknięte koło — im więcej rozmów, tym więcej algorytm dorzuca nowych widzów. Im więcej widzów, tym więcej rozmów. I tak rośniesz, niczym my, świetliki, gdy się zbiera nas coraz więcej i razem świecimy mocniej."</p>
+    <p>Bratek dodał na koniec: „Dwie zasady techniczne, kochana. Transmisja musi trwać <strong>co najmniej trzydzieści minut</strong>, żeby algorytm miał czas zdecydować, czy pokazać ją szerzej. I druga — <em>odpowiadaj na komentarze na żywo</em>. To zamknięte koło: im więcej rozmów, tym więcej algorytm dorzuca nowych widzów. Im więcej widzów, tym więcej rozmów. I tak rośniesz, niczym my, świetliki, gdy zbiera się nas coraz więcej i razem świecimy mocniej."</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="6"><label>Świetlikowe wieczory to mój sekret po stu obserwujących 🌸</label></label>
   </div></div>
@@ -1142,17 +1201,17 @@ input,button,label{font-size:inherit}
     <div class="num">7</div>
     <h2>
       <span class="small">rozdział siódmy</span>
-      Codzienny rytuał <em>Liska Rudosza</em>
+      Codzienny rytuał <em>Liska Rudzielca</em>
     </h2>
     <span class="caret">▾</span>
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>W lesie obok łąki mieszkał Lisek Rudosz. Był sąsiadem-mądralem, który codziennie chodził na poranny spacer po całym lesie, zaglądał do każdej norki, każdego gniazdka, każdej grzędy. Wszyscy go znali, wszyscy lubili. „Kasiu" — powiedział mu pewnego razu — „Chcesz wiedzieć, co zmieniło moje życie? Trzydzieści minut dziennie."</p>
+    <p>W lesie obok łąki mieszkał Lisek Rudzielec. Był sąsiadem-mądralą, który codziennie chodził na poranny spacer po całym lesie, zaglądał do każdej norki, każdego gniazdka, każdej grzędy. Wszyscy go znali, wszyscy lubili. „Kasiu" — powiedział jej pewnego razu — „chcesz wiedzieć, co zmieniło moje życie? Trzydzieści minut dziennie."</p>
 
-    <p>Kasia uniosła brwi. „Trzydzieści minut na co?"</p>
+    <p>Kasia nadstawiła ucha. „Trzydzieści minut na co?"</p>
 
-    <p>„Na bycie u innych. Wiesz, Wielkie Pole Filmów ma taką zasadę, której nikt nowym kucykom nie tłumaczy. Brzmi tak: jeśli sama nie używasz pola w aktywny sposób, to nie pokażą Twoich filmów innym. Brzmi dziwnie? A ma sens. Pole promuje tych, którzy są częścią stada, a nie tych, którzy tylko wrzucają i czekają."</p>
+    <p>„Na bycie u innych. Wiesz, Wielkie Pole Filmów ma taką zasadę, której nikt nowym kucykom nie tłumaczy. Brzmi tak: jeśli sama nie używasz pola w aktywny sposób, to nie pokażą Twoich filmów nikomu. Brzmi dziwnie? A jednak ma sens. Pole promuje tych, którzy są częścią stada, a nie tych, którzy tylko wrzucają i czekają."</p>
 
     <div class="quote">Wielkie Pole nie pchnie Cię w stronę innych, jeśli sama nie zaangażujesz się w innych. To znaczy: oglądaj ich filmy do końca, komentuj posty <strong>używając co najmniej pięciu prawdziwych słów</strong>, polub treść i udostępniaj. <span class="attr">stara klacz, której partner ma 2,3 mln obserwujących</span></div>
 
@@ -1160,22 +1219,22 @@ input,button,label{font-size:inherit}
 
     <p>„Trzydzieści minut dziennie. Nie więcej, nie mniej. Tyle wystarczy, żeby algorytm zaczął traktować Cię jak część stada, a nie kucyka, który tylko wystawia filmy."</p>
 
-    <p>Lisek pokazał Kasi kopytkiem swój dziennik. Były tam cztery proste kroki:</p>
+    <p>Lisek pokazał Kasi łapką swój mały dziennik. Były w nim cztery proste kroki:</p>
 
     <ol>
-      <li><strong>Wybierz dziesięć do piętnastu kucyków-twórców</strong>. Mieszanka — kilka małych jak Ty, kilka średnich, kilka dużych. Mogą być z Polski, mogą być z dalekich krain.</li>
-      <li><strong>Obejrzyj ich filmy do końca.</strong> Nie połowicznie, nie z przewijaniem. Do samego końca. To jest pierwszy i najsilniejszy sygnał dla algorytmu, że dany temat Cię interesuje.</li>
-      <li><strong>Zostaw komentarz, który ma co najmniej pięć słów.</strong> Nie wystarczy „🔥🔥🔥". Nie wystarczy „super!". Napisz coś konkretnego — co Ci się spodobało, jakie pytanie się nasunęło, co byś dodała.</li>
-      <li><strong>Polub film</strong>, jeśli naprawdę Ci się spodobał. I udostępnij komuś, jeśli sądzisz, że tę osobę by ucieszyło.</li>
+      <li><strong>Wybierz od dziesięciu do piętnastu kucyków-twórców.</strong> Niech to będzie mieszanka — kilka małych jak Ty, kilka średnich, kilka dużych. Mogą być z Polski, mogą być z dalekich krain.</li>
+      <li><strong>Obejrzyj ich filmy do końca.</strong> Nie połowicznie, nie z przewijaniem. Do samego końca. To pierwszy i najsilniejszy sygnał dla algorytmu, że dany temat Cię interesuje.</li>
+      <li><strong>Zostaw komentarz, który ma co najmniej pięć słów.</strong> Nie wystarczy „🔥🔥🔥" ani „super!". Napisz coś konkretnego — co Ci się spodobało, jakie pytanie się nasunęło, co byś dodała od siebie.</li>
+      <li><strong>Polub film</strong>, jeśli naprawdę Ci się spodobał. I udostępnij go komuś, kogo by to ucieszyło.</li>
     </ol>
 
     <p>„Powtarzaj to codziennie" — dodał Lisek. „Nie raz w tygodniu po cztery godziny — to nie zadziała. Codziennie po trzydzieści minut. Konsekwencja jest tu kluczowa."</p>
 
     <h3>Drugi rytuał — pod własnymi filmami</h3>
 
-    <p>„Po opublikowaniu każdego swojego filmu, w ciągu pierwszych <strong>sześciu godzin</strong>, odpowiadaj na <em>każdy</em> komentarz. Tak, każdy. Nawet jeśli to jest tylko »🌸«. Odpowiedz »dziękuję, że obejrzałaś! 🌸«. Algorytm widzi, że pod Twoim filmem dzieje się rozmowa, i pcha go dalej."</p>
+    <p>„Po opublikowaniu każdego swojego filmu, w ciągu pierwszych <strong>sześciu godzin</strong>, odpowiadaj na <em>każdy</em> komentarz. Tak, na każdy. Nawet jeśli to tylko »🌸«. Wystarczy odpisać »dziękuję, że obejrzałaś! 🌸«. Algorytm widzi, że pod Twoim filmem toczy się rozmowa, i pcha go dalej."</p>
 
-    <p>Kasia uściskała Liska. Te dwa rytuały były takie zwyczajne i takie ważne. Ważniejsze niż dziesiąty film w tygodniu.</p>
+    <p>Kasia uściskała Liska. Te dwa rytuały były takie zwyczajne, a zarazem tak ważne. Ważniejsze niż dziesiąty film w tygodniu.</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="7"><label>Codzienne komentowanie i odpowiadanie to mój zwyczaj 🌸</label></label>
   </div></div>
@@ -1200,7 +1259,7 @@ input,button,label{font-size:inherit}
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1a"><label>Mój opis profilu mówi w jednym zdaniu, kim jestem, a w drugim, co pokazuję</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1b"><label>Zdjęcie profilowe pokazuje mnie razem z koniem (nie tylko konia)</label></div>
     <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1c"><label>Wybrałam jedną historię z rozdziału pierwszego i się jej trzymam</label></div>
-    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1d"><label>Spędziłam dwie-trzy godziny przyglądając się trzem-pięciu konnym kucykom, które robią to, co chcę robić ja</label></div>
+    <div class="task" onclick="taskToggle(this)"><input type="checkbox" data-task="1d"><label>Spędziłam dwie do trzech godzin, przyglądając się trzem do pięciu konnym kucykom, które robią to, co ja chcę robić</label></div>
 
     <h3 class="task-group-title">~ Tydzień drugi ~</h3>
     <p style="text-align:center;font-style:italic;color:var(--ink-soft);margin:-.3rem 0 1rem">Pierwsze trzy filmy</p>
@@ -1233,7 +1292,7 @@ input,button,label{font-size:inherit}
       Pewnie zauważyłaś, że na liście celów <em>nie ma</em> słów „tysiąc obserwujących". To celowo, kochana Kasiu. Liczba obserwujących to wynik, nie cel. Wzrost przychodzi za jakością — a jakość to zatrzymywanie ludzi, reakcje i jasność opowieści.
     </p>
 
-    <p>Pewna kuc pisała kiedyś na forum: <em>„Trzy miesiące, trzysta obserwujących — ale jeden film złapał osiemdziesiąt tysięcy wyświetleń"</em>. To jest realistyczna ścieżka. Powoli, powoli, a potem jednego dnia — łup, i coś się stanie. Albo nie. Ale jakość, którą zbudujesz po drodze, zostanie z Tobą.</p>
+    <p>Pewien kucyk pisał kiedyś na forum: <em>„Trzy miesiące, trzysta obserwujących — ale jeden film złapał osiemdziesiąt tysięcy wyświetleń"</em>. To jest realistyczna ścieżka. Powoli, powoli, a potem jednego dnia — łup! — coś się stanie. Albo nie. Ale jakość, którą zbudujesz po drodze, zostanie z Tobą.</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="8"><label>Moje cele to jakość, nie liczba obserwujących 🌸</label></label>
   </div></div>
@@ -1258,23 +1317,23 @@ input,button,label{font-size:inherit}
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie mieszaj trzech albo więcej różnych historii.</strong> Konny i fitness i moda i podróże — algorytm się gubi, nie wie, komu pokazywać Twoje filmy. Po trzech miesiącach trzymania się jednej historii możesz testować historie pokrewne. Ale nie wcześniej.
+      <strong>Nigdy nie mieszaj trzech albo więcej różnych historii.</strong> Konie, fitness, moda, podróże naraz — algorytm się gubi i nie wie, komu pokazywać Twoje filmy. Po trzech miesiącach trzymania się jednej historii możesz testować historie pokrewne. Ale ani dnia wcześniej.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie postuj pięciu i więcej filmów dziennie na początku.</strong> To wygląda jak konsekwencja, ale prowadzi prosto do wypalenia. A wypalenie to przerwy, a przerwy to algorytm, który Cię zapomina. Sam Wielki Strażnik o tym ostrzega.
+      <strong>Nigdy nie wrzucaj pięciu i więcej filmów dziennie na samym początku.</strong> Wygląda to jak konsekwencja, ale prowadzi wprost do wypalenia. A wypalenie to przerwy, a przerwy to algorytm, który Cię zapomina. Sam Wielki Strażnik o tym ostrzega.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie skupiaj się na liczbie obserwujących.</strong> To jest sygnał wynikowy. Liczba obserwujących wzrasta, gdy reszta jest na miejscu. Patrzenie na nią co godzinę nie pomoże — tylko Cię zniechęci. Patrz na bicie serc.
+      <strong>Nigdy nie skupiaj się na samej liczbie obserwujących.</strong> To sygnał wynikowy. Liczba obserwujących rośnie, gdy reszta jest na miejscu. Patrzenie na nią co godzinę nie pomoże — tylko Cię zniechęci. Patrz na bicie serc.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie rób spektakularnych ujęć kosztem dobra swojego konia.</strong> Świat konny to mała wioska. Każdy o tym dowie się szybciej, niż myślisz. Reputacja wraca. Twój koń jest ważniejszy od najpiękniejszej rolki.
+      <strong>Nigdy nie rób spektakularnych ujęć kosztem dobra swojego konia.</strong> Świat konny jest niewielką wioską. Każdy dowie się o tym szybciej, niż myślisz. Reputacja wraca. Twój koń jest ważniejszy od najpiękniejszej rolki.
     </div>
 
     <div class="anti">
-      <strong>Nigdy nie planuj „po X filmach będę miała Y obserwujących".</strong> To po prostu tak nie działa. Czasem jeden film przynosi milion serc. Czasem sto filmów nie przynosi żadnego. Ty kontrolujesz jakość, historię, początek filmu, codzienny rytuał. Czasu nie kontrolujesz. Pogódź się z tym wcześnie.
+      <strong>Nigdy nie planuj „po X filmach będę miała Y obserwujących".</strong> Tak to po prostu nie działa. Czasem jeden film przynosi milion serc, a czasem sto filmów nie przynosi żadnego. Ty kontrolujesz jakość, historię, początek filmu i codzienny rytuał. Czasu już nie. Pogódź się z tym wcześnie.
     </div>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="9"><label>Żadnego kupowania, żadnego rozdrabniania historii, żadnego wyścigu 🌸</label></label>
@@ -1293,22 +1352,22 @@ input,button,label{font-size:inherit}
   </div>
   <div class="section-body"><div class="section-inner">
 
-    <p>Wieczorem przed ostatnim rozdziałem, Kasia weszła do małego, ukrytego pomiędzy drzewami pokoiku Mądrej Książki. Pokoik pachniał suszonymi liśćmi mięty. Kasia zapytała szeptem: „Mądra Książko, skąd wiemy, że wszystko, czego się dziś nauczyłam, jest prawdą?"</p>
+    <p>Wieczorem przed ostatnim rozdziałem Kasia weszła do małego pokoiku Mądrej Książki, ukrytego między drzewami. Pokoik pachniał suszonymi liśćmi mięty. Kasia zapytała szeptem: „Mądra Książko, skąd mamy wiedzieć, że wszystko, czego się dziś nauczyłam, jest prawdą?"</p>
 
-    <p>Mądra Książka otworzyła się sama i pokazała Kasi swoje karty. Bo bajka, kochana Kasiu, jest najpiękniejsza, gdy wszystko jest jasne i bez tajemnic — oprócz tych, które same w sobie są przygodą.</p>
+    <p>Mądra Książka otworzyła się sama i pokazała Kasi swoje karty. Bo bajka, kochana Kasiu, jest najpiękniejsza wtedy, kiedy wszystko jest jasne i bez tajemnic — oprócz tych, które same w sobie są przygodą.</p>
 
     <h3>Po pierwsze — prawdziwi liczyciele</h3>
     <ul>
-      <li><strong>Socialinsider</strong> — firma, która naprawdę badała dwa miliony filmów w latach 2024-2025. Nie zmyśla — liczy. To stąd statystyki o biciu serc małych kont i o spadku wyświetleń.</li>
-      <li><strong>Buffer</strong> — duża, poważna firma, która zrobiła własną analizę jedenastu milionów postów. To stąd reguła o dwóch-pięciu filmach tygodniowo.</li>
-      <li><strong>Sam Wielki Strażnik Pola Filmów</strong> — oficjalne dokumenty od samej platformy. To zasady prosto od źródła.</li>
+      <li><strong>Socialinsider</strong> — firma, która naprawdę zbadała dwa miliony filmów w latach 2024–2025. Nie zmyśla, tylko liczy. To stąd statystyki o biciu serc małych kont i o spadku wyświetleń.</li>
+      <li><strong>Buffer</strong> — duża, poważna firma, która zrobiła własną analizę jedenastu milionów postów. To stąd reguła o dwóch do pięciu filmach tygodniowo.</li>
+      <li><strong>Sam Wielki Strażnik Pola Filmów</strong> — oficjalne dokumenty samej platformy. To zasady prosto od źródła.</li>
     </ul>
 
     <h3>Po drugie — głosy prawdziwych kucyków</h3>
-    <p>Mądra Książka pokazała Kasi wątki na forum Reddit, gdzie kucyki pytają o radę bez maskowania. To z tych wątków pochodzą wszystkie cytaty w naszej bajce. To nie są mądrale od sprzedawania kursów — to są zwierzęta, które próbują tego samego, co Ty.</p>
+    <p>Mądra Książka pokazała Kasi wątki z forum Reddit, gdzie kucyki pytają o radę bez maskowania. To z tych wątków pochodzą wszystkie cytaty w naszej bajce. To nie są mądrale od sprzedawania kursów — to są zwierzęta, które próbują tego samego, co Ty.</p>
 
     <h3>Po trzecie — wyrzucone oszustwa</h3>
-    <p>Mądra Książka wyrzuciła z bajki wszystko, co wyglądało na marketingowe oszustwo. Były strony, które wyglądały profesjonalnie, a w tle sprzedawały kupowanie obserwujących. Były strony, które cytowały „badanie z 2026 roku" bez podawania, kto to badanie zrobił. Były nawet czasopisma o koniach, które wyglądały poważnie, a okazywały się reklamą sztucznego nakręcania kont. Wszystko to poszło do kosza. Zostały tylko trzy najmocniejsze typy źródeł — i to one tworzą tę bajkę.</p>
+    <p>Mądra Książka wyrzuciła z bajki wszystko, co wyglądało na marketingowe oszustwo. Były strony, które wyglądały profesjonalnie, a w tle sprzedawały kupowanie obserwujących. Były strony, które cytowały „badanie z 2026 roku", nie podając, kto to badanie zrobił. Były nawet czasopisma o koniach, które wyglądały poważnie, a okazywały się reklamą sztucznego nakręcania kont. Wszystko to poszło do kosza. Zostały tylko trzy najmocniejsze typy źródeł — i to one tworzą tę bajkę.</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="10"><label>Wiem skąd biorą się fakty w tej bajce 🌸</label></label>
   </div></div>
@@ -1331,11 +1390,11 @@ input,button,label{font-size:inherit}
     <ol>
       <li><strong>Cierpliwość wygrywa z częstotliwością.</strong> Trzy mocne filmy tygodniowo przez dziewięćdziesiąt dni są warte dużo więcej niż trzydzieści słabych w miesiącu.</li>
       <li><strong>Bicie serc jest ważniejsze niż liczba obserwujących.</strong> Patrz, kto naprawdę reaguje, nie ilu ich masz.</li>
-      <li><strong>Najpierw historia, dopiero potem wirality.</strong> Jeden film z innej historii, który nagle „strzeli", nie przyniesie Ci stałych przyjaciół.</li>
-      <li><strong>Nie kupuj niczego sztucznego.</strong> Obserwujących, polubień, wyświetleń, komentarzy. Nigdy.</li>
+      <li><strong>Najpierw historia, dopiero potem wirale.</strong> Jeden film z innej historii, który nagle „strzeli", nie przyniesie Ci stałych przyjaciół.</li>
+      <li><strong>Nie kupuj nic sztucznego.</strong> Ani obserwujących, ani polubień, ani wyświetleń, ani komentarzy. Nigdy.</li>
       <li><strong>Liczby mówią prawdę, przeczucia często kłamią.</strong> Codziennie sprawdzaj, co liczby Ci pokazują.</li>
       <li><strong>Trzydzieści minut komentowania dziennie jest cenniejsze niż jeszcze jeden film.</strong> Komentarze pięcio-słowne, oglądanie do końca. Codziennie.</li>
-      <li><strong>Twoja widownia wyczuwa nadprodukcję.</strong> Konny świat szczególnie. Pokazuj prawdziwą codzienność, nie postać z reklamy.</li>
+      <li><strong>Twoja widownia wyczuwa nadprodukcję.</strong> Świat konny w szczególności. Pokazuj prawdziwą codzienność, nie postać z reklamy.</li>
       <li><strong>Reakcja bije zachwyt.</strong> Co piąty film ma być taki, że ktoś chce komentować, oznaczać, udostępniać.</li>
       <li><strong>Napis w pierwszej klatce mówi algorytmowi, komu pokazać Twój film.</strong> Bez tego — nikt nie znajdzie Twoich filmów.</li>
       <li><strong>Świetlikowe wieczory to ukryta supermoc.</strong> Od stu obserwujących. Nie czekaj zbyt długo.</li>
@@ -1343,7 +1402,7 @@ input,button,label{font-size:inherit}
       <li><strong>Czasu wzrostu nie kontrolujesz.</strong> Kontrolujesz jakość, historię, początek filmu, codzienny rytuał. Reszta to los — i to jest w porządku.</li>
     </ol>
 
-    <p>Skopiuj sobie te dwanaście gwiazd, kochana Kasiu, i powieś je gdzieś, gdzie zobaczysz codziennie. Obok lustra, nad biurkiem, w stajni — gdzie chcesz. One są Twoim niebem, gdy noc jest ciemna.</p>
+    <p>Przepisz sobie te dwanaście gwiazd, kochane Kasisko, i powieś je tam, gdzie będziesz na nie codziennie patrzeć. Obok lustra, nad biurkiem, w stajni — gdzie tylko chcesz. To Twoje niebo, kiedy noc jest ciemna.</p>
 
     <label class="gotit"><input type="checkbox" data-checkpoint="11"><label>Dwanaście gwiazd to mój kompas — wracam tu, gdy gubię drogę 🌸</label></label>
   </div></div>
@@ -1354,9 +1413,9 @@ input,button,label{font-size:inherit}
 <!-- =================== FOOTER =================== -->
 <footer class="footer">
   <span class="horseshoe">🌸 ✿ 🦄 ✿ 🌸</span>
-  <p>Cała ta bajka została spisana z myślą o jednej osobie — o Tobie, kochana Kasiu.</p>
-  <p>Algorytm Cię znajdzie, jeśli będziesz konsekwentna, cierpliwa i wierna swojej historii. To nie jest droga na skróty. To jest droga na poważnie — z miłością do każdej krainy łąki.</p>
-  <p>Powodzenia, mała Kucyno.</p>
+  <p>Cała ta bajka została spisana z myślą o jednej osobie — o Tobie, kochane Kasisko.</p>
+  <p>Algorytm Cię znajdzie, jeśli będziesz konsekwentna, cierpliwa i wierna swojej historii. To nie jest droga na skróty. To jest droga na poważnie — z miłością do każdego skrawka łąki.</p>
+  <p>Powodzenia, mały Kucu.</p>
   <span class="kiss">Buziaki i ściskam mocno 💕</span>
   <div class="sources">
     Źródła: Socialinsider 2026 (analiza 2 mln filmów) · Buffer (analiza 11 mln postów) · TikTok Creator Academy · Reddit r/socialmedia, r/TikTokMonetizing, r/Equestrian · Feedspot
@@ -1375,7 +1434,7 @@ input,button,label{font-size:inherit}
     <li><a href="#s4" onclick="closeAfter()">Wróbel Skarbnik i sekret małego serca</a></li>
     <li><a href="#s5" onclick="closeAfter()">Smutna historia o szybowcu</a></li>
     <li><a href="#s6" onclick="closeAfter()">Tajemnica świetlikowych wieczorów</a></li>
-    <li><a href="#s7" onclick="closeAfter()">Codzienny rytuał Liska Rudosza</a></li>
+    <li><a href="#s7" onclick="closeAfter()">Codzienny rytuał Liska Rudzielca</a></li>
     <li><a href="#s8" onclick="closeAfter()">Mapa pierwszych trzydziestu dni</a></li>
     <li><a href="#s9" onclick="closeAfter()">Sześć ostrzeżeń Starego Kruka</a></li>
     <li><a href="#s10" onclick="closeAfter()">Mądra Książka pokazuje karty</a></li>
@@ -1388,7 +1447,7 @@ input,button,label{font-size:inherit}
   <div class="celebrate-inner">
     <div class="emoji">🦄💕</div>
     <h2>Cała bajka przeczytana!</h2>
-    <p>Przeszłaś przez wszystkie jedenaście rozdziałów, kochana Kasiu. Wiesz już więcej, niż dziewięć na dziesięć kucyków zaczynających na Wielkim Polu. Teraz najważniejsze — zacznij. Wracaj tutaj, kiedy będziesz potrzebować przypomnienia. Łąka czeka.</p>
+    <p>Przeszłaś przez wszystkie jedenaście rozdziałów, kochane Kasisko. Wiesz już więcej niż dziewięć na dziesięć kucyków zaczynających na Wielkim Polu. Teraz najważniejsze — zacznij. Wracaj tutaj zawsze, kiedy będziesz potrzebować przypomnienia. Łąka czeka.</p>
     <button onclick="document.getElementById('celebrate').classList.remove('show')">Idę robić pierwszy film 🌸</button>
   </div>
 </div>
